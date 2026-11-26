@@ -1,0 +1,105 @@
+STORY BIBLE — 261121 Hwasa b.stage Live #1
+Source: https://www.youtube.com/watch?v=JJsZ02rnNwE
+Generated: 2026-11-24T01:49:03.077814
+Model: claude-sonnet-5-5
+============================================================
+
+TRANSLATION REFERENCE (STORY BIBLE)
+
+Note: the transcript is auto-generated (ASR). It contains several clear mishearings, listed in section 4. Treat them as errors and translate the intended meaning.
+
+1. CHARACTERS / SPEAKERS
+
+Main speaker 
+- Hwasa, a female K-pop solo artist and idol, with more than 10 years of activity (seg 128-129). She is a member of the "P NATION" family (피네이션, seg 103, 108). Her fandom nickname is 멍청이들 (see section 4).
+- Use she/her and elle. Staff call her by 언니-type address, and she calls her female staff "언니들" (seg 104, 110, 115).
+- Her personality is bubbly, self-deprecating and funny. She jokes about her body, rambles, and apologizes openly.
+- She is in Japan speaking to fans through bstage app from the hotel after her performance of "So Cute" & "Good Goodbye" songs at the 2026 MAMA Awards. 
+
+Other people
+- 코르티스 (CORTIS) "친구들 / 씨들": a boy group that performed with her at the awards show. They are referred to as a group (they/ils).
+- 피디님 (PD-nim): the producer at the stage event. Use "the PD / le producteur (PD)". Gender is unknown, so avoid gendered pronouns.
+- 스텝 언니들 (staff "unnies"): her female staff, whom she apologizes to. Use "my staff sisters/noonas". Better is "the girls on my staff" or "mes stylistes/membres de l'équipe", keeping the affectionate 언니 flavor.
+- 신동혁 선배님 (Shin Dong-hyeok, seg 138): a senior colleague (선배님 = respected senior). He told her she had "brightened up". Gender is likely male but unconfirmed. Keep the name and render 선배님 as "senior Shin Donghyuk" or "sunbae".
+- Viewers and chat usernames, whom she greets or reads aloud:
+  - 현정 (Hyeonjeong, seg 37), asked "did you come?"
+  - 지재준 (Ji Jae-jun, seg 114)
+  - 휘은 (Hwi-eun, seg 152): "Who is it? Hwieun! I praise you, keep building up (happiness)"
+  - 도테 (Dote, seg 186), a username
+  - 무봉 (Mubong, seg 209): "I couldn't see Mubong" / "hug me if you see me". It is probably a fan's username, or a fan she hoped to meet at the event.
+- "외계인 분" (seg 162-169): a Japanese attendee next to her at the event. They were wearing an alien mask so she never saw their face.  She asked in Japanese whether they were an alien ("宇宙人ですか", garbled by ASR as "니원진데스까"). They answered "はい" (hai) shyly.
+
+2. SETTING & CONTEXT
+
+- Time and place: she is in Japan, in a hotel on the evening of the 2026 MAMA awards show. It is a Saturday (seg 195-196). The "MAMA" awards (마마, seg 101) is the show where she received awards. This is the end of the year (올 한해, "this year").
+- Format: a casual, unscripted live stream (라방, seg 111) to fans, shortly after the ceremony. She reads the live chat (대화창), emojis and comments. Wi-Fi and network problems recur, so she keeps toggling Wi-Fi. A chat-based "truth game" about hair also takes place.
+- Purpose and topics:
+  1. Thanking fans for the awards she won.
+  2. Apologizing for forgetting to name the fans, her P NATION family, her family, friends and staff in her acceptance speeches.
+  3. A funny story about CORTIS's phone-grabbing performance and her "parent" joke.
+  4. Exhaustion and hunger from a strict diet and no sleep; plans to eat wagyu and ice cream.
+  5. Reflection on happiness and personal growth after 10+ years.
+  6. A fan poll on short bob versus long hair.
+
+3. KEY EVENTS
+
+- seg 1-4: Network issue; she thanks fans: "Today's awards all belong to you."
+- seg 7-35: CORTIS story. A request came from their side and she thought it would be fun. As part of the performance they snatched phones from the audience. She was filming, they screamed and left, and she suddenly became a "학부모" (parent-in-the-audience).
+- seg 37-53: She has not slept (jet lag, upside-down body clock). She cried from exhaustion but did her best and accepted it.
+- seg 54-73: Food rundown: sweet potato, egg, coffee, protein bars. She is starving, lightheaded, and plans to eat wagyu.
+- seg 74-97: Diet regrets (she didn't prepare a month ahead). She dreams of ice cream and a soft-serve cone, and feels intensely happy imagining it.
+- seg 98-119: Acceptance speech confession. She forgot to name the fans in the first award, was sure she would remember at the second, and then forgot staff and family. She apologized to her staff backstage right away, and jokes "quit being my fan" (탈덕해).
+- seg 120-143: Reflection on the year and 10+ years of activity. She learned to be present and happy; this year she was "mindfully happy" and has brightened.
+- seg 151-161: Quote "행복은 쌓아가는 것이다" ("happiness is something you build up"). Exercise and the mind battle game.
+- seg 162-172: The "alien" encounter and playing with the lightstick.
+- seg 173-175: Chat quote "머리는 게으르게 몸은 성실히" (lazy mind, diligent body). She counters that her mind is too diligent, so her body can't keep up.
+- seg 176-205: Wi-Fi toggling; chat is laggy; she realizes it's Saturday.
+- seg 209-212: She missed 무봉 at the event. The Japanese fans were "sweet".
+- seg 214-229: Extreme hunger, showing her flat stomach. Joke: "I showed my pregnant belly before, so I can show this too." (Probably refers to a past role or prank. Keep it ambiguous.)
+- seg 235-260: She recently cut her hair to a short bob and will grow it out again. She had long hair for 6-7 years. Fans vote: short hair (raise-hand emoji) versus long hair (clap emoji). The chat becomes chaotic (seg 283-291) and the result is "half and half".
+- seg 293-317: Hair preferences (washing hair, cold neck). Closing ramble about boneless chicken, "치필링" sauce and Mexicana.
+
+4. TERMINOLOGY & PROPER NOUNS
+
+Keep or transliterate:
+- MAMA (the awards show; "Mnet Asian Music Awards" if it needs clarifying, but keep "MAMA"), P NATION, CORTIS (코르티스).
+- Keep as is: 와규 → wagyu (ASR "와귀"), 소프트콘 → soft-serve cone, 편의점 → konbini or convenience store (Japanese convenience store), 멕시카나 (Mexicana, Korean chicken chain). 치필링 is probably Mexicana's signature sauce name. Keep it as "Chi-Peeling" and flag it.
+- 선배님 / 언니 / 피디님: keep as respectful titles or a natural equivalent. Use "sunbae" only once, then English "senior".
+
+ASR errors to correct:
+- 응어봉 → 응원봉 (lightstick, seg 171).
+- 와귀 → 와규 (seg 67, 88).
+- 니원진데스까 → 宇宙人ですか? ("are you an alien?", seg 168).
+- 사과부시겠던데 / 사과부실수있어 → "could crack an apple" (with back muscles, seg 85-87). Note the literal "사과 부수다" idiom.
+- "귀 진짜에요" (seg 166) is unclear. Likely "귀여워요" or "외계인 진짜예요?", so choose the sense "are you real?".
+- "탈덕해 / 탈덕해라": quit being a fan, a joking threat.
+- 도테 might be a username, or a nickname such as "도테" (like "dote"). Keep it as a name.
+- 휘은이, 지재준이: names with the vocative "-이".
+- 알딸딸 (tipsy, light buzz), 촉촉하게 마시다 (drink "moistly", lightly).
+- 순삭 (instantly gone) and 순살 (boneless): a pun in seg 312-313.
+- 아비규환 (chaos, "pandemonium").
+- 구수하다잉 / 것 같더라잉: playful chat quotes with regional "-잉" endings, so use a folksy tone.
+- 학부모 ("school parent") joke: she stood holding her phone filming like a parent at a school event. Preserve the joke with a footnote-like phrase: "I turned into a parent in the audience filming my kid's school recital."
+- 멍청이들 ("Twits"): her affectionate fan nickname. Translate as "Twits" in EN and "mes Twits" in FR, always affectionate, never insulting. Use the same word each time.
+- 팬분들, 관객: the fans and audience.
+- 마인드 배틀: "mind battle", a fan chat game.
+- 진실게임: truth game.
+- 단발 (bob / short hair) versus 긴머리 / 장발 (long hair).
+- 라방: live stream. 대기실: waiting room or backstage. 스탠바이: standby call time.
+
+5. TRANSLATION NOTES
+
+- Register: casual 반말 with fans and friends (the chat), with occasional polite endings (-요 / -습니다) when she plays host or MC ("여기까지만 받겠습니다", "지금부터 진실게임 타임"). Use 선배님 and 피디님 politely when speaking about them. Use contractions in English and the informal "tu" for chat viewers in French ("vous" only for the PD, senior or formal quotes).
+- Fragments: many segments are fragments or false starts (seg 5-6, 19-20, 121-126) because of the live setting. Keep them short and natural rather than completing the sentences.
+- Reading chat: she often replies to unseen comments (seg 37 "현정이 왔었어?", seg 222 "너 임신"), so the questions are only half-answered. Avoid inventing the chat content. Keep replies elliptical.
+- Humor and exaggeration: body jokes, hunger exaggeration ("my hands and feet are sparkling and tingling", 손발이 반짝반짝 / 저려) and "pregnant belly". Keep them funny and non-literal.
+- Emotion: she moves quickly from joking to sincerity (tears from exhaustion, learning to be happy). Keep the sincere passages (seg 127-149) clean and warm.
+- Recurring expressions: "행복해" (I'm happy), "재밌었어" (it was fun), "잠깐만" (wait a sec), "기다려봐", "그치?" (right?), "진짜" (really). Vary the English rendering ("really", "seriously") but keep the repeated "행복" motif consistent.
+- Ambiguities to watch:
+  - Whether CORTIS's phone-grab was a staged performance: seg 10-15 says it was planned as part of the performance.
+  - The "pregnant belly" is a humorous reference to a previous chat session with fans where she had eaten so much beforehand that her stomach looked as if she were pregnant. 
+  - 무봉 is a reference to the Mamamoo light stick. Translate as "Moobong."
+  - "Alien" is a joke about the Japanese attendee's appearance in a costume as a part of the Mnet awards show. Do not read it as an insult.
+  - The numbers "5만 가지" (50,000 things I hate, seg 75) are hyperbole.
+  - The English phrases in seg 278-280 ("long hair you know long hair put your hands up", "clap", "so cute") are in English in the original. Keep them in English in both targets.
+- Time references: a chat user says "다들 저녁 약속 갔나봐" (everyone must be out for dinner), so the stream is in the evening Korean time.
