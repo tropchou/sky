@@ -1,8 +1,9 @@
-HWASA BSTAGE 261121 P2_TRILINGUAL REFINE_CORRECTED - QUIZ 01
+HWASA BST4GE 261121 P2 - QUIZ 01
 Source: https://www.youtube.com/watch?v=DrxuXvBf9I8
 Video: 261121 Hwasa b.stage Live #2
 Channel: @mamamoovlivesarchive
 Uploaded: 2026-11-21
+Model: claude-sonnet-5.5
 ============================================================
 
 # 화사 b.stage 라이브 (0:00–18:04)
