@@ -1,8 +1,9 @@
-HWASA BSTAGE 261121 P2_TRILINGUAL REFINE_CORRECTED - VOCAB 01
+HWASA BST4GE 261121 P2 - VOCAB 01
 Source: https://www.youtube.com/watch?v=DrxuXvBf9I8
 Video: 261121 Hwasa b.stage Live #2
 Channel: @mamamoovlivesarchive
 Uploaded: 2026-11-21
+Model: claude-sonnet-5.5
 ============================================================
 
 Part 1 of 1 · 0:00–18:04 — Hwasa's stomach growls on a live stream while she snacks on sweet potato and yogurt, then she wraps up the year with thanks, jokes and goodbyes to fans.
