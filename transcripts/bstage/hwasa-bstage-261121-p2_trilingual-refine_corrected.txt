@@ -1,0 +1,951 @@
+HWASA BST4GE 261121 (part 2)
+Source:  https://www.youtube.com/watch?v=DrxuXvBf9I8
+Video:   261121 Hwasa b.stage Live #2
+         261121 Hwasa b.stage Live #2
+Channel: @mamamoovlivesarchive
+Uploaded:2026-11-21
+Model: claude-sonnet-5.5
+============================================================
+
+
+— [0:00] ────────────────────────────────────────
+
+[0:00]
+  KO: 지금은?
+  FR: Et maintenant ?
+  EN: How about now?
+
+[0:08]
+  KO: 됐지?
+  FR: Ça marche, non ?
+  EN: It's working, right?
+
+[0:11]
+  KO: 됐어?
+  FR: Ça marche ?
+  EN: Is it working?
+
+[0:18]
+  KO: 라이브도 도와주질 않네. 됐어?
+  FR: Même le live ne m'aide pas. Ça marche ?
+  EN: Even the live isn't helping. Is it working?
+
+[0:24]
+  KO: 됐어?
+  FR: Ça marche ?
+  EN: Is it working?
+
+[0:29]
+  KO: 배에서 꼬르륵 소리나? 아 진짜.
+  FR: C'est mon ventre qui gargouille ? Oh, sérieux.
+  EN: Is that my stomach growling? Ugh, seriously.
+
+[0:32]
+  KO: 그만해.
+  FR: Arrête.
+  EN: Stop it.
+
+[0:33]
+  KO: 아, 눈치 없이.
+  FR: Ah, quel manque de tact.
+  EN: Ugh, so tactless.
+
+[0:41]
+  KO: 이거 끊고 가야지. 밥 먹으러.
+  FR: Je dois couper ça et y aller. Pour aller manger.
+  EN: I should end this and go. To eat.
+
+[0:47]
+  KO: 소리가 크게 들리나 봐.
+  FR: On dirait que le son s'entend fort.
+  EN: Looks like the sound comes through loudly.
+
+[0:50]
+  KO: 어? 어, 이거.
+  FR: Hein ? Hein, ça.
+  EN: Huh? Huh, this.
+
+[0:54]
+  KO: 민망한데?
+  FR: C'est gênant, non ?
+  EN: This is embarrassing, isn't it?
+
+[0:56]
+  KO: 엄청 크게 들려? 나한테는 작게 들렸는데?
+  FR: Ça s'entend vraiment fort ? Moi, ça me semblait faible.
+  EN: Is it really that loud? It sounded quiet to me.
+
+[0:59]
+  KO: 여기가 소리가 좀 크게 들리나 봐.
+  FR: On dirait que le son s'entend assez fort ici.
+  EN: Looks like the sound comes through pretty loudly here.
+
+
+— [1:02] ────────────────────────────────────────
+
+[1:02]
+  KO: 수음이 크게 되나봐
+  FR: Le micro doit très bien capter le son.
+  EN: The mic must be picking up sound really well.
+
+[1:07]
+  KO: 못들은걸로 해
+  FR: Faites comme si vous n'aviez rien entendu.
+  EN: Pretend you didn't hear that.
+
+[1:08]
+  KO: 어어?
+  FR: Hein ?
+  EN: Huh?
+
+[1:10]
+  KO: 아 나참
+  FR: Ah, franchement.
+  EN: Oh, come on.
+
+[1:12]
+  KO: 아 근데 이정도로 배고픈건 아니야 지금
+  FR: Mais en fait, je n'ai pas si faim que ça, là.
+  EN: But actually, I'm not this hungry right now.
+
+[1:15]
+  KO: 아까부터 계속 들렸어
+  FR: Depuis tout à l'heure, on l'entend sans arrêt.
+  EN: Since earlier, it's been audible the whole time.
+
+[1:22]
+  KO: 어떻게 그럼
+  FR: Alors comment ça se fait ?
+  EN: So how come?
+
+[1:23]
+  KO: 며칠전부터 먹은게 많이 없어
+  FR: Je n'ai pas beaucoup mangé ces derniers jours.
+  EN: I haven't eaten much for the past few days.
+
+[1:26]
+  KO: 고구마랑
+  FR: De la patate douce et
+  EN: Sweet potato and
+
+[1:27]
+  KO: 아 지금 고구마 좀만 먹자
+  FR: Bon, mangeons juste un peu de patate douce maintenant.
+  EN: Okay, let's eat just a little sweet potato now.
+
+[1:31]
+  KO: 안되겠어 좀만 먹을게
+  FR: Impossible, je vais en manger juste un peu.
+  EN: This won't do. I'll just eat a little.
+
+[1:35]
+  KO: 또 먹방됐네
+  FR: C'est encore devenu un mukbang.
+  EN: It's turned into a mukbang again.
+
+[2:00]
+  KO: 멍청이 되면 오늘 왜 이렇게 배가 고픈거야
+  FR: Si je deviens une idiote, pourquoi j'ai si faim aujourd'hui ?
+  EN: If I turn into a twit, why am I so hungry today?
+
+
+— [2:03] ────────────────────────────────────────
+
+[2:03]
+  KO: 원래 이정도면 이쁘지 않아야지
+  FR: Normalement, à ce stade, ça ne devrait pas être joli.
+  EN: Normally, at this point, it shouldn't look pretty.
+
+[2:13]
+  KO: 색깔이 
+  FR: La couleur
+  EN: The color
+
+[2:17]
+  KO: 까만가?
+  FR: est-elle noire ?
+  EN: is it black?
+
+[2:18]
+  KO: 어?
+  FR: Hein ?
+  EN: Huh?
+
+[2:43]
+  KO: 양패네
+  FR: Elle est [fendue / cabossée ?].
+  EN: It's [split / dented?].
+
+[2:45]
+  KO: 시커먼 고구마
+  FR: Une patate douce toute noire.
+  EN: A pitch-black sweet potato.
+
+[2:47]
+  KO: 하나 더 있어 잠깐만
+  FR: Il y en a une autre. Attends une seconde.
+  EN: There's one more. Hold on a sec.
+
+[3:02]
+  KO: 너는 괜찮겠지?
+  FR: Toi, ça va aller, hein ?
+  EN: You'll be fine, right?
+
+
+— [3:39] ────────────────────────────────────────
+
+
+[3:39]
+  KO: 너무 맛있다
+  FR: Trop bon.
+  EN: So delicious.
+
+[3:40]
+  KO: 내가 지금 받침대를 해서 요거트를 쓰고 있는데
+  FR: Là, j'utilise le yaourt comme support,
+  EN: Right now I'm using the yogurt as a stand,
+
+
+— [4:31] ────────────────────────────────────────
+
+
+[4:31]
+  KO: 누구세요?
+  FR: Qui est là ?
+  EN: Who is it?
+
+[4:37]
+  KO: 누구세요?
+  FR: Qui est là ?
+  EN: Who is it?
+
+[4:41]
+  KO: 어?
+  FR: Hein ?
+  EN: Huh?
+
+[4:45]
+  KO: 언니 나 지금 팬들이랑 그거 하고 있는데
+  FR: Eonni, là je suis en train de faire ça avec les fans.
+  EN: Eonni, I'm in the middle of doing that thing with the fans.
+
+[4:52]
+  KO: 언니!
+  FR: Eonni !
+  EN: Eonni!
+
+[5:19]
+  KO: 난 이걸 좋아해
+  FR: J'aime ça.
+  EN: I like this.
+
+[5:20]
+  KO: 고구마를 요거트에 찍어 먹는 거
+  FR: Tremper la patate douce dans le yaourt.
+  EN: Dipping sweet potato in yogurt.
+
+[5:24]
+  KO: 얼마나 맛있게?
+  FR: À quel point c'est bon ?
+  EN: How good is it?
+
+
+— [5:32] ────────────────────────────────────────
+
+
+[5:32]
+  KO: 진짜 맛있어
+  FR: C'est vraiment bon.
+  EN: It's really good.
+
+[5:34]
+  KO: 이렇게 하는데 다들 그래도 이런 식으로 먹지 않아?
+  FR: Moi, je fais comme ça, mais vous aussi, vous la mangez comme ça, non ?
+  EN: I do it this way, but don't you all eat it like this too?
+
+[5:41]
+  KO: 아닌가?
+  FR: Ou pas ?
+  EN: Or not?
+
+[5:43]
+  KO: 난 이렇게 많이 먹거든
+  FR: Moi, j'en mange beaucoup comme ça.
+  EN: I eat a lot of it like this, you know.
+
+[5:50]
+  KO: 안찍어먹어봤어?
+  FR: Vous n'avez jamais essayé de la tremper ?
+  EN: You've never tried dipping it?
+
+[6:07]
+  KO: 너무 맛있는데?
+  FR: C'est trop bon, non ?
+  EN: It's so good, isn't it?
+
+[6:09]
+  KO: 밑에 칸에 딸기워터도 있거든
+  FR: Il y a aussi de l'eau à la fraise dans le compartiment du bas.
+  EN: There's also strawberry water in the bottom compartment.
+
+[6:11]
+  KO: 딸기워터도 찍어먹어봐야겠다
+  FR: Je dois aussi essayer de la tremper dans l'eau à la fraise.
+  EN: I should try dipping it in the strawberry water too.
+
+[6:31]
+  KO: 딸기워터도 맛있는데?
+  FR: L'eau à la fraise, c'est bon aussi, non ?
+  EN: The strawberry water's good too, huh?
+
+
+— [6:39] ────────────────────────────────────────
+
+
+[6:39]
+  KO: 나쁘지 않아
+  FR: Pas mal.
+  EN: Not bad.
+
+[6:46]
+  KO: 맛있어
+  FR: C'est bon.
+  EN: It's good.
+
+[6:53]
+  KO: 딸기워터 나쁘지 않은데?
+  FR: L'eau à la fraise, pas mal, non ?
+  EN: Strawberry water isn't bad, is it?
+
+[7:17]
+  KO: 아 근데 고기 먹을건데 고구마로 배를 치워 버리니까 좀 기분이 또 나빠질라 그러네
+  FR: Ah, mais je vais manger de la viande, et comme je me suis rempli le ventre de patate douce, ça commence à me mettre de mauvaise humeur.
+  EN: Ah, but I'm going to eat meat, and since I've stuffed my stomach with sweet potato, I'm starting to feel bad about it again.
+
+[7:24]
+  KO: 괜한 탄수화물을 먹었어
+  FR: J'ai mangé des glucides pour rien.
+  EN: I ate carbs for no reason.
+
+
+— [7:53] ────────────────────────────────────────
+
+
+[7:53]
+  KO: 살짝 딸기도 얹어줘야 돼
+  FR: Il faut aussi y mettre un peu de fraise dessus.
+  EN: I have to lightly put some strawberry on top too.
+
+[8:05]
+  KO: 음!
+  FR: Mmh !
+  EN: Mm!
+
+[8:13]
+  KO: 배에서 왜 자꾸 소리가 나지?
+  FR: Pourquoi mon ventre n'arrête pas de faire du bruit ?
+  EN: Why does my stomach keep making noise?
+
+[8:27]
+  KO: 배에서 자꾸 이상한 소리가 나
+  FR: Mon ventre fait sans cesse des bruits bizarres.
+  EN: My stomach keeps making weird noises.
+
+[8:29]
+  KO: 이거 배고픈 소리가 아닌가봐
+  FR: Ce n'est pas un bruit de faim, on dirait.
+  EN: This doesn't seem to be a hunger noise.
+
+[8:31]
+  KO: 아
+  FR: Ah,
+  EN: Ah,
+
+[8:35]
+  KO: 내가 계속 고구마 먹고 요것도 먹고 이래서
+  FR: Je n'arrête pas de manger de la patate douce et ça aussi, alors
+  EN: I keep eating sweet potato and this too, so
+
+[8:38]
+  KO: 그런가봐
+  FR: c'est peut-être pour ça.
+  EN: maybe that's why.
+
+
+— [8:59] ────────────────────────────────────────
+
+
+[8:59]
+  KO: 마지막 한입 이제 그만 먹어야 돼
+  FR: Dernière bouchée. Maintenant, je dois arrêter de manger.
+  EN: Last bite. Now I have to stop eating.
+
+[9:04]
+  KO: 음
+  FR: Mmh
+  EN: Mm
+
+[9:08]
+  KO: 배에서 너무 
+  FR: Mon ventre
+  EN: My stomach 
+
+[9:19]
+  KO: 화장실 가고 싶지도 않는데
+  FR: alors que je n'ai même pas envie d'aller aux toilettes,
+  EN: even though I don't even want to go to the bathroom,
+
+[9:22]
+  KO: 왜 이런 소리가 나는지
+  FR: pourquoi il fait ces bruits,
+  EN: why it's making these noises,
+
+[9:24]
+  KO: 모르겠어
+  FR: je ne sais pas.
+  EN: I don't know.
+
+[9:28]
+  KO: 초코바 하나만 먹을까
+  FR: Je mange juste une barre chocolatée ?
+  EN: Should I eat just one chocolate bar?
+
+[9:30]
+  KO: 아 고구마 먹어야 되는데
+  FR: Ah, mais je dois manger de la patate douce.
+  EN: Ah, but I should be eating the sweet potato.
+
+[9:59]
+  KO: 소리가 안나는 것 같기도 하고
+  FR: On dirait que le bruit s'est aussi arrêté,
+  EN: It seems like the noise has stopped too,
+
+
+— [10:07] ────────────────────────────────────────
+
+
+[10:07]
+  KO: 이제 그만 먹을거야
+  FR: maintenant j'arrête de manger.
+  EN: now I'm going to stop eating.
+
+[10:11]
+  KO: 아.. 이제 살 것 같애.
+  FR: Ah, là je me sens revivre.
+  EN: Ah, now I feel alive again.
+
+[10:13]
+  KO: 행복해, 이제.
+  FR: Je suis heureuse, maintenant.
+  EN: I'm happy now.
+
+[10:17]
+  KO: 행복할 거 없다.
+  FR: Il n'y a pas de quoi être heureuse.
+  EN: There's nothing to be happy about.
+
+[10:29]
+  KO: 한국 가서 바로 보호구이 먹을 거야.
+  FR: Dès que je serai de retour en Corée, je mangerai tout de suite du [poisson-globe ?] grillé.
+  EN: When I get back to Korea, I'm going to eat grilled [pufferfish?] right away.
+
+[10:34]
+  KO: 보호구이가 어찌나 먹고 싶던지.
+  FR: J'avais tellement envie de [poisson-globe ?] grillé.
+  EN: I've been craving grilled [pufferfish?] so badly.
+
+[10:40]
+  KO: 하여튼, 8시 벌써 넘었네?
+  FR: Bref, il est déjà plus de 8 heures ?
+  EN: Anyway, it's already past 8 o'clock?
+
+[10:53]
+  KO: 배에서 이상한 소리가 나고, 계속 이상한 소리가 나고 있는데
+  FR: Mon ventre fait des bruits bizarres, il n'arrête pas d'en faire,
+  EN: My stomach is making weird noises, it keeps making weird noises,
+
+[11:00]
+  KO: 이거는 일단 신경 쓰지 말고.
+  FR: mais pour l'instant, ne faites pas attention à ça.
+  EN: but for now, don't mind that.
+
+
+— [11:06] ────────────────────────────────────────
+
+
+[11:06]
+  KO: 안 들려?
+  FR: Vous n'entendez pas ?
+  EN: You can't hear it?
+
+[11:07]
+  KO: 지금 거리가 좀 있어서 이제 괜찮나 보다.
+  FR: Je suis un peu plus loin maintenant, ça doit aller.
+  EN: I'm a bit farther away now, so I guess it's fine.
+
+[11:12]
+  KO: 복어는 안 비리지 맛있어 그냥 맛있어
+  FR: Le poisson-globe, ça ne sent pas le poisson, hein. C'est bon, tout simplement bon.
+  EN: Pufferfish isn't fishy, you know. It's good, just plain good.
+
+[11:25]
+  KO: 올 한 해가 이제 또 이렇게 가고 있습니다
+  FR: Cette année est encore en train de s'achever,
+  EN: This year is coming to an end again,
+
+[11:29]
+  KO: 지나가고 있어요
+  FR: elle est en train de passer.
+  EN: it's passing by.
+
+[11:34]
+  KO: 또 이렇게 잘 매듭을 짓는 것도 중요한 과정 중 하나이잖아요
+  FR: Bien boucler les choses ainsi, c'est aussi une étape importante, n'est-ce pas ?
+  EN: Tying things up well like this is also one of the important steps, isn't it?
+
+[11:43]
+  KO: 오히려 매듭 짓는 게 참 어려워
+  FR: Au contraire, boucler les choses est vraiment difficile.
+  EN: In fact, tying things up is really hard.
+
+[11:46]
+  KO: 어렵지만 정신 바짝 차려서 잘 매듭 짓고
+  FR: C'est difficile, mais reprenons-nous bien et bouclons tout ça,
+  EN: It's hard, but let's pull ourselves together and wrap things up well,
+
+[11:52]
+  KO: 잘 마무리하고
+  FR: terminons bien,
+  EN: finish well,
+
+[11:55]
+  KO: 마마무 콘서트도 잘 이렇게 하고
+  FR: faisons aussi bien les concerts de Mamamoo,
+  EN: do the Mamamoo concerts well too,
+
+[12:00]
+  KO: 그러고 또 앞으로를 위해 구구바이 하고
+  FR: et ensuite, dire « good goodbye » pour aller de l'avant.
+  EN: and then say 'good goodbye' to move forward.
+
+
+— [12:08] ────────────────────────────────────────
+
+[12:08]
+  KO: 아쉬운 감정 설령 또 좋은 감정들도 너무 많지만
+  FR: Il y a plein de regrets, et même plein de bons sentiments,
+  EN: There are so many feelings of regret, and even so many good feelings too,
+
+[12:14]
+  KO: 그런 것들에 또 머물면 안 돼요
+  FR: mais il ne faut pas s'y attarder.
+  EN: but you mustn't dwell on them.
+
+[12:18]
+  KO: 좋든 힘들든 머물지 말고
+  FR: Que ce soit bon ou difficile, ne vous y attardez pas,
+  EN: Whether good or hard, don't linger,
+
+[12:23]
+  KO: 머무르더라도 너무 길게 머무르지 않고
+  FR: et si vous vous y attardez, pas trop longtemps,
+  EN: and even if you do linger, don't linger too long,
+
+[12:27]
+  KO: 잘 보내주시고
+  FR: laissez-les partir en douceur,
+  EN: let them go gracefully,
+
+[12:29]
+  KO: 이제 현재의 앞으로의 나의 그런 모습들을 위해
+  FR: et pour la personne que je serai dans le présent et à l'avenir,
+  EN: and for the person I'll be, now and in the future,
+
+[12:36]
+  KO: 열심히 나아가 봅시다
+  FR: avançons de toutes nos forces.
+  EN: let's move forward with all our effort.
+
+[12:39]
+  KO: 맞아 쩔스 마인드 그렇지 쩔스 마인드
+  FR: C'est vrai, l'état d'esprit « jjeolseu », voilà, l'état d'esprit « jjeolseu ».
+  EN: Right, the "jjeolseu" mindset, exactly, the "jjeolseu" mindset.
+
+[12:43]
+  KO: 어쩔 수 없지 뭐
+  FR: On n'y peut rien, quoi.
+  EN: It is what it is.
+
+[12:45]
+  KO: 아 또 꼴
+  FR: Ah, encore un gargouillis.
+  EN: Ah, another growl.
+
+[12:47]
+  KO: 진짜 왜 이래 오늘
+  FR: Mais qu'est-ce qu'il a aujourd'hui ?
+  EN: Seriously, what's up with it today?
+
+[12:50]
+  KO: 창피하다 창피해
+  FR: C'est gênant, quelle honte.
+  EN: How embarrassing, so embarrassing.
+
+[12:53]
+  KO: 아니 이제 그만하라고
+  FR: Mais arrête maintenant, enfin !
+  EN: Hey, stop it already!
+
+[12:56]
+  KO: 매듭 잘 지어야 된다고
+  FR: Je dois bien boucler les choses, je te dis.
+  EN: I'm supposed to wrap things up properly, I'm telling you.
+
+[12:58]
+  KO: 하여튼 꼴음소리 또 들렸어?
+  FR: Bref, vous avez encore entendu le gargouillis ?
+  EN: Anyway, did you hear the growl again?
+
+[13:03]
+  KO: 그래요 사실 옆에 고양이가 있어
+  FR: Bon d'accord, en fait il y a un chat à côté de moi.
+  EN: Okay, fine, actually there's a cat next to me.
+
+[13:06]
+  KO: 지금 고양이가 계속 에웅 에웅 되네
+  FR: En ce moment, le chat n'arrête pas de faire « eung eung ».
+  EN: Right now, the cat keeps going "eung eung."
+
+
+— [13:10] ────────────────────────────────────────
+
+
+[13:10]
+  KO: 고양이가 옆에 있어서 그런거니까
+  FR: C'est parce que le chat est à côté de moi,
+  EN: It's because the cat is next to me, so
+
+[13:14]
+  KO: 공개는 안할거야
+  FR: alors je ne le rendrai pas public.
+  EN: I won't make it public.
+
+[13:24]
+  KO: 하여튼 오늘 하루
+  FR: Bref, aujourd'hui,
+  EN: Anyway, today,
+
+[13:26]
+  KO: 기나긴 하루가
+  FR: cette interminable journée
+  EN: this long, long day
+
+[13:28]
+  KO: 또 이렇게 끝이 나고
+  FR: se termine ainsi
+  EN: is ending like this
+
+[13:30]
+  KO: 추억이 됩니다
+  FR: et devient un souvenir.
+  EN: and becoming a memory.
+
+[13:33]
+  KO: 잘가라 즐거웠다
+  FR: Au revoir, c'était super.
+  EN: Goodbye, that was fun.
+
+[13:37]
+  KO: 우리 멍청이 무무들
+  FR: Mes Twits de MooMoo.
+  EN: My Twits, my MooMoos.
+
+[13:42]
+  KO: 응원해줘서 너무 고맙고
+  FR: Merci infiniment pour votre soutien,
+  EN: Thank you so much for cheering me on,
+
+[13:47]
+  KO: 모모들이랑 멍청이들이랑 모두 즐거운 시간이 됐길 바래
+  FR: J'espère que les MooMoos et les Twits ont tous passé un bon moment.
+  EN: I hope the MooMoos and the Twits all had a good time.
+
+[14:04]
+  KO: 추억이 또 하나 추가가 됐다
+  FR: Un souvenir de plus s'est ajouté.
+  EN: Another memory has been added.
+
+
+— [14:13] ────────────────────────────────────────
+
+
+[14:13]
+  KO: 내년은 또 어떤 일들이 기다리고 있을지
+  FR: L'année prochaine, quelles choses nous attendent encore,
+  EN: Next year, what kinds of things are waiting for us,
+
+[14:18]
+  KO: 진짜
+  FR: vraiment,
+  EN: really,
+
+[14:22]
+  KO: 기대된다
+  FR: j'ai hâte.
+  EN: I can't wait.
+
+[14:32]
+  KO: 미래 걱정은 나중에 하고
+  FR: Je m'inquiéterai de l'avenir plus tard,
+  EN: I'll worry about the future later,
+
+[14:35]
+  KO: 오늘 뭐 먹을지 걱정부터 해야겠다
+  FR: je dois d'abord me soucier de ce que je vais manger aujourd'hui.
+  EN: I should worry first about what I'm going to eat today.
+
+[14:38]
+  KO: 배는 또 왜 이렇게 꼬르륵 거리는지
+  FR: Et pourquoi mon ventre gargouille encore autant ?
+  EN: And why is my stomach growling so much again?
+
+[14:40]
+  KO: 걱정을 먼저 해야 될 것 같아
+  FR: Je crois que je dois m'en soucier en premier.
+  EN: I think that's what I need to worry about first.
+
+[14:53]
+  KO: 고마워 토요일인데
+  FR: Merci, alors qu'on est samedi.
+  EN: Thank you, even though it's Saturday.
+
+[14:55]
+  KO: 지금 몇 시야? 8시 11분이지?
+  FR: Il est quelle heure ? 8 h 11, c'est ça ?
+  EN: What time is it now? It's 8:11, right?
+
+[14:59]
+  KO: 즐거운 토요일 보내시고요.
+  FR: Passez un bon samedi,
+  EN: Have a great Saturday,
+
+[15:03]
+  KO: 맛있는 거 많이 먹고
+  FR: mangez plein de bonnes choses,
+  EN: eat lots of good food,
+
+[15:06]
+  KO: 혼자 보내고 있는
+  FR: ceux d'entre vous qui le passent seuls,
+  EN: those of you spending it alone,
+
+[15:08]
+  KO: 또 멍청이들이 있다면
+  FR: s'il y a aussi des Twits parmi vous,
+  EN: if there are Twits among you too,
+
+[15:14]
+  KO: 그냥 조용한
+  FR: j'espère que vous aurez simplement un week-end tranquille
+  EN: I hope you have a simply quiet
+
+
+— [15:16] ────────────────────────────────────────
+
+[15:16]
+  KO: 마음의 평안함이 기뜨는
+  FR: où la paix du cœur s'installe,
+  EN: weekend where peace of mind dwells,
+
+[15:18]
+  KO: 그런 힐링되는 주말이 되길 바라고
+  FR: un week-end ressourçant, c'est ce que je souhaite.
+  EN: that kind of healing weekend is what I hope for,
+
+[15:23]
+  KO: 또 연말이라고
+  FR: Et puisque c'est la fin de l'année,
+  EN: And since it's year-end,
+
+[15:26]
+  KO: 술 많이 먹는 또 여기 이제 할미들 많을 텐데
+  FR: il y en a qui boivent beaucoup, et ici, il doit y avoir plein de mémés,
+  EN: some of you drink a lot, and here there must be lots of grannies,
+
+[15:31]
+  KO: 건강 잘 유의하면서
+  FR: alors faites bien attention à votre santé,
+  EN: so take good care of your health,
+
+[15:33]
+  KO: 예전에 너희들이 아니잖아
+  FR: vous n'êtes plus ce que vous étiez avant.
+  EN: you're not who you used to be.
+
+[15:38]
+  KO: 몸 생각하면서 적당히 마시길 바랄게
+  FR: Pensez à votre corps et buvez avec modération, je vous le souhaite.
+  EN: Think of your bodies and drink in moderation, I hope.
+
+[15:43]
+  KO: 아니다 조금이라도 젊을 때 그냥 먹어
+  FR: Non, finalement, tant que vous êtes jeunes, buvez donc.
+  EN: No, actually, while you're still young, just drink.
+
+[15:46]
+  KO: 먹고 되어봐야 이제 알아서 조절을 잘하잖아
+  FR: C'est seulement après avoir bu et en être passé par là qu'on apprend à se modérer tout seul, vous savez.
+  EN: It's only after you've drunk and been through it that you learn to control it yourself, you know.
+
+[15:52]
+  KO: 내가 뭐라고 너희들한테 조절하라 말아야
+  FR: Qui suis-je pour vous dire de vous modérer ?
+  EN: Who am I to tell you to control yourselves?
+
+[15:55]
+  KO: 이런 건 좀 아닌 것 같아
+  FR: Je trouve que ce n'est pas très approprié.
+  EN: I don't think that's quite right.
+
+[15:57]
+  KO: 열심히 지금을 즐기길 바랄게
+  FR: Je vous souhaite de profiter à fond du moment présent.
+  EN: I hope you enjoy the present to the fullest.
+
+[16:04]
+  KO: 진지한 얼굴로 이런 말 할 때 웃기다고?
+  FR: Vous dites que c'est drôle quand je dis ça avec un visage sérieux ?
+  EN: You say it's funny when I say this with a serious face?
+
+[16:07]
+  KO: 진지하니까. 난 진심으로 당신들의 건강과 평안과 행복을 바라는 한 사람이니까. 정말로.
+  FR: Parce que je suis sérieuse. Parce que je suis quelqu'un qui souhaite sincèrement votre santé, votre paix et votre bonheur. Vraiment.
+  EN: Because I'm serious. Because I'm someone who sincerely wishes for your health, peace, and happiness. Really.
+
+
+— [16:20] ────────────────────────────────────────
+
+[16:20]
+  KO: Promise. 하여튼.
+  FR: Promise. Bref.
+  EN: Promise. Anyway.
+
+[16:28]
+  KO: 나 생명대사. 맞아. 나 생명대사로서 명한다.
+  FR: Moi, ambassadrice de la vie. C'est vrai. En tant qu'ambassadrice de la vie, j'ordonne :
+  EN: Me, ambassador of life. That's right. As ambassador of life, I decree:
+
+[16:38]
+  KO: 즐겁게 살거라. 알았느냐.
+  FR: vivez joyeusement. Est-ce compris ?
+  EN: live joyfully. Understood?
+
+[16:49]
+  KO: 저 지금 한국어 공부하고 있어요
+  FR: « J'apprends le coréen en ce moment,
+  EN: "I'm studying Korean right now,
+
+[16:51]
+  KO: 언니가 말하는 걸
+  FR: pour saisir ce que dit eonni
+  EN: to catch what eonni says
+
+[16:54]
+  KO: 번역 없이
+  FR: sans traduction,
+  EN: without translation,
+
+[16:55]
+  KO: 이해할 수 있을 때까지 꼭
+  FR: et je continuerai à coup sûr jusqu'à comprendre. »
+  EN: and I'll definitely keep going until I can understand."
+
+[16:57]
+  KO: 아니야 이해 안 해도 돼
+  FR: Non, pas besoin de comprendre.
+  EN: No, you don't need to understand.
+
+[16:59]
+  KO: 다
+  FR: Tout,
+  EN: All of it,
+
+[17:01]
+  KO: 요란스러운 말들이니까
+  FR: ce ne sont que des paroles tapageuses.
+  EN: it's just noisy nonsense.
+
+[17:08]
+  KO: 그렇게 말 또박또박 잘하는 거 10년 만에 처음 봤어
+  FR: « C'est la première fois en 10 ans que je te vois parler aussi distinctement. »
+  EN: "It's the first time in 10 years I've seen you speak this clearly."
+
+[17:12]
+  KO: 그치?
+  FR: Pas vrai ?
+  EN: Right?
+
+[17:16]
+  KO: 또 막상 가려니까 아쉬운데
+  FR: Mais maintenant qu'il faut vraiment partir, ça me fait un pincement au cœur,
+  EN: But now that I'm actually about to go, I feel wistful,
+
+[17:18]
+  KO: 고고바 해야지
+  FR: mais il faut dire « good goodbye ».
+  EN: but I have to say 'good goodbye'.
+
+
+— [17:21] ────────────────────────────────────────
+
+
+[17:21]
+  KO: 나의 이 배를 얼른 잠재워볼게
+  FR: Je vais vite endormir ce ventre.
+  EN: I'll hurry up and put this stomach of mine to sleep.
+
+[17:25]
+  KO: 안녕 좋은 꿈 꿔
+  FR: Salut, fais de beaux rêves.
+  EN: Bye, sweet dreams.
+
+[17:29]
+  KO: 안 돼. 이따가는 맨정신이 아닐 거야.
+  FR: Non, ça ne va pas. Tout à l'heure, je ne serai pas sobre.
+  EN: No way. I won't be sober later.
+
+[17:35]
+  KO: 아, 아, 또 꼴로...
+  FR: Ah, ah, encore un gargouillis...
+  EN: Ah, ah, another growl...
+
+[17:37]
+  KO: 낭만적이게 마무리하려고 했는데 또 꼴로 때...
+  FR: J'essayais de finir sur une note romantique, mais encore un gargouillis...
+  EN: I was trying to finish on a romantic note, but another growl...
+
+[17:40]
+  KO: 잠깐만 간에 있어봐, 알았지?
+  FR: Attends un peu, reste tranquille là-dedans, d'accord ?
+  EN: Hold on, just stay put in there, okay?
+
+[17:44]
+  KO: 이렇게, 잠깐, 이렇게 막자.
+  FR: Comme ça, attends, je vais le bloquer comme ça.
+  EN: Like this, wait, let me hold it back like this.
+
+[17:55]
+  KO: 올 한 해 나 응원해주고
+  FR: Merci de m'avoir soutenue toute cette année,
+  EN: Thank you for cheering me on all year,
+
+[18:00]
+  KO: 어떻게 보면 뒷바라지인 것 같기도 하고
+  FR: et d'une certaine façon, on peut même dire que vous avez été là en coulisses pour moi,
+  EN: and in a way, it's almost like you were looking after me behind the scenes,
+
+[18:04]
+  KO: 해줘서 고마워. 안녕.
+  FR: merci pour tout ça. Au revoir.
+  EN: thank you for that. Goodbye.
+
