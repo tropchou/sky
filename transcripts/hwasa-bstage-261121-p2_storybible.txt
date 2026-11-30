@@ -1,0 +1,94 @@
+STORY BIBLE — 261121 Hwasa b.stage Live #2
+Source: https://www.youtube.com/watch?v=DrxuXvBf9I8
+Generated: 2026-11-28T22:26:55.728979
+Model: claude-sonnet-5-5
+============================================================
+
+STORY BIBLE: Korean livestream transcript (207 segments, ~18 min)
+
+1. CHARACTERS / SPEAKERS
+
+- **Main speaker (the streamer)**
+  - Hwasa, a female in her 30s, is a K-pop singer.
+  - Hwasa is a soloist and also a member of the kpop girl group Mamamoo
+  - She refers to "마마무 콘서트" (Mamamoo concert) and calls her Mamamoo fans "무무" (MooMoo, Mamamoo's fandom name) and "모모들". 
+  - She also calls her solo fans "멍청이들" (affectionately, "Twits") and "할미들" (jokingly, "grannies").
+  - Pronouns: she/her, elle in the third person. In direct address, use "you" and "vous"/"tu" as explained in section 5.
+- **"언니" (eonni, "older sister")** (segs 45-47, 185)
+  - Seg 45-47: someone offstage, an older female friend, member or staff, whom she calls "언니" (segs 42-43, "누구세요?", suggest a knock or intrusion).
+  - Seg 185: "언니" is how a foreign fan addresses the streamer.
+  - Keep "eonni" in English. In French, keep "unnie/eonni" or use "grande sœur" only if it is clearly literal.
+- **Fans / chat viewers**
+  - Collectively "무무/모모/멍청이들". The streamer reads or reacts to comments.
+  - Segs 183-190 and 192-193 are probably her reading or paraphrasing chat comments. Example: a foreign fan says "I'm studying Korean now so I can understand you without translation," and she jokes "no, you don't need to, it's all noisy nonsense."
+- **Cat**: Present beside her (segs 129-133). She claims the "에웅 에웅" noises are the cat.
+
+2. SETTING & CONTEXT
+
+- **Where:** a hotel or accommodation in Japan after the 2026 MAMA Awards where she performed "So Cute" and "Good Goodbye". In seg 95 she says "한국 가서" ("when I get to/back to Korea").
+- **When:** A Saturday around 8:00-8:15 PM (seg 98 "8시 넘었네", seg 156 "8시 11분", seg 155 "토요일"). It is late November, year-end (segs 105, 165), shortly after the MAMA Awards.
+- **Format:** Casual solo live chat with fans combined with a mukbang-style snack session. She eats sweet potato dipped in yogurt and "딸기워터" (strawberry water), plus a possible chocolate bar. Her stomach growls on air, which becomes a running joke.
+- **Purpose:** Chat with fans, wrap up the year, and say thanks and goodbye.
+
+3. KEY EVENTS
+
+- seg 1-4: Mic/stream check ("됐어?", "is it working?"). The live chat is not cooperating.
+- seg 5-7: Her stomach growls audibly. She tells it to stop and decides to go eat after the stream.
+- seg 9-22: Embarrassed about the loud growling. She speculates the mic "picks up sound loudly" (수음). She says "pretend you didn't hear it."
+- seg 24-29: She hasn't eaten much for days and decides to eat sweet potato "a little." It turns into a mukbang.
+- seg 32-40: She looks at the sweet potatoes ("시커먼 고구마", dark-colored) and eats one: "맛있다".
+- seg 41-47: She props up the yogurt. An unexpected visitor ("누구세요?") appears. She tells "언니" she is doing a live with fans.
+- seg 48-62: Her signature combination: sweet potato dipped in yogurt. She then tries strawberry water.
+- seg 64-65: She regrets the carbs, since she plans to eat meat afterward.
+- seg 69-83: Stomach noises continue even after eating. She wonders if it isn't hunger but the sweet potato and yogurt.
+- seg 84-94: She considers a chocolate bar, then stops eating: "이제 살 것 같애."
+- seg 95-97: Craving grilled "보호구이" when she returns to Korea (see ambiguities).
+- seg 105-120: Year-end reflection speech: wrapping up the year well, finishing the upcoming Mamamoo concerts (closing out the 4WARD World Tour), not lingering on past feelings, moving forward.
+- seg 121-122: Joking "쩔스 마인드" ("어쩔 수 없지").
+- seg 123-134: More growling. She blames the cat and says she won't "release" it (won't make it public).
+- seg 136-146: Thanks to the fans: the day becomes a memory.
+- seg 147-154: Looks forward to next year, then jokes that dinner is a more urgent worry than the future.
+- seg 157-176: Weekend and year-end wishes. She tells fans who are drinking to look after their health, then reverses herself and says to enjoy being young.
+- seg 177-182: Fans say her serious face is funny. She insists she is sincere ("Promise") and delivers a mock decree as "생명대사" (see terminology).
+- seg 183-193: Reading fan comments about learning Korean; "10 years and I've never seen you speak so clearly."
+- seg 196-204: Goodbye. She is reluctant to leave and wants to calm her stomach, but it growls again and spoils her "romantic" ending.
+- seg 205-207: Final thanks for a year of support ("뒷바라지") and goodbye.
+
+4. TERMINOLOGY & PROPER NOUNS
+
+- **마마무 (Mamamoo):** her group. Keep the name.
+- **무무 / 모모들 (MooMoo / "Momo"):** fandom names. Keep "MooMoo". "모모들" is probably a variant or ASR slip, so render it "MooMoos/fans" for consistency.
+- **멍청이(들):** literally "Twits." It is a term of affection here. Suggested rendering: "Twits" in English, "my Twits / mes Twits" in French.
+- **할미들:** "grannies." A teasing term for older fans.
+- **언니 (eonni):** see section 1.
+- **먹방 (mukbang):** keep it.
+- **딸기워터:** strawberry water, probably a branded or cafe drink. Translate literally ("strawberry water").
+- **고구마 (goguma):** sweet potato. Translate it, no need to keep the Korean.
+- **쩔스 마인드:** a meme from "어쩔 수 없지" ("it can't be helped"), a shrug-it-off mindset. Suggested: "whatever-it-is mindset / 'it is what it is' mindset."
+- **구구바이 / 고고바:** cutesy "goodbye" ("bye-bye").
+- **생명대사 (seg 181):** probably "생명의 대사/大使," a mock title such as "ambassador of life." Her decree is "즐겁게 살거라. 알았느냐." Render the archaic tone as "I decree: live joyfully. Understood?"
+- **꼬르륵 / 꼴 / 꼴음소리:** stomach growl. "꼴" and "꼴로" in segs 123, 128, 201 and 202 look like clipped or garbled "꼬르륵".
+- **수음 (seg 15):** a mic term meaning "sound pickup." It means her mic picks up sound too well.
+- **에웅 에웅:** cat meowing, onomatopoeia.
+- **Promise:** English in the original; keep it.
+- **Honorifics:** Keep "eonni" and render it as a name or term of address. Do not add "Mr/Ms."
+
+5. TRANSLATION NOTES
+
+- **Register:**
+  - Mostly casual 반말, either talking to herself or to close fans. In English use casual contractions and in French use "tu".
+  - When she addresses chat more politely (segs 105-120, 157-158, 178, 184), she uses 존댓말 ("-ㅂ니다", "-요"). Keep this friendly and polished in English, and use "vous" in French only for those moments.
+  - Seg 184 ("한국어 공부하고 있어요") is the fan's voice, not hers.
+- **Tone:** Humorous, self-deprecating, warm. Embarrassment ("민망한데?", "창피하다") plays against sincere gratitude. The mock-solemn bits (segs 177-182) are deliberate comedy.
+- **Fragmented ASR lines:** Many segments are single words or pieces of a sentence (e.g., "배에서 너무 화장실" → "가고 싶지도 않는데"). Combine them into natural sentences.
+- **Ambiguities to watch:**
+  1. **seg 96-97 "보호구이":** likely an ASR error. Seg 104 mentions 복어 (pufferfish), and seg 64 says "고기 먹을 거" (meat). It may be "복어구이" (grilled pufferfish) or another grilled dish. Hedge, e.g., "grilled [pufferfish?]".
+  2. **seg 30 "멍청이 되면":** probably garbled, perhaps "먹방 되면".
+  3. **seg 34 "양패네":** unclear. It may refer to the sweet potato's appearance (e.g., split or dented). Translate loosely or omit.
+  4. **seg 162 "기뜨는":** typo for "깃드는" ("dwelling in / filled with").
+  5. **seg 172-173:** "먹고 되어봐야 이제 알아서 조절을 잘하잖아" is garbled. The meaning is roughly "once you've drunk enough and grown up, you learn to control it yourself."
+  6. **seg 200 "맨정신이 아닐 거야":** "I won't be sober later," meaning she plans to drink after the stream.
+  7. **seg 206 "뒷바라지":** support behind the scenes, like a caretaker. Keep it warm, not clinical.
+  8. **seg 183-193:** Speaker alternates between a fan's message and her response. Mark quoted comments clearly where context allows.
+  9. **seg 42-47, 177, 192-194:** Unclear whether she is speaking to someone in the room or to chat. Use "you" neutrally.
+- **Recurring jokes:** the stomach growls, blaming the cat, and being "serious" while being silly. Keep wording consistent each time ("growl/gargouillis").
