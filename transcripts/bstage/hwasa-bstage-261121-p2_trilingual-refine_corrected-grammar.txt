@@ -1,0 +1,5326 @@
+=== [0:00] 지금은? ===
+meaning: How about now?
+tone: Casual 반말, checking the stream or mic at the start.
+--- word ---
+term: 지금은?
+type: adverb/noun + topic particle
+breakdown: 지금 + 은
+meaning: now / as for now
+notes: 지금 means 'now' (this exact moment). 은 is a topic particle that contrasts with before, so it means 'what about now?'. Casual, clipped question with no verb; rising intonation makes it a question. 이제 means 'now (from here on)' and is about change of state, while 지금 is just the present moment.
+--- grammar ---
+pattern: Noun + 은/는? (elliptical question)
+meaning: Asks 'what about X?' by using the topic particle alone
+example: 점심은? (What about lunch?)
+level: Beginner
+
+=== [0:08] 됐지? ===
+meaning: It works now, right?
+tone: Casual 반말, seeking confirmation during a stream check.
+--- word ---
+term: 됐지?
+type: verb + sentence ending
+breakdown: 되다 (to work/be done) + 었 (past, contracted 됐) + 지
+meaning: it's working/done, right?
+notes: 됐 is the contraction of 되었 (became/worked out). 지 at the end seeks agreement, like 'right?' or 'isn't it?'. Casual 반말; add 요 (됐죠?) to be polite. 되다 here means 'to function OK'.
+--- grammar ---
+pattern: Verb stem + -지? (tag question)
+meaning: Seeks confirmation, like 'right?'
+example: 맛있지? (It's tasty, right?)
+level: Beginner
+
+=== [0:11] 됐어? ===
+meaning: Is it working?
+tone: Casual 반말, direct check on whether the stream or mic is OK.
+--- word ---
+term: 됐어?
+type: verb + sentence ending
+breakdown: 되다 + 었 (됐) + 어
+meaning: did it work? / is it OK?
+notes: 됐 is the contraction of 되었 (became). 어 is the casual question ending. Compared with 됐지?, which expects a yes, 됐어? is a more neutral question. 됐어 can also mean 'no thanks / enough' in a statement with falling tone, so intonation matters.
+
+=== [0:18] 라이브도 도와주질 않네. 됐어? ===
+meaning: Even the live stream won't help me. Is it working?
+tone: Casual, mildly grumbling and humorous; a stream glitch complaint.
+--- word ---
+term: 라이브도
+type: noun + particle
+breakdown: 라이브 + 도
+meaning: even the live (stream)
+notes: 라이브 is a loanword from English 'live'. 도 means 'also/even'. Here it implies 'even the live isn't cooperating, on top of everything else'.
+--- word ---
+term: 도와주질
+type: verb + particle
+breakdown: 도와주다 (to help) + 질 (contraction of 지를)
+meaning: help (emphasized)
+notes: 도와주다 means 'to help (someone)'. 질 is the contraction of 지를, which is used to emphasize the negative in -지 않다. Colloquial, so you hear it often in speech but rarely in formal writing.
+--- word ---
+term: 않네
+type: verb ending
+breakdown: 않다 (not do) + 네
+meaning: doesn't, I see
+notes: 않다 is the auxiliary verb for negation. 네 expresses mild surprise or a fresh observation, with a grumbling tone here. Casual 반말.
+--- word ---
+term: 됐어?
+type: verb + sentence ending
+breakdown: 되다 + 었 (됐) + 어
+meaning: is it working?
+notes: 됐 is the contraction of 되었. A casual question asking whether it works now.
+--- grammar ---
+pattern: -지 않다 (negation), emphatic -지를 않다
+meaning: Long-form negation 'does not'; adding 를 (or 질) stresses it
+example: 먹지를 않아요. (He just doesn't eat.)
+level: Intermediate
+--- grammar ---
+pattern: -네
+meaning: Exclamation about something newly noticed
+example: 비가 오네. (Oh, it's raining.)
+level: Beginner
+
+=== [0:24] 됐어? ===
+meaning: Is it working?
+tone: Casual 반말, direct check on whether the stream or mic is OK.
+--- word ---
+term: 됐어?
+type: verb + sentence ending
+breakdown: 되다 + 었 (됐) + 어
+meaning: did it work? / is it OK?
+notes: 됐 is the contraction of 되었 (became). 어 is the casual question ending. Compared with 됐지?, which expects a yes, 됐어? is a more neutral question. 됐어 can also mean 'no thanks / enough' in a statement with falling tone, so intonation matters.
+
+=== [0:29] 배에서 꼬르륵 소리나? 아 진짜. ===
+meaning: Is my stomach growling? Ugh, seriously.
+tone: Casual, embarrassed and self-directed; part of the running stomach growl joke.
+--- word ---
+term: 배에서
+type: noun + particle
+breakdown: 배 + 에서
+meaning: from the stomach
+notes: 배 means stomach/belly (it also means pear and boat, with context deciding). 에서 marks the source of a sound or action, so 'from my stomach'.
+--- word ---
+term: 꼬르륵
+type: onomatopoeia
+breakdown: 
+meaning: rumble (stomach growl)
+notes: Sound word for a stomach growling. Korean has many such mimetic words, and 꼬르륵 is the standard one.
+--- word ---
+term: 소리나?
+type: noun + verb
+breakdown: 소리 (sound) + 나다 (to come out) + 아 → 나
+meaning: does a sound come out?
+notes: 소리가 나다 means 'a sound occurs'. The 가 particle is dropped in casual speech. Casual question ending 나? here is just 나다 in the 반말 form with rising intonation.
+--- word ---
+term: 아
+type: interjection
+breakdown: 
+meaning: ugh / oh
+notes: A reaction sound, here showing embarrassment or annoyance.
+--- word ---
+term: 진짜
+type: adverb/interjection
+breakdown: 
+meaning: seriously / really
+notes: Very common casual word. Standing alone like this it means 'ugh, seriously' or 'for real'. More polite or formal alternative: 정말.
+--- grammar ---
+pattern: Noun + 소리(가) 나다
+meaning: A sound of X is heard / comes out
+example: 발소리가 나요. (I hear footsteps.)
+level: Beginner
+
+=== [0:32] 그만해. ===
+meaning: Stop it.
+tone: Casual 반말 command, jokingly said to her own stomach.
+--- word ---
+term: 그만해
+type: verb phrase
+breakdown: 그만하다 (to stop) + 어 → 해
+meaning: stop (it)
+notes: 그만하다 means to quit or stop doing something. The 반말 command form, so only for close people or, as here, her own stomach. Polite version: 그만하세요. 그만 can also stand alone as an adverb meaning 'enough'.
+--- grammar ---
+pattern: Verb + -어/아 (casual imperative)
+meaning: An informal command, same form as the casual statement
+example: 빨리 해. (Do it quickly.)
+level: Beginner
+
+=== [0:33] 아, 눈치 없이. ===
+meaning: Ah, how tactless of you.
+tone: Casual, playful scolding of her stomach.
+--- word ---
+term: 아
+type: interjection
+breakdown: 
+meaning: ah / ugh
+notes: A reaction sound showing exasperation.
+--- word ---
+term: 눈치
+type: noun
+breakdown: 
+meaning: social awareness, reading the room
+notes: 눈치 is a key Korean cultural idea, meaning the ability to sense others' moods and the situation. 눈치 없다 means 'to be oblivious/tactless', while 눈치 있다 or 눈치가 빠르다 means to be perceptive.
+--- word ---
+term: 없이
+type: adverb
+breakdown: 없다 (to not exist) + 이
+meaning: without / lacking
+notes: Adverb form of 없다. 눈치 없이 means 'without any tact', describing how the stomach is acting. The sentence is incomplete, implying something like 'growling without any tact'.
+--- grammar ---
+pattern: Noun + 없이
+meaning: Without X
+example: 설명 없이 갔어요. (He left without explanation.)
+level: Beginner
+
+=== [0:41] 이거 끊고 가야지. 밥 먹으러. ===
+meaning: I should end this and go. To eat.
+tone: Casual, self-talk; the second half is an afterthought explaining the purpose.
+--- word ---
+term: 이거
+type: pronoun
+breakdown: 이것 + 이 → 이거 (colloquial)
+meaning: this
+notes: 이거 is the spoken contraction of 이것. Here it refers to the live stream, so 'this (stream)'. The object particle 를 is dropped in casual speech.
+--- word ---
+term: 끊고
+type: verb + connective
+breakdown: 끊다 (to cut off) + 고
+meaning: cut off and…
+notes: 끊다 means to cut, hang up, or quit (e.g., a call or habit). Here it means ending the broadcast. 고 links it to the following action: 'cut this and go'.
+--- word ---
+term: 가야지
+type: verb + ending
+breakdown: 가다 (to go) + 아야지
+meaning: I should go / I'd better go
+notes: -아야지 expresses a self-directed resolution or obligation, like 'I gotta go'. Casual 반말, often said to oneself. It is a softer version of -아야 해.
+--- word ---
+term: 밥
+type: noun
+breakdown: 
+meaning: meal / cooked rice
+notes: 밥 literally means cooked rice but widely means 'a meal'. 밥 먹다 is 'to eat a meal'.
+--- word ---
+term: 먹으러
+type: verb + connective
+breakdown: 먹다 (to eat) + 으러
+meaning: in order to eat
+notes: -(으)러 expresses purpose and is used only with movement verbs like 가다 and 오다. Here it is said as an afterthought after 가야지.
+--- grammar ---
+pattern: -(으)러 가다
+meaning: Go in order to do something
+example: 영화 보러 가요. (I'm going to watch a movie.)
+level: Beginner
+--- grammar ---
+pattern: -아/어야지
+meaning: I should / I must (self-resolution, casual)
+example: 이제 자야지. (I should sleep now.)
+level: Intermediate
+
+=== [0:47] 소리가 크게 들리나 봐. ===
+meaning: The sound seems to be coming through loud, I guess.
+tone: Casual 반말, musing to herself about her stomach growl being audible.
+--- word ---
+term: 소리가
+type: noun + subject particle
+breakdown: 소리 + 가
+meaning: the sound
+notes: 가 marks the subject. Here 소리 refers to her stomach growl picked up by the mic. Casual and neutral.
+--- word ---
+term: 크게
+type: adverb
+breakdown: 크다 (to be big/loud) + 게
+meaning: loudly
+notes: -게 turns an adjective into an adverb. 크다 means big or loud, depending on the noun. Alternative: 시끄럽게 means noisily.
+--- word ---
+term: 들리나
+type: verb + connective ending
+breakdown: 들리다 (to be heard) + 나
+meaning: seems to be heard
+notes: 들리다 is the passive of 듣다 (to listen). -나 is used with 보다 to express a guess. Don't confuse 들리다 (be audible) with 듣다 (listen).
+--- word ---
+term: 봐
+type: auxiliary adjective, casual ending
+breakdown: 보다 + 아/어 → 봐
+meaning: it seems / I guess
+notes: -나 보다 means 'it seems that', based on indirect evidence. In 반말 it's 봐, and in polite speech it's 봐요. It is used for guesses about situations, not for strong certainty.
+--- grammar ---
+pattern: V/A + (으)나 보다
+meaning: It seems that... (a guess based on evidence)
+example: 비가 오나 봐. (It seems to be raining.)
+level: Intermediate
+
+=== [0:50] 어? 어, 이거. ===
+meaning: Huh? Oh, this.
+tone: Casual, reactive, a fragment as she notices something.
+--- word ---
+term: 어?
+type: interjection
+breakdown: 
+meaning: huh?
+notes: A casual exclamation of surprise or noticing something. Used in 반말 settings. Don't use it to superiors in formal contexts.
+--- word ---
+term: 어,
+type: interjection
+breakdown: 
+meaning: oh / yeah
+notes: A filler that can mean 'yes' or 'oh' in casual speech. Here it acts as a pause while she thinks.
+--- word ---
+term: 이거
+type: pronoun
+breakdown: 이것 + 이 contracted → 이거
+meaning: this (thing)
+notes: Colloquial form of 이것 (this thing). Spoken Korean uses 이거 much more often than 이것. Pointing at the mic or the situation.
+
+=== [0:54] 민망한데? ===
+meaning: This is embarrassing, isn't it?
+tone: Casual, self-deprecating, mildly embarrassed about the growl.
+--- word ---
+term: 민망한데?
+type: adjective + ending
+breakdown: 민망하다 (to be embarrassed/awkward) + -ㄴ데
+meaning: it's embarrassing, you know
+notes: 민망하다 means awkward or embarrassed, often when you feel sheepish. -ㄴ데 with rising intonation softens a comment and seeks sympathy. Similar: 창피하다 (to be ashamed or embarrassed), which is stronger and more about public shame.
+--- grammar ---
+pattern: A + (으)ㄴ데?
+meaning: Casual comment or reaction that invites a response, 'it's X, you know'
+example: 이거 맛있는데? (This is tasty, you know.)
+level: Intermediate
+
+=== [0:56] 엄청 크게 들려? 나한테는 작게 들렸는데? ===
+meaning: Does it sound really loud? To me it sounded quiet, though.
+tone: Casual 반말, checking with viewers, a bit puzzled. The second sentence trails with -는데.
+--- word ---
+term: 엄청
+type: adverb
+breakdown: 
+meaning: really, extremely
+notes: Colloquial intensifier, very common in speech. Similar: 너무 (too/very), 진짜 (really). Casual rather than formal.
+--- word ---
+term: 크게
+type: adverb
+breakdown: 크다 + 게
+meaning: loudly
+notes: -게 makes the adjective adverbial. Here 크다 describes volume.
+--- word ---
+term: 들려?
+type: verb + casual ending
+breakdown: 들리다 + 어
+meaning: can you hear it? / does it sound?
+notes: Casual question ending -아/어 with rising intonation. 들리다 is the passive form of 듣다 and means to be audible.
+--- word ---
+term: 나한테는
+type: pronoun + particle + topic particle
+breakdown: 나 + 한테 + 는
+meaning: to me (as for me)
+notes: 한테 means 'to/for (a person)', casual form of 에게. 는 adds contrast: 'to me, as opposed to you'.
+--- word ---
+term: 작게
+type: adverb
+breakdown: 작다 (to be small/quiet) + 게
+meaning: quietly
+notes: The opposite of 크게. 작다 can describe volume as well as size.
+--- word ---
+term: 들렸는데?
+type: verb + ending
+breakdown: 들리다 + 었 + 는데
+meaning: it sounded (quiet), though
+notes: -었- is past tense. -는데 sets up a contrast or leaves the thought open, a softening, trailing ending common in casual speech.
+--- grammar ---
+pattern: V + 는데
+meaning: Background or contrast connective, often used as a softened sentence ending
+example: 나는 괜찮은데... (I'm fine, though...)
+level: Intermediate
+
+=== [0:59] 여기가 소리가 좀 크게 들리나 봐. ===
+meaning: It seems the sound comes through a bit loud here.
+tone: Casual 반말, speculating about the mic or room.
+--- word ---
+term: 여기가
+type: pronoun + subject particle
+breakdown: 여기 + 가
+meaning: this place / here
+notes: 여기 means here. 가 marks the topic of the situation. Here it means the place, such as her mic or room, where sound is loud.
+--- word ---
+term: 소리가
+type: noun + subject particle
+breakdown: 소리 + 가
+meaning: the sound
+notes: Double subject structure: 여기가 소리가 means 'in this place, the sound...'. This is common in Korean, where a place is the topic and the thing described is the subject.
+--- word ---
+term: 좀
+type: adverb
+breakdown: 조금 contracted → 좀
+meaning: a bit
+notes: Contraction of 조금 (a little). Also softens statements and requests in casual speech.
+--- word ---
+term: 크게
+type: adverb
+breakdown: 크다 + 게
+meaning: loudly
+notes: Adverb form of 크다.
+--- word ---
+term: 들리나
+type: verb + connective ending
+breakdown: 들리다 + 나
+meaning: seems to be heard
+notes: Used with 보다 to guess from evidence.
+--- word ---
+term: 봐
+type: auxiliary adjective, casual ending
+breakdown: 보다 + 아 → 봐
+meaning: seems / I guess
+notes: -나 보다 expresses a guess. In polite speech it's 봐요.
+--- grammar ---
+pattern: V/A + (으)나 보다
+meaning: It seems that...
+example: 여기가 시끄러운가 봐. (It seems noisy here.)
+level: Intermediate
+
+=== [1:02] 수음이 크게 되나봐 ===
+meaning: I guess the mic picks up sound loudly.
+tone: Casual 반말, technical guess to explain the growl.
+--- word ---
+term: 수음이
+type: noun + subject particle
+breakdown: 수음 + 이
+meaning: sound pickup
+notes: 수음 is a technical audio term (收音) for how a microphone captures sound. It is not everyday vocabulary. Don't confuse it with similar-looking words that have other meanings.
+--- word ---
+term: 크게
+type: adverb
+breakdown: 크다 + 게
+meaning: loudly
+notes: Adverb form describing how the pickup happens.
+--- word ---
+term: 되나봐
+type: verb + ending
+breakdown: 되다 (to become/work out) + 나 보다 + 아
+meaning: it seems to be done / happen
+notes: Written without a space here, but normally 되나 봐. 되다 here means 'to happen' for sound pickup. Informal, spoken style.
+--- grammar ---
+pattern: V/A + 나 보다
+meaning: It seems that...
+example: 잘 되나 봐. (It seems to be going well.)
+level: Intermediate
+
+=== [1:07] 못들은걸로 해 ===
+meaning: Pretend you didn't hear it.
+tone: Casual 반말 command, playful and embarrassed, speaking to fans.
+--- word ---
+term: 못들은걸로
+type: verb phrase + particle
+breakdown: 못 듣다 + 은 + 것 + 으로 → 못 들은 걸로
+meaning: as something not heard
+notes: Normally spaced 못 들은 걸로. 걸로 is the contraction of 것으로 (as the thing that). 못 means 'couldn't', so it means you were unable to hear. Common phrase: ~한 걸로 하다 means 'treat it as if...'.
+--- word ---
+term: 해
+type: verb, casual imperative
+breakdown: 하다 + 아 → 해
+meaning: do (it) / treat it
+notes: Casual command form in 반말. Polite is 해요 or 하세요. Use it only with close friends or those younger than you. Here the idol uses it playfully with fans.
+--- grammar ---
+pattern: V-(으)ㄴ 걸로 하다
+meaning: To treat something as if it happened, to agree to pretend
+example: 안 본 걸로 할게. (I'll pretend I didn't see.)
+level: Intermediate
+
+=== [1:08] 어어? ===
+meaning: Huh?!
+tone: Casual, a short reactive exclamation, likely surprise.
+--- word ---
+term: 어어?
+type: interjection
+breakdown: 어 + 어
+meaning: huh?!
+notes: A repeated 어 shows rising surprise or confusion. Casual only. Often used when something unexpected happens, such as another growl.
+
+=== [1:10] 아 나참 ===
+meaning: Oh, for goodness' sake.
+tone: Casual, exasperated or embarrassed sigh, likely about her stomach growling.
+--- word ---
+term: 아
+type: interjection
+breakdown: 
+meaning: oh / ah
+notes: Casual filler showing realization, frustration or embarrassment. Tone depends on intonation.
+--- word ---
+term: 나참
+type: interjection
+breakdown: 나 (I) + 참 (really)
+meaning: for goodness' sake / seriously
+notes: Casual (banmal-level) expression of disbelief or mild annoyance, often spelled 나 참. Similar to 어이가 없네 (I'm speechless). Often used when a situation is absurd or embarrassing.
+
+=== [1:12] 아 근데 이정도로 배고픈건 아니야 지금 ===
+meaning: Oh, but I'm not this hungry right now.
+tone: Casual banmal, defensive and embarrassed about the growling.
+--- word ---
+term: 아
+type: interjection
+breakdown: 
+meaning: oh
+notes: Casual filler used to start a thought.
+--- word ---
+term: 근데
+type: conjunction
+breakdown: 그런데 contracted
+meaning: but / by the way
+notes: Contraction of 그런데 (but, however). Very common in speech; softer than 하지만 (but, more formal/written).
+--- word ---
+term: 이정도로
+type: adverb + particle
+breakdown: 이 정도 (this degree) + 로 (to the extent of)
+meaning: to this extent
+notes: Normally written with a space: 이 정도로. Learners often confuse 정도 (degree/extent) with 정도 meaning 'about' after numbers.
+--- word ---
+term: 배고픈건
+type: adjective + noun + topic particle
+breakdown: 배고프다 (to be hungry) + -ㄴ (modifier) + 것 (thing) + 은 (topic) → 배고픈 것은 → 배고픈 건
+meaning: being hungry (is)
+notes: 건 is the spoken contraction of 것은 (thing + topic marker). Written normally as 배고픈 건. 배고프다 literally means 'stomach is painful/empty'.
+--- word ---
+term: 아니야
+type: verb (copula negative) + ending
+breakdown: 아니다 (to not be) + 야 (casual ending)
+meaning: it's not / it isn't
+notes: Casual banmal. Polite form is 아니에요. Here 'it's not that (I'm this hungry)'.
+--- word ---
+term: 지금
+type: adverb/noun
+breakdown: 
+meaning: right now
+notes: Placed at the end as an afterthought, which is common in casual speech. Compare 이제 (now, as a change of state) vs 지금 (the present moment).
+--- grammar ---
+pattern: -ㄴ/은 건 아니다
+meaning: It's not that...; it isn't the case that...
+example: 화난 건 아니야. (It's not that I'm angry.)
+level: Intermediate
+
+=== [1:15] 아까부터 계속 들렸어 ===
+meaning: It's been audible since a little while ago.
+tone: Casual banmal, teasing; likely about the stomach growl being heard on the mic.
+--- word ---
+term: 아까부터
+type: adverb + particle
+breakdown: 아까 (a while ago) + 부터 (since/from)
+meaning: since a while ago
+notes: 아까 means earlier today, a short time ago. 부터 marks a starting point in time. Not to be confused with 먼저 (first/beforehand).
+--- word ---
+term: 계속
+type: adverb
+breakdown: 
+meaning: continuously
+notes: Means 'keep on' or 'continuously'. Very common in daily speech.
+--- word ---
+term: 들렸어
+type: verb + ending
+breakdown: 들리다 (to be heard) + -었- (past) + -어 (casual ending)
+meaning: it was audible / could be heard
+notes: 들리다 is the passive/involuntary form of 듣다 (to listen). Casual banmal; polite form is 들렸어요. The subject (the growl) is omitted because it's obvious from context.
+--- grammar ---
+pattern: N부터 계속
+meaning: continuously since N
+example: 어제부터 계속 비가 와요. (It's been raining since yesterday.)
+level: Beginner
+
+=== [1:22] 어떻게 그럼 ===
+meaning: Then how (is that)? / What then?
+tone: Casual banmal, short reaction, a trailing fragment.
+--- word ---
+term: 어떻게
+type: adverb
+breakdown: 어떻다 (to be how) + -게 (adverbial)
+meaning: how
+notes: Used for asking how something is done or happened. Also appears in exclamations like 어떻게 해! (What do I do!).
+--- word ---
+term: 그럼
+type: conjunction
+breakdown: 그러면 contracted
+meaning: then / in that case
+notes: Contraction of 그러면 (if so, then). Casual spoken. Used here to react to a prior comment, roughly 'so what do I do, then?'.
+
+=== [1:23] 며칠전부터 먹은게 많이 없어 ===
+meaning: I haven't eaten much since a few days ago.
+tone: Casual banmal, explaining why her stomach is growling.
+--- word ---
+term: 며칠전부터
+type: noun + particle
+breakdown: 며칠 (a few days) + 전 (ago/before) + 부터 (since)
+meaning: since a few days ago
+notes: Normally spaced: 며칠 전부터. 며칠 means 'how many days' or 'a few days'. Common learner error: spelling it as 몇일 (incorrect).
+--- word ---
+term: 먹은게
+type: verb + modifier + noun + particle
+breakdown: 먹다 (to eat) + -은 (past modifier) + 것 (thing) + 이 (subject) → 먹은 것이 → 먹은 게
+meaning: what I've eaten
+notes: 게 is the spoken contraction of 것이 (thing + subject marker). Written as 먹은 게.
+--- word ---
+term: 많이
+type: adverb
+breakdown: 많다 (to be many/much) + -이 (adverb)
+meaning: much / a lot
+notes: Here used with 없어 for 'not much'. Note that 많이 없다 is natural, while 적다 (to be few) is more formal.
+--- word ---
+term: 없어
+type: adjective + ending
+breakdown: 없다 (to not exist) + -어 (casual ending)
+meaning: there isn't / there's none
+notes: Casual banmal. Polite is 없어요. Literally 'the stuff I've eaten doesn't exist much', i.e., I haven't eaten much.
+--- grammar ---
+pattern: V-은 게 없다
+meaning: there's nothing (that) I have V-ed
+example: 먹은 게 없어요. (I haven't eaten anything.)
+level: Intermediate
+
+=== [1:26] 고구마랑 ===
+meaning: Sweet potato and…
+tone: Casual, trailing fragment; the sentence continues on the next line.
+--- word ---
+term: 고구마랑
+type: noun + particle
+breakdown: 고구마 (sweet potato) + 랑 (and/with)
+meaning: sweet potato and…
+notes: 랑 is the casual version of 하고 (and/with). 와/과 is the formal/written version. The trailing 랑 signals a list that continues or an unfinished thought.
+--- grammar ---
+pattern: N랑
+meaning: and / with (casual)
+example: 친구랑 먹어요. (I eat with a friend.)
+level: Beginner
+
+=== [1:27] 아 지금 고구마 좀만 먹자 ===
+meaning: Oh, let me just eat a little sweet potato now.
+tone: Casual banmal, self-directed decision, playful and hungry.
+--- word ---
+term: 아
+type: interjection
+breakdown: 
+meaning: oh
+notes: Filler showing a sudden decision or realization.
+--- word ---
+term: 지금
+type: adverb
+breakdown: 
+meaning: now
+notes: Means 'right now'. Here it signals deciding to act immediately.
+--- word ---
+term: 고구마
+type: noun
+breakdown: 
+meaning: sweet potato
+notes: A popular Korean snack and diet food, often baked (군고구마). Here the object particle 를 is dropped, which is normal in speech.
+--- word ---
+term: 좀만
+type: adverb + particle
+breakdown: 좀 (a little) + 만 (only)
+meaning: just a little
+notes: 좀 is the shortened form of 조금 (a little). 만 adds 'only/just'. Often used to soften requests or show modesty.
+--- word ---
+term: 먹자
+type: verb + ending
+breakdown: 먹다 (to eat) + -자 (let's)
+meaning: let's eat
+notes: Casual propositive. She uses it to herself, which is common (like 'let's just eat'). Polite form: 먹어요 or 먹읍시다 (more formal).
+--- grammar ---
+pattern: V-자
+meaning: Let's V (casual); also self-encouragement
+example: 가자! (Let's go!)
+level: Beginner
+
+=== [1:31] 안되겠어 좀만 먹을게 ===
+meaning: This won't do. I'll eat just a little.
+tone: Casual banmal, giving in to hunger, humorous.
+--- word ---
+term: 안되겠어
+type: verb + ending
+breakdown: 안 되다 (not work out) + -겠- (conjecture) + -어 (casual ending)
+meaning: this isn't going to work / I can't (go on like this)
+notes: Normally spaced: 안 되겠어. -겠- here shows a judgment about the situation. Common phrase when you decide you must act. Polite: 안 되겠어요.
+--- word ---
+term: 좀만
+type: adverb + particle
+breakdown: 좀 (a little) + 만 (only)
+meaning: just a little
+notes: 좀 is short for 조금. Adding 만 makes it sound like a small, modest request or promise.
+--- word ---
+term: 먹을게
+type: verb + ending
+breakdown: 먹다 (to eat) + -을게 (I will, promise/intention)
+meaning: I'll eat
+notes: -ㄹ게/을게 expresses a speaker's decision or promise, often to the listener. Casual. Cannot be used for questions or for others' actions. Polite: 먹을게요.
+--- grammar ---
+pattern: V-ㄹ/을게
+meaning: I will V (speaker's intention or promise to the listener)
+example: 내가 할게. (I'll do it.)
+level: Beginner
+--- grammar ---
+pattern: -겠-
+meaning: conjecture or decision about the situation
+example: 안 되겠어. (This won't work.)
+level: Intermediate
+
+=== [1:35] 또 먹방됐네 ===
+meaning: Looks like it's turned into a mukbang again.
+tone: Casual 반말, self-teasing. Likely a garbled ASR line about the snack session turning into an eating show.
+--- word ---
+term: 또
+type: adverb
+breakdown: 
+meaning: again
+notes: Casual and common. Often carries a slightly teasing or resigned feeling, as in 'here we go again.'
+--- word ---
+term: 먹방됐네
+type: noun + verb + exclamatory ending
+breakdown: 먹방 + 되다 (to become) -> 됐다 (past) + -네
+meaning: it has become a mukbang
+notes: 먹방 (eating broadcast) is a blend of 먹다 (eat) and 방송 (broadcast). -네 is a casual ending showing the speaker just noticed something. Standard spacing is 먹방이 됐네. The 이 is dropped in speech.
+--- grammar ---
+pattern: -네
+meaning: Casual ending expressing a fresh realization or observation
+example: 비가 오네. (It's raining!)
+level: Beginner
+
+=== [2:00] 멍청이 되면 오늘 왜 이렇게 배가 고픈거야 ===
+meaning: (Garbled start) ... why am I so hungry today?
+tone: Casual 반말, self-directed musing. The first words are probably an ASR error, per the context.
+--- word ---
+term: 멍청이
+type: noun
+breakdown: 멍청이
+meaning: twit, fool
+notes: Here this is likely a mis-transcription of 먹방 (mukbang). Normally 멍청이 is an insult meaning idiot. Hwasa uses it affectionately for her fans.
+--- word ---
+term: 되면
+type: verb + connective
+breakdown: 되다 + -면
+meaning: if it becomes
+notes: -면 means 'if/when.' Probably part of a garbled phrase.
+--- word ---
+term: 오늘
+type: noun/adverb
+breakdown: 
+meaning: today
+notes: Works as both noun and adverb. Needs no particle here.
+--- word ---
+term: 왜
+type: adverb
+breakdown: 
+meaning: why
+notes: Used in casual and polite speech alike.
+--- word ---
+term: 이렇게
+type: adverb
+breakdown: 이러하다 -> 이렇게
+meaning: this much, so
+notes: Often paired with an adjective to express surprise at the degree, as in 이렇게 맛있어? (It's this good?)
+--- word ---
+term: 배가
+type: noun + particle
+breakdown: 배 + 가
+meaning: stomach (subject)
+notes: 배 means stomach or belly (also pear or boat, depending on context). 배가 고프다 means 'to be hungry,' literally 'the stomach is hungry.'
+--- word ---
+term: 고픈거야
+type: adjective + noun-ending
+breakdown: 고프다 -> 고픈 + 거야 (것이야)
+meaning: is it that (I'm) hungry
+notes: Standard spacing is 고픈 거야. 거야 here is 것이야, which explains a situation. With 왜 it forms a casual question: 'why is it that...?'
+--- grammar ---
+pattern: 왜 ... -ㄴ 거야?
+meaning: Asks the reason, 'why is it that...?' Casual
+example: 왜 이렇게 늦은 거야? (Why are you so late?)
+level: Intermediate
+
+=== [2:03] 원래 이정도면 이쁘지 않아야지 ===
+meaning: Normally, at this level, it shouldn't be pretty.
+tone: Casual 반말, jokey. Possibly about how the sweet potato looks. Slightly garbled.
+--- word ---
+term: 원래
+type: adverb
+breakdown: 
+meaning: originally, normally
+notes: Used to describe how things normally or naturally are. Similar to 본래, which is more formal.
+--- word ---
+term: 이정도면
+type: noun + copula + connective
+breakdown: 이 정도 + 이다 + -면
+meaning: if it's about this much
+notes: Standard spacing is 이 정도면. 정도 means degree or extent. 이 정도면 means 'at this level' or 'given this much.'
+--- word ---
+term: 이쁘지
+type: adjective + ending
+breakdown: 이쁘다 + -지
+meaning: pretty (is not)
+notes: 이쁘다 is a very common colloquial variant of 예쁘다 (pretty). Both are accepted.
+--- word ---
+term: 않아야지
+type: auxiliary verb + ending
+breakdown: 않다 + -아야지
+meaning: should not be
+notes: -지 않다 is the long-form negative. -아야지 means 'should/ought to' and can also express a resolution. Here it says it ought not to be pretty.
+--- grammar ---
+pattern: -아/어야지
+meaning: Should, must (casual, often a self-reminder)
+example: 이제 자야지. (I should sleep now.)
+level: Intermediate
+--- grammar ---
+pattern: -지 않다
+meaning: Long-form negation: does not
+example: 맵지 않아요. (It's not spicy.)
+level: Beginner
+
+=== [2:13] 색깔이 ===
+meaning: The color is...
+tone: Casual, trailing. A fragment that continues in the next line.
+--- word ---
+term: 색깔이
+type: noun + particle
+breakdown: 색깔 + 이
+meaning: the color (subject)
+notes: 색깔 means color. 색 is shorter and also common. The subject particle 이 introduces the topic that she is about to describe.
+
+=== [2:17] 까만가? ===
+meaning: Is it black?
+tone: Casual 반말, murmured self-question, completing the previous line.
+--- word ---
+term: 까만가?
+type: adjective + ending
+breakdown: 까맣다 -> 까만 + -가
+meaning: is it black?
+notes: 까맣다 is an irregular ㅎ adjective meaning black or dark. -ㄴ가 is a casual, soft question to oneself, a musing 'is it...?' Related: 검다 (black), 새까맣다 (pitch black).
+--- grammar ---
+pattern: -ㄴ가?/-은가?
+meaning: Wondering aloud, 'I wonder if...'
+example: 맞는가? (Is it right, I wonder?)
+level: Intermediate
+
+=== [2:18] 어? ===
+meaning: Huh?
+tone: Casual reaction, a small surprise.
+--- word ---
+term: 어?
+type: interjection
+breakdown: 
+meaning: huh? oh?
+notes: A casual sound of surprise or noticing something. Used with friends or to oneself, not in formal settings.
+
+=== [2:43] 양패네 ===
+meaning: It's dented/split (?)
+tone: Casual, murmured observation. The word is unclear in the ASR, so the meaning is uncertain.
+--- word ---
+term: 양패네
+type: unclear word + ending
+breakdown: 양패(?) + 이다 + -네
+meaning: unclear, maybe about the shape of the sweet potato
+notes: This is likely an ASR error and does not match a standard word. -네 is a casual ending for a fresh observation. Treat the meaning as a guess.
+--- grammar ---
+pattern: -네
+meaning: Casual ending expressing a fresh realization
+example: 맛있네! (Oh, it's tasty!)
+level: Beginner
+
+=== [2:45] 시커먼 고구마 ===
+meaning: A pitch-dark sweet potato.
+tone: Casual, descriptive. A noun phrase said while looking at the food.
+--- word ---
+term: 시커먼
+type: adjective (modifier)
+breakdown: 시커멓다 -> 시커먼
+meaning: jet-black, dark
+notes: 시커멓다 is an irregular ㅎ adjective. It is a stronger, darker form of 검다 (black) and often looks a bit dirty or ominous. Compare 까맣다 (black, neutral).
+--- word ---
+term: 고구마
+type: noun
+breakdown: 
+meaning: sweet potato
+notes: A common Korean snack, often roasted (군고구마). Hwasa eats it with yogurt in this stream.
+--- grammar ---
+pattern: Adjective -ㄴ + noun
+meaning: Adjective modifying a noun
+example: 예쁜 꽃 (a pretty flower)
+level: Beginner
+
+=== [2:47] 하나 더 있어 잠깐만 ===
+meaning: I have one more, wait a sec.
+tone: Casual 반말, spoken to herself or chat, quick aside.
+--- word ---
+term: 하나
+type: noun (native Korean number)
+breakdown: 
+meaning: one
+notes: Native Korean number used for counting items. Casual and common in everyday speech.
+--- word ---
+term: 더
+type: adverb
+breakdown: 
+meaning: more
+notes: Placed before a verb or after a quantity to mean 'more'. 하나 더 means 'one more'. Learners often confuse it with 또 (again).
+--- word ---
+term: 있어
+type: adjective/verb, casual
+breakdown: 있다 (to exist, have) + 어
+meaning: there is / I have
+notes: Casual 반말 form of 있어요. 있다 expresses both existence and possession. Add -요 to make it polite.
+--- word ---
+term: 잠깐만
+type: adverb + particle
+breakdown: 잠깐 (a moment) + 만 (only)
+meaning: just a moment
+notes: Casual way to say 'hold on'. Polite version: 잠깐만요. Often said when asking someone to wait.
+
+=== [3:02] 너는 괜찮겠지? ===
+meaning: You'll be okay, right?
+tone: Casual, affectionate, speaking to a sweet potato or object playfully.
+--- word ---
+term: 너는
+type: pronoun + particle
+breakdown: 너 (you, casual) + 는 (topic particle)
+meaning: you (as for you)
+notes: 너 is only for close friends or those younger. Here it is used playfully toward a food item, since she's likely addressing the sweet potato. 는 marks contrast: 'as for you (unlike the others)'.
+--- word ---
+term: 괜찮겠지?
+type: adjective + ending
+breakdown: 괜찮다 (to be okay) + 겠 (conjecture) + 지 (tag ending)
+meaning: you'll be fine, right?
+notes: -겠지 expresses a guess or hopeful assumption, with -지 seeking agreement. Casual 반말. Polite: 괜찮겠죠? Related: 괜찮을 거야 (it'll be okay).
+--- grammar ---
+pattern: -겠지(?)
+meaning: Expresses a guess or an assumption, seeking agreement ('surely...right?')
+example: 비가 오겠지? (It'll rain, right?)
+level: Intermediate
+
+=== [3:39] 너무 맛있다 ===
+meaning: It's so delicious.
+tone: Casual exclamation, genuine reaction while eating.
+--- word ---
+term: 너무
+type: adverb
+breakdown: 
+meaning: so / very
+notes: Originally meant 'too much' with negative sense, but in modern speech it is commonly used as 'very' with positive things. Native speakers use it constantly.
+--- word ---
+term: 맛있다
+type: adjective
+breakdown: 맛있다 (to be delicious) dictionary form
+meaning: it's delicious
+notes: Plain form -다 used as an exclamation or self-talk, showing a spontaneous feeling. Polite: 맛있어요. Opposite: 맛없다 (not tasty).
+
+=== [3:40] 내가 지금 받침대를 해서 요거트를 쓰고 있는데 ===
+meaning: I'm using the yogurt as a stand, and…
+tone: Casual, trailing; the sentence continues with a connective -는데.
+--- word ---
+term: 내가
+type: pronoun + particle
+breakdown: 나 (I) + 가 (subject particle) → 내가
+meaning: I (subject)
+notes: 나 becomes 내 before 가 in casual speech. 제가 is the polite form. Don't confuse 내가 (I, subject) with 나의/내 (my).
+--- word ---
+term: 지금
+type: adverb/noun
+breakdown: 
+meaning: now
+notes: Means the present moment. Compared with 이제 (now, from here on, a shift in state), 지금 is simply 'right now'.
+--- word ---
+term: 받침대를
+type: noun + particle
+breakdown: 받침대 (stand, support) + 를 (object particle)
+meaning: a stand/prop
+notes: 받침 (support) + 대 (stand). Here she uses an item as a prop to hold something up.
+--- word ---
+term: 해서
+type: verb ending
+breakdown: 하다 (to do) + 아서/해서 (because/and then)
+meaning: making it / using it as
+notes: 받침대를 하다 means 'to make something into a stand', a colloquial use of 하다. -해서 links the actions in sequence or by reason.
+--- word ---
+term: 요거트를
+type: noun + particle
+breakdown: 요거트 (yogurt) + 를 (object particle)
+meaning: yogurt (object)
+notes: Loanword from English. Also spelled 요구르트, which in Korea often refers to the small fermented drink sold in bottles.
+--- word ---
+term: 쓰고 있는데
+type: verb + connective
+breakdown: 쓰다 (to use) + 고 있다 (progressive) + 는데 (background/contrast)
+meaning: am using, and…
+notes: 쓰다 means 'to use', but also 'to write' and 'to wear'. -는데 sets up background info and the sentence continues, often with a trailing tone.
+--- grammar ---
+pattern: -고 있다
+meaning: Describes an ongoing action (am doing)
+example: 밥을 먹고 있어요. (I'm eating.)
+level: Beginner
+--- grammar ---
+pattern: -는데
+meaning: Connective giving background, contrast, or leading into the next thought; often trails off
+example: 배고픈데 뭐 먹을까? (I'm hungry, what should we eat?)
+level: Intermediate
+
+=== [4:31] 누구세요? ===
+meaning: Who is it?
+tone: Polite, said to someone who knocked or appeared at the door.
+--- word ---
+term: 누구세요?
+type: pronoun + honorific ending
+breakdown: 누구 (who) + 이다 → 이세요 → 세요 (honorific polite)
+meaning: Who is it?
+notes: Standard polite phrase used when someone knocks or calls. The 시 honorific is used even for strangers. Casual: 누구야? Used as a response to a knock or phone call.
+
+=== [4:37] 누구세요? ===
+meaning: Who is it?
+tone: Polite, said to someone who knocked or appeared at the door.
+--- word ---
+term: 누구세요?
+type: pronoun + honorific ending
+breakdown: 누구 (who) + 이다 → 이세요 → 세요 (honorific polite)
+meaning: Who is it?
+notes: Standard polite phrase used when someone knocks or calls. The 시 honorific is used even for strangers. Casual: 누구야? Used as a response to a knock or phone call.
+
+=== [4:41] 어? ===
+meaning: Huh?
+tone: Casual reaction, a small surprise.
+--- word ---
+term: 어?
+type: interjection
+breakdown: 
+meaning: huh? oh?
+notes: A casual sound of surprise or noticing something. Used with friends or to oneself, not in formal settings.
+
+=== [4:45] 언니 나 지금 팬들이랑 그거 하고 있는데 ===
+meaning: Eonni, I'm doing that thing with the fans right now, and…
+tone: Casual, explaining to someone offstage; trails off with -는데.
+--- word ---
+term: 언니
+type: noun
+breakdown: 
+meaning: older sister (female speaker's term for an older woman)
+notes: Used by women for older sisters or close older women. Also used to address them directly like a name.
+--- word ---
+term: 나
+type: pronoun
+breakdown: 
+meaning: I
+notes: Casual 'I'. Polite: 저. Used with close people such as friends and family.
+--- word ---
+term: 지금
+type: adverb
+breakdown: 
+meaning: now
+notes: Means 'right now'. Placed before the verb to stress the ongoing action.
+--- word ---
+term: 팬들이랑
+type: noun + particle
+breakdown: 팬 (fan) + 들 (plural) + 이랑 (with)
+meaning: with the fans
+notes: 이랑 is casual for 'with' or 'and'. Polite or written: 와/과, 하고. Use 랑 after a vowel and 이랑 after a consonant.
+--- word ---
+term: 그거
+type: pronoun
+breakdown: 그것 (that thing) → 그거
+meaning: that (thing)
+notes: Contraction of 그것. Vague reference to something both know, here the live stream.
+--- word ---
+term: 하고 있는데
+type: verb + connective
+breakdown: 하다 (to do) + 고 있다 (progressive) + 는데 (background)
+meaning: am doing, and…
+notes: Ongoing action with -는데 to give context for what follows, such as 'so please wait'. Common trailing ending.
+--- grammar ---
+pattern: -랑/이랑
+meaning: Casual 'with' or 'and'
+example: 친구랑 갔어. (I went with a friend.)
+level: Beginner
+
+=== [4:52] 언니! ===
+meaning: Eonni!
+tone: Exclamatory call, a playful or urgent shout.
+--- word ---
+term: 언니!
+type: noun (vocative)
+breakdown: 
+meaning: Eonni! (older sister)
+notes: Used to call someone directly. Female speakers use 언니 for older women. Males use 누나 for older women.
+
+=== [5:19] 난 이걸 좋아해 ===
+meaning: I like this.
+tone: Casual, simple statement of preference.
+--- word ---
+term: 난
+type: pronoun + particle (contraction)
+breakdown: 나 (I) + 는 (topic) → 난
+meaning: as for me
+notes: Contraction of 나는. Very common in speech. The topic marker 는 hints at contrast: 'I (unlike others) like this'.
+--- word ---
+term: 이걸
+type: pronoun + particle (contraction)
+breakdown: 이것 (this) + 을 (object) → 이걸
+meaning: this (object)
+notes: Contraction of 이것을. Typical casual speech. Similar: 그걸 (that), 뭘 (what).
+--- word ---
+term: 좋아해
+type: verb
+breakdown: 좋아하다 (to like) + 아/해
+meaning: I like
+notes: Casual 반말 of 좋아해요. 좋아하다 is an action verb that takes an object (을/를), while 좋다 (to be good) is an adjective. Learners often mix up 이걸 좋아해 and 이게 좋아.
+--- grammar ---
+pattern: N을/를 좋아하다
+meaning: To like N
+example: 고양이를 좋아해요. (I like cats.)
+level: Beginner
+
+=== [5:20] 고구마를 요거트에 찍어 먹는 거 ===
+meaning: Dipping sweet potato in yogurt and eating it…
+tone: Casual, fragment; a noun phrase introducing a topic she goes on to praise.
+--- word ---
+term: 고구마를
+type: noun + object particle
+breakdown: 고구마 + 를
+meaning: sweet potato (object)
+notes: 고구마 is sweet potato. 를 marks the object after a vowel-ending noun. Neutral register.
+--- word ---
+term: 요거트에
+type: noun + particle
+breakdown: 요거트 + 에
+meaning: in/into yogurt
+notes: 요거트 is a loanword (yogurt); 요구르트 is also common. Here 에 marks the thing dipped into, as in 'dip in X'.
+--- word ---
+term: 찍어
+type: verb connective form
+breakdown: 찍다 + 어
+meaning: dip (and)
+notes: 찍다 has many meanings: to dip, to stamp, to take (a photo), to pick. Here it means to dip food in a sauce. Linked to 먹다 to mean 'dip and eat'.
+--- word ---
+term: 먹는
+type: verb + modifier ending
+breakdown: 먹다 + 는
+meaning: eating (the act of)
+notes: -는 is the present modifier ending, turning the verb into a noun modifier.
+--- word ---
+term: 거
+type: bound noun
+breakdown: 것 (contracted)
+meaning: thing / act
+notes: Casual contraction of 것. Here it nominalizes the phrase: 'the (act of) dipping and eating'.
+--- grammar ---
+pattern: V-는 거
+meaning: Turns a verb phrase into a noun: 'the act of doing V'. Casual speech form of V-는 것.
+example: 먹는 거 좋아해. (I like eating.)
+level: Beginner
+--- grammar ---
+pattern: V-아/어 먹다
+meaning: Do something and then eat it, e.g. dip and eat.
+example: 싸 먹다 (wrap and eat)
+level: Beginner
+
+=== [5:24] 얼마나 맛있게? ===
+meaning: How delicious, exactly?
+tone: Casual, playful; rhetorical question, like teasing 'you wouldn't believe how tasty'.
+--- word ---
+term: 얼마나
+type: adverb
+breakdown: 
+meaning: how much / how (so)
+notes: Used as a question ('how much?') or as an exclamation emphasizing degree ('so incredibly...'). Here she poses it as a rhetorical emphasis.
+--- word ---
+term: 맛있게
+type: adverb (from adjective)
+breakdown: 맛있다 + 게
+meaning: deliciously
+notes: -게 turns an adjective into an adverb. 맛있다 means to be delicious. The sentence is clipped; the full version would be something like 얼마나 맛있게 먹는데 (you should see how deliciously I eat).
+--- grammar ---
+pattern: A-게
+meaning: Turns an adjective into an adverb.
+example: 예쁘게 입었어. (She dressed prettily.)
+level: Beginner
+
+=== [5:32] 진짜 맛있어 ===
+meaning: It's really delicious.
+tone: Casual 반말, enthusiastic and sincere.
+--- word ---
+term: 진짜
+type: adverb
+breakdown: 
+meaning: really
+notes: Very common casual intensifier. Means 'real/genuine' as a noun. In more formal speech you would use 정말 (truly) or 아주 (very).
+--- word ---
+term: 맛있어
+type: adjective, informal ending
+breakdown: 맛있다 + 어
+meaning: is delicious
+notes: Casual 반말 form; add 요 (맛있어요) to be polite. Note 맛있다 is technically 맛 (taste) + 있다 (exist), and its opposite is 맛없다.
+
+=== [5:34] 이렇게 하는데 다들 그래도 이런 식으로 먹지 않아? ===
+meaning: I do it like this, but doesn't everyone eat it this way anyway?
+tone: Casual, seeking agreement; the line starts with a clause and ends with a tag-style question.
+--- word ---
+term: 이렇게
+type: adverb
+breakdown: 이렇다 + 게
+meaning: like this
+notes: Demonstrative adverb; the related forms are 그렇게 (like that) and 저렇게 (like that over there). She likely gestures at the dipping.
+--- word ---
+term: 하는데
+type: verb + connective ending
+breakdown: 하다 + 는데
+meaning: I do (it), but/and
+notes: -는데 sets up background or a contrast before the main point. Here it leads into her question.
+--- word ---
+term: 다들
+type: adverb/noun
+breakdown: 다 + 들
+meaning: everyone
+notes: 다 means all; adding 들 gives 'all of them' and works as 'everybody'. Casual and very common.
+--- word ---
+term: 그래도
+type: adverb
+breakdown: 그러다 + 어도
+meaning: still / even so / anyway
+notes: A conjunction-like adverb meaning 'nevertheless'. Here it softens the question: 'surely at least...'.
+--- word ---
+term: 이런
+type: determiner
+breakdown: 이렇다 + ㄴ
+meaning: this kind of
+notes: Modifies the next noun. Pairs with 그런 (that kind of).
+--- word ---
+term: 식으로
+type: noun + particle
+breakdown: 식 + 으로
+meaning: in a way / manner
+notes: 식 means style, way or method. ~는 식으로 means 'in the manner of'. 으로 marks means or manner.
+--- word ---
+term: 먹지 않아?
+type: verb, negative question
+breakdown: 먹다 + 지 않다 + 아
+meaning: don't (they) eat?
+notes: -지 않다 is the standard long-form negative. In a casual question it asks for confirmation, like 'don't they?'. Equivalent to 안 먹어?.
+--- grammar ---
+pattern: V-지 않아?
+meaning: Negative question seeking agreement: 'don't you/they...?'
+example: 너도 그렇게 생각하지 않아? (Don't you think so too?)
+level: Intermediate
+--- grammar ---
+pattern: V-는데
+meaning: Sets the scene or contrasts before the main clause.
+example: 비가 오는데 나가자. (It's raining, but let's go out.)
+level: Intermediate
+
+=== [5:41] 아닌가? ===
+meaning: Or not?
+tone: Casual, self-doubting; a quick aside after realizing others may not eat it this way.
+--- word ---
+term: 아닌가?
+type: copula negative + sentence ending
+breakdown: 아니다 + ㄴ가
+meaning: isn't it? / maybe not?
+notes: -ㄴ가/-는가 is a soft, self-questioning ending used for wondering aloud. Often a murmur to oneself. Here it means 'or is that not the case?'.
+--- grammar ---
+pattern: -(으)ㄴ가?
+meaning: Wondering aloud or asking softly, often to oneself.
+example: 내가 틀렸나? (Am I wrong?)
+level: Intermediate
+
+=== [5:43] 난 이렇게 많이 먹거든 ===
+meaning: I eat a lot like this, you know.
+tone: Casual 반말; explaining her own habit, with a soft assertive nuance.
+--- word ---
+term: 난
+type: pronoun + particle (contraction)
+breakdown: 나 + 는
+meaning: I (topic)
+notes: Contraction of 나는. 나 is the casual 'I'; the polite equivalent is 저. 는 marks the topic or contrast: 'as for me'.
+--- word ---
+term: 이렇게
+type: adverb
+breakdown: 이렇다 + 게
+meaning: like this
+notes: Means 'this way'. She is referring to dipping lots of sweet potato in yogurt.
+--- word ---
+term: 많이
+type: adverb
+breakdown: 
+meaning: a lot
+notes: Common adverb of quantity. Often paired with 먹다. Don't confuse with 많다 (to be many/much), the adjective.
+--- word ---
+term: 먹거든
+type: verb + sentence ending
+breakdown: 먹다 + 거든
+meaning: I eat (you see)
+notes: -거든 at the end of a sentence gives a reason or background info: 'you see / the thing is'. It's casual and conversational. Don't confuse with -거든 meaning 'if' in a mid-sentence position.
+--- grammar ---
+pattern: V-거든
+meaning: Sentence ending that offers an explanation or reason, as 'you see'.
+example: 나 지금 바쁘거든. (I'm busy right now, you see.)
+level: Intermediate
+
+=== [5:50] 안찍어먹어봤어? ===
+meaning: Have you never tried dipping it and eating it?
+tone: Casual, curious question to fans; it's gently incredulous.
+--- word ---
+term: 안찍어먹어봤어?
+type: verb phrase, past question
+breakdown: 안 + 찍다 + 어 + 먹다 + 어 보다 + 았어
+meaning: haven't you tried dipping and eating?
+notes: Normally written with spaces: 안 찍어 먹어 봤어? 안 is a short negative (not). -아/어 보다 means 'try doing' and in past form means 'have experienced'. 찍어 먹다 is 'dip and eat'. Casual 반말 question.
+--- grammar ---
+pattern: V-아/어 보다
+meaning: To try doing something; in past form, to have done it before.
+example: 먹어 봤어? (Have you tried eating it?)
+level: Beginner
+--- grammar ---
+pattern: 안 + V
+meaning: Short negative: do not V.
+example: 안 먹어. (I don't eat.)
+level: Beginner
+
+=== [6:07] 너무 맛있는데? ===
+meaning: But it's so delicious!
+tone: Casual, emphatic; a persuasive tone, encouraging fans to try it.
+--- word ---
+term: 너무
+type: adverb
+breakdown: 
+meaning: so / very
+notes: Originally means 'too much' (negative), but in casual speech it's very commonly used as 'so/very' for positive things as well.
+--- word ---
+term: 맛있는데?
+type: adjective + sentence ending
+breakdown: 맛있다 + 는데
+meaning: it's delicious, though/you know
+notes: Sentence-final -는데 with rising intonation expresses mild surprise, contradiction or persuasion: 'but it is delicious!'. It is casual and implies the speaker is pushing back on a doubt.
+--- grammar ---
+pattern: -는데? (sentence-final)
+meaning: Softly pushes back, expresses surprise, or adds a contrasting remark.
+example: 괜찮은데? (It's fine, though!)
+level: Intermediate
+
+=== [6:09] 밑에 칸에 딸기워터도 있거든 ===
+meaning: There's strawberry water in the bottom compartment too, you know.
+tone: Casual 반말, explaining to herself or chat while eating. The -거든 ending adds a 'you see' explanation feel.
+--- word ---
+term: 밑에
+type: noun + particle
+breakdown: 밑 + 에
+meaning: at the bottom / underneath
+notes: 밑 means 'bottom/underside'; 에 marks location. Casual and everyday. Similar: 아래에 (below), slightly more neutral; 밑 feels more colloquial.
+--- word ---
+term: 칸에
+type: noun + particle
+breakdown: 칸 + 에
+meaning: in the compartment / section
+notes: 칸 means a compartment, box, shelf slot or room divided by partitions. Here likely a fridge shelf or drawer. 에 marks location of existence.
+--- word ---
+term: 딸기워터도
+type: noun + particle
+breakdown: 딸기워터 + 도
+meaning: strawberry water too
+notes: 딸기 is strawberry; 워터 is 'water' borrowed from English. 도 means 'also/too', implying it's in addition to the yogurt or sweet potato she already had.
+--- word ---
+term: 있거든
+type: verb + ending
+breakdown: 있다 + 거든
+meaning: there is, you see
+notes: -거든 is a casual ending giving background reason or explanation, like 'because/you see'. Often invites the listener to understand the context. Polite version: 있거든요. Don't confuse with connective -거든 meaning 'if' (e.g., 가거든 'if you go'), which is formal and rare.
+--- grammar ---
+pattern: -거든(요)
+meaning: Sentence-ending that supplies a reason or background info, 'you see / the thing is'
+example: 배고프거든. (I'm hungry, you see.)
+level: Intermediate
+
+=== [6:11] 딸기워터도 찍어먹어봐야겠다 ===
+meaning: I should dip it in the strawberry water too.
+tone: Casual self-talk, deciding on the spot. Playful mukbang vibe.
+--- word ---
+term: 딸기워터도
+type: noun + particle
+breakdown: 딸기워터 + 도
+meaning: strawberry water too
+notes: 도 means 'also'. Here it adds strawberry water as another dip, after yogurt. Casual spoken Korean often keeps 도 where English would say 'even/also'.
+--- word ---
+term: 찍어먹어봐야겠다
+type: verb + ending
+breakdown: 찍다 + 어 + 먹다 + 어 + 보다 + 아야겠다
+meaning: I'd better try dipping it and eating
+notes: 찍어먹다 means to dip food in a sauce and eat it. 어 보다 means 'try doing'. -아야겠다/어야겠다 means 'I must/should (decided on my own)'. Plain 반말 (casual, non-polite) with -다 ending is self-talk, often as a realization. Polite: 찍어먹어 봐야겠어요.
+--- grammar ---
+pattern: -아/어 봐야겠다
+meaning: I should try doing; I've decided I need to try
+example: 한번 먹어 봐야겠다. (I should try eating it once.)
+level: Intermediate
+--- grammar ---
+pattern: -아/어야겠다
+meaning: Speaker's own resolution: 'I have to / I'd better'
+example: 가야겠다. (I'd better go.)
+level: Intermediate
+
+=== [6:31] 딸기워터도 맛있는데? ===
+meaning: The strawberry water is good too, huh?
+tone: Casual, mildly surprised discovery. The -는데 ending is soft, with the feeling of 'oh, it's actually good'.
+--- word ---
+term: 딸기워터도
+type: noun + particle
+breakdown: 딸기워터 + 도
+meaning: strawberry water too
+notes: 도 means 'also'. She's pairing it with the yogurt dip she liked earlier.
+--- word ---
+term: 맛있는데?
+type: adjective + ending
+breakdown: 맛있다 + 는데
+meaning: it's tasty, though / it's tasty, huh
+notes: 맛있다 is technically an adjective-like word (is delicious) but conjugates like a verb with 는 (맛있는). -는데 at sentence end with rising tone expresses mild surprise or a observation inviting reaction. Casual 반말. Opposite: 맛없다 (not tasty).
+--- grammar ---
+pattern: -는데?
+meaning: Sentence-ending expressing mild surprise or a soft observation
+example: 이거 괜찮은데? (Hey, this is decent.)
+level: Intermediate
+
+=== [6:39] 나쁘지 않아 ===
+meaning: It's not bad.
+tone: Casual, understated approval.
+--- word ---
+term: 나쁘지
+type: adjective + ending
+breakdown: 나쁘다 + 지
+meaning: is bad (negated with 않아)
+notes: 나쁘다 means bad. -지 않다 is the standard long-form negation. 나쁘지 않다 literally 'not bad', a common understated compliment in Korean, like in English.
+--- word ---
+term: 않아
+type: auxiliary verb
+breakdown: 않다 + 아
+meaning: does not
+notes: 않다 is the negative auxiliary verb used after -지. 아 is the casual 반말 ending. Polite: 않아요. Formal: 않습니다.
+--- grammar ---
+pattern: -지 않다
+meaning: Long-form negation: 'not ...'
+example: 비싸지 않아. (It's not expensive.)
+level: Beginner
+
+=== [6:46] 맛있어 ===
+meaning: It's tasty.
+tone: Casual, short and sincere reaction to the food.
+--- word ---
+term: 맛있어
+type: adjective
+breakdown: 맛있다 + 어
+meaning: it's delicious
+notes: 맛 is taste and 있다 is 'to exist', so literally 'has taste'. Casual 반말 ending 어. Add 요 for polite: 맛있어요. Native speakers also say 맛있다 as an exclamation to themselves, as she did earlier in the stream.
+
+=== [6:53] 딸기워터 나쁘지 않은데? ===
+meaning: The strawberry water isn't bad, huh?
+tone: Casual, mildly surprised and approving. Repeats her earlier verdict with more confidence.
+--- word ---
+term: 딸기워터
+type: noun
+breakdown: 
+meaning: strawberry water
+notes: 딸기 (strawberry) + 워터 (water, English loanword). Likely a branded or cafe drink. Particles like 는/가 are dropped here, which is very common in casual speech.
+--- word ---
+term: 나쁘지
+type: adjective + ending
+breakdown: 나쁘다 + 지
+meaning: is bad (negated)
+notes: 나쁘다 means bad; -지 않다 negates it. 'Not bad' is a mild, understated compliment.
+--- word ---
+term: 않은데?
+type: auxiliary verb + ending
+breakdown: 않다 + 은데
+meaning: it's not, huh
+notes: 않다 is the negative auxiliary. -은데 is used after adjectives (-는데 after verbs); at sentence end with rising tone it shows mild surprise or soft observation. Casual 반말.
+--- grammar ---
+pattern: -(으)ㄴ데?
+meaning: Sentence-ending after adjectives expressing soft surprise or observation
+example: 예쁜데? (Oh, that's pretty.)
+level: Intermediate
+
+=== [7:17] 아 근데 고기 먹을건데 고구마로 배를 치워 버리니까 좀 기분이 또 나빠질라 그러네 ===
+meaning: Ah, but I'm going to eat meat, and since I've cleared my stomach with sweet potato, I'm starting to feel a bit bad again.
+tone: Casual, rambling, self-deprecating. Regret about carbs before dinner, a comic worry.
+--- word ---
+term: 아
+type: interjection
+breakdown: 
+meaning: ah
+notes: Filler showing realization or hesitation. Very common in casual speech.
+--- word ---
+term: 근데
+type: conjunction
+breakdown: 그런데 → 근데
+meaning: but / by the way
+notes: Contraction of 그런데 (but, however). Very common in spoken Korean; 그런데 is more written/formal. Here it marks a turn toward a problem.
+--- word ---
+term: 고기
+type: noun
+breakdown: 
+meaning: meat
+notes: Often means beef or pork, i.e., what you grill at a Korean BBQ restaurant. Particle 를 is dropped, as is natural in speech.
+--- word ---
+term: 먹을건데
+type: verb + ending
+breakdown: 먹다 + 을 거 + ㄴ데
+meaning: I'm going to eat, but...
+notes: 먹을 거 is 먹을 것 (I will eat), 거 being the spoken contraction of 것. 건데 is 거 + 인데 shortened. -ㄴ데 connects to a contrasting or background clause. Spaced usually as 먹을 건데.
+--- word ---
+term: 고구마로
+type: noun + particle
+breakdown: 고구마 + 로
+meaning: with sweet potato
+notes: 로 marks means or tool: 'by means of'. 고구마 is sweet potato, often a diet or snack food in Korea.
+--- word ---
+term: 배를
+type: noun + particle
+breakdown: 배 + 를
+meaning: the stomach
+notes: 배 means stomach/belly (also 'pear' and 'ship', context decides). 를 marks the object.
+--- word ---
+term: 치워 버리니까
+type: verb + ending
+breakdown: 치우다 + 어 버리다 + (으)니까
+meaning: since I've gone and cleared out
+notes: 치우다 means to clear away/tidy. Here 'clear (the stomach)' means fill it up so there's no room left, a humorous usage. -어 버리다 expresses completion with a sense of regret or finality. -(으)니까 means 'because/since'. 버리니까 is spoken as 버리니까 (clear).
+--- word ---
+term: 좀
+type: adverb
+breakdown: 조금 → 좀
+meaning: a little / somewhat
+notes: Contraction of 조금. Softens statements in casual speech.
+--- word ---
+term: 기분이
+type: noun + particle
+breakdown: 기분 + 이
+meaning: mood / feeling (subject)
+notes: 기분 means mood or feeling. 이 marks the subject. 기분이 나쁘다 means to feel bad or upset.
+--- word ---
+term: 또
+type: adverb
+breakdown: 
+meaning: again
+notes: Means again or also. Here 'again' implies she's felt this regret before in the stream.
+--- word ---
+term: 나빠질라 그러네
+type: verb + ending
+breakdown: 나빠지다 + (으)려고 하다 → 나빠질라 그러네
+meaning: it's about to get worse
+notes: 나빠지다 is 'become bad'. 나빠질라 is a spoken contraction of 나빠지려고 (about to). 그러네 is a contraction of 그러다 + 네, meaning 'it's doing that'. So the phrase is -려고 하네 'it's about to ...'. Very colloquial. -네 expresses noticing something in the moment.
+--- grammar ---
+pattern: -(으)려고 하다 (spoken: -(으)ㄹ라 그러다)
+meaning: About to do something / starting to
+example: 비가 올라 그래. (It's about to rain.)
+level: Intermediate
+--- grammar ---
+pattern: -아/어 버리다
+meaning: Do something completely, often with regret or relief
+example: 다 먹어 버렸어. (I ate it all up.)
+level: Intermediate
+--- grammar ---
+pattern: -(으)니까
+meaning: Because / since (reason clause)
+example: 추우니까 입어. (It's cold, so put it on.)
+level: Beginner
+
+=== [7:24] 괜한 탄수화물을 먹었어 ===
+meaning: I ate carbs for no good reason.
+tone: Casual, self-reproachful and humorous. Ends the previous worry with a regret.
+--- word ---
+term: 괜한
+type: adjective (determiner)
+breakdown: 괜하다 + ㄴ
+meaning: needless / unnecessary
+notes: 괜하다 means pointless or unnecessary; 괜한 + noun means 'needless ...'. Related to 괜히 (adverb: for no reason, in vain). Used when regretting something done.
+--- word ---
+term: 탄수화물을
+type: noun + particle
+breakdown: 탄수화물 + 을
+meaning: carbohydrates
+notes: 탄수화물 means carbohydrates (often shortened to 탄수 in casual talk). Diet-conscious Koreans commonly joke about avoiding it, especially before meat.
+--- word ---
+term: 먹었어
+type: verb
+breakdown: 먹다 + 었어
+meaning: I ate
+notes: Past tense 었 plus casual ending 어. Polite: 먹었어요.
+--- grammar ---
+pattern: 괜한 + noun / 괜히 + verb
+meaning: Needless / for no good reason, implying regret
+example: 괜히 왔어. (I came for nothing.)
+level: Intermediate
+
+=== [7:53] 살짝 딸기도 얹어줘야 돼 ===
+meaning: I have to put a little strawberry on top too.
+tone: Casual 반말, talking to herself while eating. Matter-of-fact.
+--- word ---
+term: 살짝
+type: adverb
+breakdown: 
+meaning: lightly, a little
+notes: Casual adverb meaning slightly or gently. Often used in speech to soften an amount, as in 살짝 넣어 (put in just a bit).
+--- word ---
+term: 딸기도
+type: noun + particle
+breakdown: 딸기 + 도
+meaning: strawberry too
+notes: 도 means also/too. Here it adds strawberry to the items she is putting on her snack. Common mistake: using 도 and 을/를 together; 도 replaces the object particle.
+--- word ---
+term: 얹어줘야
+type: verb + ending
+breakdown: 얹다 + 어 주다 + 어야
+meaning: must put on top (for it)
+notes: 얹다 means to place on top of something. -어 주다 adds the sense of doing something for a target. -어야 means only if or must. Together with 돼 it means have to. Casual spoken form.
+--- word ---
+term: 돼
+type: verb ending
+breakdown: 되다 + 어 → 돼
+meaning: it's fine / has to be
+notes: Contraction of 되어. -어야 돼 means must or have to in casual 반말. Polite form is 돼요, formal is 됩니다. Learners often confuse 돼 with 되 (stem form).
+--- grammar ---
+pattern: -어야 되다
+meaning: must, have to do something
+example: 먹어야 돼. (I have to eat.)
+level: Beginner
+
+=== [8:05] 음! ===
+meaning: Mm!
+tone: Interjection, reaction while eating or thinking.
+--- word ---
+term: 음
+type: interjection
+breakdown: 
+meaning: mm
+notes: Casual filler sound for thinking, approval, or enjoying food. Used in natural speech and streams; no formal equivalent. Written as 음 or 으음.
+
+=== [8:13] 배에서 왜 자꾸 소리가 나지? ===
+meaning: Why does my stomach keep making noise?
+tone: Casual 반말, self-talk, puzzled and a bit embarrassed. Starts the running stomach-growl joke.
+--- word ---
+term: 배에서
+type: noun + particle
+breakdown: 배 + 에서
+meaning: from the stomach
+notes: 배 means stomach or belly (it also means pear or boat, depending on context). 에서 marks the source or origin of the sound.
+--- word ---
+term: 왜
+type: adverb
+breakdown: 
+meaning: why
+notes: Basic question word. In casual speech it can be used to ask yourself rhetorically.
+--- word ---
+term: 자꾸
+type: adverb
+breakdown: 
+meaning: repeatedly, keep on
+notes: Implies something keeps happening, often annoyingly. Different from 계속, which is neutral continuing. 자꾸 usually carries a complaint.
+--- word ---
+term: 소리가
+type: noun + particle
+breakdown: 소리 + 가
+meaning: sound (subject)
+notes: 소리 means sound or noise. 가 marks the subject, here the new thing being noticed.
+--- word ---
+term: 나지?
+type: verb + ending
+breakdown: 나다 + 지
+meaning: does it come out, I wonder?
+notes: 소리가 나다 means a sound is made or comes out. Ending -지 with rising tone asks a casual question seeking agreement, or wonders to oneself. Casual 반말.
+--- grammar ---
+pattern: -지?
+meaning: casual tag or self-directed question: right? / I wonder
+example: 맛있지? (It's tasty, right?)
+level: Beginner
+
+=== [8:27] 배에서 자꾸 이상한 소리가 나 ===
+meaning: My stomach keeps making a weird noise.
+tone: Casual 반말, complaining and bewildered.
+--- word ---
+term: 배에서
+type: noun + particle
+breakdown: 배 + 에서
+meaning: from the stomach
+notes: 에서 marks where the sound originates. 배 is stomach or belly.
+--- word ---
+term: 자꾸
+type: adverb
+breakdown: 
+meaning: repeatedly
+notes: Suggests an annoying repeated occurrence. Compare 계속, which just means continuously.
+--- word ---
+term: 이상한
+type: adjective (modifier)
+breakdown: 이상하다 + ㄴ
+meaning: strange, weird
+notes: 이상하다 means strange. The ㄴ ending turns the adjective into a modifier before a noun. Don't confuse it with 이상 meaning 'or more'.
+--- word ---
+term: 소리가
+type: noun + particle
+breakdown: 소리 + 가
+meaning: sound (subject)
+notes: 소리 means sound or noise. 가 marks the subject.
+--- word ---
+term: 나
+type: verb ending
+breakdown: 나다 + 아 → 나
+meaning: comes out
+notes: Casual 반말 present form of 나다 (to occur, come out). Add 요 for polite: 나요.
+
+=== [8:29] 이거 배고픈 소리가 아닌가봐 ===
+meaning: This must not be a hungry sound, I guess.
+tone: Casual 반말, speculative, self-reasoning and a little jokey.
+--- word ---
+term: 이거
+type: pronoun
+breakdown: 이것 → 이거
+meaning: this
+notes: Spoken contraction of 이것. Used here as the topic without a particle, which is very common in casual speech (이거 + 는/가 dropped).
+--- word ---
+term: 배고픈
+type: adjective (modifier)
+breakdown: 배고프다 + ㄴ
+meaning: hungry
+notes: 배고프다 means to be hungry (literally stomach + hurting). The ㄴ makes it modify 소리 (sound). Stem ends in ㅡ, which drops when adding endings like 아/어.
+--- word ---
+term: 소리가
+type: noun + particle
+breakdown: 소리 + 가
+meaning: sound (subject)
+notes: 소리 is sound or noise. Here 가 appears because the statement is negated with 아니다, which takes 이/가 on the thing it is not.
+--- word ---
+term: 아닌가봐
+type: verb + ending
+breakdown: 아니다 + ㄴ가 보다 → 아닌가 봐
+meaning: seems not to be
+notes: -ㄴ가 보다 / -나 보다 expresses a guess based on observation: it seems that. 봐 is the casual form of 보다. Polite: 아닌가 봐요. Often written together in casual speech.
+--- grammar ---
+pattern: -ㄴ가 보다 / -나 보다
+meaning: it seems that, I guess (inference from evidence)
+example: 비가 오나 봐. (It seems to be raining.)
+level: Intermediate
+
+=== [8:31] 아 ===
+meaning: Ah.
+tone: Interjection, a realization moment.
+--- word ---
+term: 아
+type: interjection
+breakdown: 
+meaning: ah
+notes: Expresses realization or surprise. Tone changes the meaning: a drawn-out 아~ can mean understanding, while a sharp 아! can mean sudden remembering or annoyance.
+
+=== [8:35] 내가 계속 고구마 먹고 요것도 먹고 이래서 ===
+meaning: Because I kept eating sweet potato and this too…
+tone: Casual 반말, explaining her guess. Trailing fragment that continues into the next line.
+--- word ---
+term: 내가
+type: pronoun + particle
+breakdown: 나 + 가 → 내가
+meaning: I (subject)
+notes: The subject form of 나 becomes 내가 (to distinguish from 제가, humble form, and from 네가). Casual register.
+--- word ---
+term: 계속
+type: adverb
+breakdown: 
+meaning: continuously, on and on
+notes: Means continuing without stopping. More neutral than 자꾸, which implies repetition with annoyance.
+--- word ---
+term: 고구마
+type: noun
+breakdown: 
+meaning: sweet potato
+notes: Staple winter snack in Korea, often roasted (군고구마). Also a slang image in Korean: 고구마 means a frustrating, stuffy situation.
+--- word ---
+term: 먹고
+type: verb + ending
+breakdown: 먹다 + 고
+meaning: eat and…
+notes: -고 links actions in sequence or lists them. Here it lists repeated eating of two things.
+--- word ---
+term: 요것도
+type: pronoun + particle
+breakdown: 요것 + 도
+meaning: this one too
+notes: 요것 is a cute, diminutive variant of 이것, used for something small or close at hand. 도 means also. Playful, casual speech.
+--- word ---
+term: 먹고
+type: verb + ending
+breakdown: 먹다 + 고
+meaning: eating
+notes: Repeated for a rhythm of continued eating. In speech, repeating the verb stresses that she kept eating.
+--- word ---
+term: 이래서
+type: verb + ending
+breakdown: 이러다 + 아서 → 이래서
+meaning: because it's like this, so
+notes: 이렇다 / 이러다 means to be like this. 이래서 means for this reason. Here it points back to her eating and gives the cause of the noise. Mild trailing pattern in casual speech.
+--- grammar ---
+pattern: -아서/어서
+meaning: because, so (reason or cause)
+example: 배고파서 먹었어. (I ate because I was hungry.)
+level: Beginner
+
+=== [8:38] 그런가봐 ===
+meaning: I guess that's it.
+tone: Casual 반말, concluding her guess. Completes the thought from the previous line.
+--- word ---
+term: 그런가봐
+type: verb + ending
+breakdown: 그렇다 + ㄴ가 보다 → 그런가 봐
+meaning: I guess that's how it is
+notes: 그렇다 means to be so. -ㄴ가 보다 is a guess from evidence. Casual 반말; polite is 그런가 봐요. Common reply meaning I suppose so.
+--- grammar ---
+pattern: -ㄴ가 보다
+meaning: it seems that, I guess
+example: 그런가 봐. (I guess so.)
+level: Intermediate
+
+=== [8:59] 마지막 한입 이제 그만 먹어야 돼 ===
+meaning: One last bite, and then I have to stop eating.
+tone: Casual 반말, self-talk, a little reluctant.
+--- word ---
+term: 마지막
+type: noun
+breakdown: 
+meaning: last, final
+notes: Often used before a noun without a particle, as in 마지막 한입 (last bite). Casual and standard in all registers.
+--- word ---
+term: 한입
+type: noun
+breakdown: 한 (one) + 입 (mouth)
+meaning: one bite, one mouthful
+notes: Usually written as one word. Common in food talk, e.g. 한입만 (just one bite), which is what people say when asking for a taste of someone's food.
+--- word ---
+term: 이제
+type: adverb
+breakdown: 
+meaning: now, from here on
+notes: Marks a turning point: 'now it is time to...'. Compared with 지금 (right now, this exact moment), 이제 implies a change of state or a decision.
+--- word ---
+term: 그만
+type: adverb
+breakdown: 
+meaning: stop, no more
+notes: Means 'that's enough' when used with an action verb. 그만 먹어 means 'stop eating'. Also appears as 그만해 (stop it).
+--- word ---
+term: 먹어야 돼
+type: verb phrase
+breakdown: 먹다 + -어야 되다
+meaning: have to eat (here, must stop eating)
+notes: Casual 반말 form of 먹어야 돼요. Here 그만 먹어야 돼 means 'I have to quit eating'. Learners often misread it as 'I have to eat', so watch for 그만.
+--- grammar ---
+pattern: -어야 되다/하다
+meaning: must, have to do something
+example: 가야 돼. (I have to go.)
+level: Beginner
+
+=== [9:04] 음 ===
+meaning: Hmm.
+tone: Filler sound, thinking or hesitating.
+--- word ---
+term: 음
+type: interjection
+breakdown: 
+meaning: hmm, um
+notes: A filler sound for thinking or hesitation. Casual and used in any register, but it is not a real word. It can also mean agreement, like 'mm-hm', when said with a rising or short tone.
+
+=== [9:08] 배에서 너무 ===
+meaning: My stomach is so…
+tone: Fragment that continues into the next line, and the thought is finished there. Casual, trailing.
+--- word ---
+term: 배에서
+type: noun + particle
+breakdown: 배 (stomach, belly) + 에서 (from, at)
+meaning: from my stomach
+notes: 에서 marks the place a sound or action comes from. 배 also means 'boat' and 'pear', and context tells you which. Here it is the stomach, tying into the running joke about her stomach growling.
+--- word ---
+term: 너무
+type: adverb
+breakdown: 
+meaning: so, too, very
+notes: Textbooks say 너무 means 'too much' (negative), but in everyday speech it is used as a general intensifier like 'so' or 'really'. Natives use it for positive things too, like 너무 좋아 (so good).
+
+=== [9:19] 화장실 가고 싶지도 않는데 ===
+meaning: I don't even feel like going to the bathroom, but…
+tone: Fragment ending in -는데, so the thought continues into the next line. Casual, slightly embarrassed.
+--- word ---
+term: 화장실
+type: noun
+breakdown: 화장 (makeup, grooming) + 실 (room)
+meaning: bathroom, toilet
+notes: The standard everyday word for a restroom. Literally 'makeup room'. Polite and neutral.
+--- word ---
+term: 가고
+type: verb ending
+breakdown: 가다 + -고
+meaning: go and (used with 싶다)
+notes: The -고 here attaches to the verb stem so that 싶다 (want) can follow.
+--- word ---
+term: 싶지도
+type: adjective + particle
+breakdown: 싶다 + -지 + 도
+meaning: don't even want to
+notes: Negative form -고 싶지 않다 (don't want to), with 도 (even, also) added for emphasis. Often said casually as 가고 싶지도 않은데.
+--- word ---
+term: 않는데
+type: verb ending
+breakdown: 않다 + -는데
+meaning: (it) isn't, but…
+notes: Since 싶다 is an adjective, the grammatically correct form is 않은데. 않는데 is a common slip in speech, as if 않다 were a verb. -는데 sets up a contrast or background and leaves the sentence open.
+--- grammar ---
+pattern: -고 싶다
+meaning: want to do something
+example: 집에 가고 싶어요. (I want to go home.)
+level: Beginner
+--- grammar ---
+pattern: -는데 / -은데
+meaning: connective giving background or contrast, often trailing off
+example: 배고픈데 뭐 먹을까? (I'm hungry, so what should we eat?)
+level: Intermediate
+
+=== [9:22] 왜 이런 소리가 나는지 ===
+meaning: …why this kind of sound comes out…
+tone: Fragment of an embedded question, finished by the next line (모르겠어). Casual, puzzled.
+--- word ---
+term: 왜
+type: adverb
+breakdown: 
+meaning: why
+notes: Basic question word. Here it sits inside an embedded question rather than asking directly.
+--- word ---
+term: 이런
+type: determiner
+breakdown: 이렇다 (to be like this) + -ㄴ
+meaning: this kind of, such
+notes: Modifies a noun. Related words are 그런 (that kind of) and 저런 (that kind of, far away).
+--- word ---
+term: 소리가
+type: noun + particle
+breakdown: 소리 + 가
+meaning: sound (subject)
+notes: 소리 means sound, noise, or voice. 가 marks the subject, which is new information. The 'sound' here is her stomach growling.
+--- word ---
+term: 나는지
+type: verb ending
+breakdown: 나다 + -는지
+meaning: whether/why it comes out
+notes: 나다 means to come out or occur, and 소리가 나다 means 'a sound is made'. -는지 makes an embedded indirect question, like 'why/whether...'. It is usually followed by verbs like 모르다 (not know) or 궁금하다 (wonder).
+--- grammar ---
+pattern: -는지 모르겠다
+meaning: I don't know whether/why/how...
+example: 왜 그런지 모르겠어요. (I don't know why that is.)
+level: Intermediate
+
+=== [9:24] 모르겠어 ===
+meaning: I don't know.
+tone: Casual 반말, completes the previous thought. Mild bewilderment and humor.
+--- word ---
+term: 모르겠어
+type: verb
+breakdown: 모르다 + -겠- + -어
+meaning: I don't know / I can't tell
+notes: Casual 반말 form of 모르겠어요. -겠- softens it, so it means 'I can't figure it out' rather than a flat 모르다 (don't know). Compare 몰라 (I don't know), which is blunter and can sound dismissive.
+--- grammar ---
+pattern: -겠- (softening)
+meaning: expresses a feeling of what one can or cannot tell at the moment
+example: 잘 모르겠어요. (I'm not sure.)
+level: Intermediate
+
+=== [9:28] 초코바 하나만 먹을까 ===
+meaning: Should I eat just one chocolate bar?
+tone: Casual 반말 self-talk, tempting herself. Playful.
+--- word ---
+term: 초코바
+type: noun
+breakdown: 초코 (choco, short for 초콜릿) + 바 (bar)
+meaning: chocolate bar
+notes: Colloquial shortened loan word. 초코 is the usual clipped form of 초콜릿 (chocolate). Used for snack bars sold in convenience stores.
+--- word ---
+term: 하나만
+type: noun + particle
+breakdown: 하나 (one) + 만 (only)
+meaning: just one
+notes: 만 means 'only' or 'just'. 하나만 is a common bargaining phrase like 'just one'. Native Korean counting word, used for counting items.
+--- word ---
+term: 먹을까
+type: verb ending
+breakdown: 먹다 + -을까
+meaning: shall I eat?
+notes: -을까 is used for suggestions ('shall we') or for asking oneself ('should I'). Casual when said without 요. The polite form is 먹을까요?
+--- grammar ---
+pattern: -(으)ㄹ까
+meaning: shall I / shall we; wondering aloud
+example: 같이 갈까? (Shall we go together?)
+level: Beginner
+
+=== [9:30] 아 고구마 먹어야 되는데 ===
+meaning: Ah, I should be eating the sweet potato, though…
+tone: Casual 반말, trailing -는데 with a hint of regret or self-argument. Possible continuation implied.
+--- word ---
+term: 아
+type: interjection
+breakdown: 
+meaning: ah
+notes: A natural sound for realizing something or being reluctant. Casual and common.
+--- word ---
+term: 고구마
+type: noun
+breakdown: 
+meaning: sweet potato
+notes: Very popular Korean snack, often roasted (군고구마) in winter. Fits her earlier mukbang of sweet potato with yogurt.
+--- word ---
+term: 먹어야
+type: verb ending
+breakdown: 먹다 + -어야
+meaning: must eat
+notes: -어야 attaches to the verb stem to mean 'only if / must'. It is paired with 되다 or 하다 for obligation.
+--- word ---
+term: 되는데
+type: verb ending
+breakdown: 되다 + -는데
+meaning: (I) should, but…
+notes: -는데 leaves a sentence hanging, implying a contrast like 'but I'm eating chocolate instead'. 되다 in 어야 되다 means 'it's okay/must', and is interchangeable with 하다 in speech.
+--- grammar ---
+pattern: -어야 되는데
+meaning: I should do it, but… (implied contrast or regret)
+example: 공부해야 되는데… (I should be studying, but…)
+level: Intermediate
+
+=== [9:59] 소리가 안나는 것 같기도 하고 ===
+meaning: It seems like there's no sound, and also…
+tone: Casual, trailing; the -고 ending continues into another thought. Likely about the mic or the stream audio.
+--- word ---
+term: 소리가
+type: noun + subject particle
+breakdown: 소리 + 가
+meaning: the sound
+notes: 가 marks the subject after a vowel-ending noun. 소리 means sound, voice or noise. Casual and neutral.
+--- word ---
+term: 안나는
+type: adverb + verb modifier
+breakdown: 안 + 나다 + 는
+meaning: not coming out
+notes: 안 is the short negation 'not'. 나다 means to come out or occur. Standard spacing is 안 나는. Learners often write 안 attached to verbs; it is common in casual writing but formally spaced.
+--- word ---
+term: 것 같기도 하고
+type: expression
+breakdown: 것 같다 + 기도 하다 + 고
+meaning: it seems like... and also...
+notes: 것 같다 means 'seems/I think'. 기도 하다 adds 'also / even' and softens the statement. 고 is a connective 'and', implying more follows. Casual and hedging, very common in speech.
+--- grammar ---
+pattern: -(으)ㄴ/는 것 같다
+meaning: It seems that...; I think... (soft guess)
+example: 비가 오는 것 같아요. (It seems to be raining.)
+level: Beginner
+--- grammar ---
+pattern: -기도 하고
+meaning: also / sometimes (listing one of several possibilities)
+example: 웃기기도 하고 슬프기도 해요. (It is funny and also sad.)
+level: Intermediate
+
+=== [10:07] 이제 그만 먹을거야 ===
+meaning: I'm going to stop eating now.
+tone: Casual 반말, decisive; speaking to herself and fans as she finishes snacking.
+--- word ---
+term: 이제
+type: adverb
+breakdown: 
+meaning: now / from now on
+notes: 이제 marks a change of state or a turning point: 'now (as opposed to before)'. 지금 is simply 'at this moment'. 이제 often pairs with 그만 to mean 'that's enough now'.
+--- word ---
+term: 그만
+type: adverb
+breakdown: 
+meaning: stopping (that's enough)
+notes: 그만 + verb means to stop doing it. Related: 그만해 (stop it), 그만 먹어 (stop eating). Casual and common.
+--- word ---
+term: 먹을거야
+type: verb + ending
+breakdown: 먹다 + -(으)ㄹ 거야
+meaning: am going to eat
+notes: Casual 반말 form of the future/intention -(으)ㄹ 거예요. Standard spacing is 먹을 거야. In speech 거야 is often pronounced 꺼야. The polite version is 먹을 거예요.
+--- grammar ---
+pattern: -(으)ㄹ 거야
+meaning: will / am going to (casual intention or prediction)
+example: 내일 갈 거야. (I'll go tomorrow.)
+level: Beginner
+
+=== [10:11] 아.. 이제 살 것 같애. ===
+meaning: Ah... now I feel alive (I feel better).
+tone: Casual, relieved sigh; she just ate after being hungry.
+--- word ---
+term: 아..
+type: interjection
+breakdown: 
+meaning: ah
+notes: A relieved sigh or realization. Very common filler in casual speech.
+--- word ---
+term: 이제
+type: adverb
+breakdown: 
+meaning: now
+notes: Marks the shift from hungry to satisfied. Compare 지금, which just means 'right now' without implying change.
+--- word ---
+term: 살 것 같애
+type: verb phrase
+breakdown: 살다 + -(으)ㄹ 것 같다 → 같아 (non-standard 같애)
+meaning: I feel like I could live; I feel revived
+notes: 살 것 같다 is an idiom meaning 'I feel revived / I feel so much better', often after eating, resting or relief. 같애 is a casual, non-standard spelling of 같아 reflecting how people speak. Opposite: 죽을 것 같아 (I feel like I'm dying), used for exhaustion or hunger.
+--- grammar ---
+pattern: -(으)ㄹ 것 같다 (idiom: 살 것 같다)
+meaning: feel like one could live / feel relieved
+example: 물 마시니까 살 것 같아. (I feel revived after drinking water.)
+level: Intermediate
+
+=== [10:13] 행복해, 이제. ===
+meaning: I'm happy now.
+tone: Casual, content; inverted word order with 이제 added afterward as an afterthought.
+--- word ---
+term: 행복해
+type: adjective
+breakdown: 행복하다 + 아/여 → 행복해
+meaning: (I'm) happy
+notes: Casual 반말 form of 행복해요. Korean adjectives act like verbs and take endings. 행복하다 is a somewhat stronger, more heartfelt word than 기쁘다 (glad) or 좋다 (good).
+--- word ---
+term: 이제
+type: adverb
+breakdown: 
+meaning: now
+notes: Placed at the end as an afterthought, which is common in casual speech. Normal order would be 이제 행복해.
+
+=== [10:17] 행복할 거 없다. ===
+meaning: There's nothing to be happy about. (Or: no reason to be happy.)
+tone: Casual, self-teasing; likely a joking contradiction of the previous line.
+--- word ---
+term: 행복할
+type: adjective + modifier
+breakdown: 행복하다 + -(으)ㄹ
+meaning: to be happy / happy (modifier)
+notes: -(으)ㄹ turns the adjective into a future-type modifier before a noun.
+--- word ---
+term: 거
+type: noun (bound)
+breakdown: 것 → 거
+meaning: thing / reason
+notes: Contraction of 것 in speech. 행복할 거 means 'something to be happy about'.
+--- word ---
+term: 없다
+type: adjective
+breakdown: 없다
+meaning: there isn't
+notes: Plain-form 반말 ending, used in casual self-talk. 없다 means 'not exist / not have'. Common pattern: -(으)ㄹ 거 없다 = 'no need / nothing to...' (e.g., 걱정할 거 없어, nothing to worry about).
+--- grammar ---
+pattern: -(으)ㄹ 것 없다
+meaning: there's nothing to / no need to...
+example: 놀랄 거 없어. (There's nothing to be surprised about.)
+level: Intermediate
+
+=== [10:29] 한국 가서 바로 보호구이 먹을 거야. ===
+meaning: When I get back to Korea, I'll eat grilled [pufferfish?] right away.
+tone: Casual, eager, planning. 보호구이 is likely a transcription error (maybe 복어구이, grilled pufferfish).
+--- word ---
+term: 한국
+type: noun
+breakdown: 
+meaning: Korea
+notes: She is in Japan, so 'going to Korea' means returning home. Note that 가다 is used for movement away from the speaker's current location.
+--- word ---
+term: 가서
+type: verb + connective
+breakdown: 가다 + -아서
+meaning: go and then / after going
+notes: -아/어서 links sequential actions: 'go, and then...'. Here it also means 'when I get to'.
+--- word ---
+term: 바로
+type: adverb
+breakdown: 
+meaning: right away
+notes: Means immediately or directly. Common in daily speech, e.g., 바로 갈게 (I'll go right away).
+--- word ---
+term: 보호구이
+type: noun
+breakdown: 
+meaning: grilled dish (unclear)
+notes: Probably an ASR error. 구이 means 'grilled dish'. Possibly 복어구이 (grilled pufferfish), but uncertain. Do not treat 보호구이 as a standard word.
+--- word ---
+term: 먹을 거야
+type: verb + ending
+breakdown: 먹다 + -(으)ㄹ 거야
+meaning: I'm going to eat
+notes: Casual 반말 intention/future. Polite form: 먹을 거예요.
+--- grammar ---
+pattern: -아/어서 (sequence)
+meaning: do A and then B
+example: 집에 가서 쉴 거야. (I'll go home and rest.)
+level: Beginner
+
+=== [10:34] 보호구이가 어찌나 먹고 싶던지. ===
+meaning: I wanted to eat grilled [pufferfish?] so badly!
+tone: Casual, exclamatory; stresses how intense the craving was.
+--- word ---
+term: 보호구이가
+type: noun + subject particle
+breakdown: 보호구이 + 가
+meaning: the grilled dish (unclear)
+notes: Likely an ASR error for a grilled dish such as 복어구이 (grilled pufferfish). The subject marker 가 is used because 먹고 싶다 treats the wanted object as a subject.
+--- word ---
+term: 어찌나
+type: adverb
+breakdown: 
+meaning: so (very much)
+notes: Emphatic adverb used with -던지/-는지 endings: 'so very much that...'. Colloquial, expressive; it signals a vivid feeling.
+--- word ---
+term: 먹고 싶던지
+type: verb phrase + ending
+breakdown: 먹다 + -고 싶다 + -던지
+meaning: I wanted to eat so much
+notes: -고 싶다 means 'want to'. -던지 recalls a past feeling and expresses its degree. Often left unfinished, with the result implied ('I was dying to eat it!'). Also pronounced loosely in speech.
+--- grammar ---
+pattern: 어찌나 -(았/었)던지
+meaning: so very much (exclamation about a past degree; often a result clause follows)
+example: 어찌나 웃었던지 배가 아파요. (I laughed so much my stomach hurts.)
+level: Intermediate
+--- grammar ---
+pattern: -고 싶다
+meaning: want to do
+example: 먹고 싶어요. (I want to eat.)
+level: Beginner
+
+=== [10:40] 하여튼, 8시 벌써 넘었네? ===
+meaning: Anyway, it's already past 8 o'clock, huh?
+tone: Casual, noticing the time; changes the subject.
+--- word ---
+term: 하여튼
+type: adverb
+breakdown: 
+meaning: anyway / in any case
+notes: Used to shift topics or wrap up a tangent. Similar: 아무튼, 어쨌든. All are casual and interchangeable in speech.
+--- word ---
+term: 8시
+type: noun
+breakdown: 8 + 시
+meaning: 8 o'clock
+notes: Hours use native Korean numbers (여덟 시), so it is read 여덟 시, not 팔 시. Minutes use Sino-Korean.
+--- word ---
+term: 벌써
+type: adverb
+breakdown: 
+meaning: already
+notes: Expresses surprise that something happened earlier than expected. Compare 이미, which is a neutral 'already' without surprise.
+--- word ---
+term: 넘었네
+type: verb + ending
+breakdown: 넘다 + -었 + -네
+meaning: it has passed, hasn't it
+notes: 넘다 means to pass or exceed. -네 expresses a new realization or mild surprise, casual 반말. With a rising tone it invites agreement.
+--- grammar ---
+pattern: -네
+meaning: expresses a realization or surprise (casual)
+example: 벌써 겨울이네. (It's winter already!)
+level: Beginner
+
+=== [10:53] 배에서 이상한 소리가 나고, 계속 이상한 소리가 나고 있는데 ===
+meaning: Strange sounds keep coming from my stomach, and they keep on coming, but…
+tone: Casual, trailing; the -는데 ending leaves the thought open. Refers to her running stomach-growl joke.
+--- word ---
+term: 배에서
+type: noun + particle
+breakdown: 배 + 에서
+meaning: from my stomach
+notes: 배 means belly or stomach (it also means pear or boat, so context matters). 에서 marks the place something comes from. Casual and polite speech both use it.
+--- word ---
+term: 이상한
+type: adjective (modifier form)
+breakdown: 이상하다 + -ㄴ
+meaning: strange
+notes: Describes the noun 소리. Learners often confuse 이상하다 (strange, odd) with 이상적이다 (ideal).
+--- word ---
+term: 소리가
+type: noun + particle
+breakdown: 소리 + 가
+meaning: sound (subject)
+notes: 소리 means sound or voice. 가 marks the subject.
+--- word ---
+term: 나고
+type: verb ending
+breakdown: 나다 + -고
+meaning: comes out, and
+notes: 나다 means to emerge or occur. It is used for sounds, smells and fevers, e.g. 냄새가 나다 (a smell comes). -고 connects clauses with 'and'.
+--- word ---
+term: 계속
+type: adverb
+breakdown: 
+meaning: continuously
+notes: Means 'keep on doing' or 'continuously'. Very common in everyday speech.
+--- word ---
+term: 나고 있는데
+type: verb ending
+breakdown: 나다 + -고 있다 + -는데
+meaning: is coming out, but/and
+notes: -고 있다 is the progressive. -는데 sets up background info and often trails off before a follow-up request or comment, as it does here.
+--- grammar ---
+pattern: -고 있다
+meaning: Progressive: is doing something
+example: 밥을 먹고 있어요. (I am eating.)
+level: Beginner
+--- grammar ---
+pattern: -는데
+meaning: Gives background or contrast and leads into the next statement
+example: 비가 오는데 우산 있어? (It's raining, do you have an umbrella?)
+level: Intermediate
+
+=== [11:00] 이거는 일단 신경 쓰지 말고. ===
+meaning: Just don't mind this for now.
+tone: Casual, dismissive, playfully embarrassed about the growl; continues from the previous line.
+--- word ---
+term: 이거는
+type: pronoun + particle
+breakdown: 이것 + 은/는 (이거 + 는)
+meaning: this (as for)
+notes: 이거 is the spoken contraction of 이것. 는 marks the topic or contrast. Casual speech.
+--- word ---
+term: 일단
+type: adverb
+breakdown: 
+meaning: for now, first of all
+notes: Used to postpone or set something aside temporarily. Very common in spoken Korean.
+--- word ---
+term: 신경
+type: noun
+breakdown: 
+meaning: nerve, attention
+notes: Used in the phrase 신경 쓰다 (to care about, mind).
+--- word ---
+term: 쓰지 말고
+type: verb ending
+breakdown: 쓰다 + -지 말다 + -고
+meaning: don't pay (attention) and…
+notes: -지 말다 is the negative command 'don't'. -고 here means 'and' or 'rather, leave it and move on'. Casual or semi-formal depending on the final ending, which is omitted here.
+--- grammar ---
+pattern: -지 말고
+meaning: Don't do X (and instead do Y)
+example: 울지 말고 말해 봐. (Don't cry, tell me.)
+level: Beginner
+
+=== [11:06] 안 들려? ===
+meaning: Can't you hear it?
+tone: Casual 반말, quick check-in with viewers.
+--- word ---
+term: 안
+type: adverb
+breakdown: 
+meaning: not
+notes: Short negation placed before a verb. Casual and common.
+--- word ---
+term: 들려?
+type: verb ending
+breakdown: 들리다 + -어?
+meaning: can't be heard? / can't you hear?
+notes: 들리다 is the passive or potential form of 듣다 (to hear), meaning 'to be audible'. The ending -어 with rising intonation is a casual question. Polite version: 안 들려요?
+
+=== [11:07] 지금 거리가 좀 있어서 이제 괜찮나 보다. ===
+meaning: The distance is a bit far right now, so I guess it's fine now.
+tone: Casual, self-talk, reasoning aloud about the mic picking up the sound.
+--- word ---
+term: 지금
+type: adverb/noun
+breakdown: 
+meaning: now
+notes: Means the present moment. 이제 emphasizes a change of state ('now, at this point').
+--- word ---
+term: 거리가
+type: noun + particle
+breakdown: 거리 + 가
+meaning: distance (subject)
+notes: 거리 can also mean 'street', but here it is distance from the mic.
+--- word ---
+term: 좀
+type: adverb
+breakdown: 조금 → 좀
+meaning: a bit
+notes: Contraction of 조금. Softens statements.
+--- word ---
+term: 있어서
+type: verb ending
+breakdown: 있다 + -어서
+meaning: because there is
+notes: -어서 gives a reason. 거리가 있다 means there is some distance, i.e. it is far.
+--- word ---
+term: 이제
+type: adverb
+breakdown: 
+meaning: now (by now)
+notes: Implies a shift from before. 지금 is simply 'now'.
+--- word ---
+term: 괜찮나 보다
+type: adjective + speculation ending
+breakdown: 괜찮다 + -나 보다
+meaning: seems to be okay
+notes: -나 보다 expresses a guess based on evidence. Casual, often self-directed.
+--- grammar ---
+pattern: -나 보다
+meaning: It seems that… (guess based on observation)
+example: 비가 오나 봐. (It seems to be raining.)
+level: Intermediate
+--- grammar ---
+pattern: -어서
+meaning: Because/so
+example: 피곤해서 잤어요. (I was tired so I slept.)
+level: Beginner
+
+=== [11:12] 복어는 안 비리지 맛있어 그냥 맛있어 ===
+meaning: Pufferfish isn't fishy, right? It's just delicious.
+tone: Casual, enthusiastic, tangent about food she craves; she is probably talking about a grilled dish.
+--- word ---
+term: 복어는
+type: noun + particle
+breakdown: 복어 + 는
+meaning: pufferfish (topic)
+notes: 복어 is pufferfish, a pricey delicacy in Korea and Japan. 는 marks the topic.
+--- word ---
+term: 안 비리지
+type: adjective ending
+breakdown: 안 + 비리다 + -지
+meaning: isn't fishy, right?
+notes: 비리다 means fishy-smelling or raw-smelling. -지 seeks agreement ('right?'). Casual.
+--- word ---
+term: 맛있어
+type: adjective ending
+breakdown: 맛있다 + -어
+meaning: it's delicious
+notes: Casual 반말 form. Polite is 맛있어요.
+--- word ---
+term: 그냥
+type: adverb
+breakdown: 
+meaning: just, simply
+notes: Used to say something is plain or without special reason. Very common.
+--- word ---
+term: 맛있어
+type: adjective ending
+breakdown: 맛있다 + -어
+meaning: it's delicious
+notes: Repeated for emphasis, a typical spoken habit.
+--- grammar ---
+pattern: -지 (sentence ending)
+meaning: Seeks agreement or states something as shared knowledge
+example: 이거 맛있지? (This is tasty, right?)
+level: Beginner
+
+=== [11:25] 올 한 해가 이제 또 이렇게 가고 있습니다 ===
+meaning: This year is going by like this once again.
+tone: Polite formal (-ㅂ니다), year-end reflection addressed to fans.
+--- word ---
+term: 올
+type: determiner
+breakdown: 
+meaning: this (year)
+notes: 올 is a prefix-like determiner meaning 'this year', as in 올해. Used only with year.
+--- word ---
+term: 한 해가
+type: noun + particle
+breakdown: 한 해 + 가
+meaning: a year (subject)
+notes: 해 means year (also 'sun'). 올 한 해 means 'this whole year'.
+--- word ---
+term: 이제
+type: adverb
+breakdown: 
+meaning: now
+notes: Marks that the year is reaching its end at this point.
+--- word ---
+term: 또
+type: adverb
+breakdown: 
+meaning: again
+notes: Expresses repetition, hinting this happens every year.
+--- word ---
+term: 이렇게
+type: adverb
+breakdown: 이렇다 → 이렇게
+meaning: like this
+notes: Describes manner. Often a filler-like softener in speech.
+--- word ---
+term: 가고 있습니다
+type: verb ending
+breakdown: 가다 + -고 있다 + -습니다
+meaning: is going
+notes: -습니다 is the formal polite ending, used in broadcasts and speeches. Here 가다 describes time passing.
+--- grammar ---
+pattern: -고 있습니다
+meaning: Formal progressive
+example: 준비하고 있습니다. (We are preparing.)
+level: Beginner
+
+=== [11:29] 지나가고 있어요 ===
+meaning: It's passing by.
+tone: Polite, soft; a self-correction or rephrase of the previous line.
+--- word ---
+term: 지나가고 있어요
+type: verb ending
+breakdown: 지나가다 + -고 있다 + -어요
+meaning: is passing by
+notes: 지나가다 means to pass by or elapse. It is more natural than 가다 for time passing. -어요 is the standard polite ending.
+--- grammar ---
+pattern: -고 있어요
+meaning: Polite progressive: is doing
+example: 시간이 지나가고 있어요. (Time is passing.)
+level: Beginner
+
+=== [11:34] 또 이렇게 잘 매듭을 짓는 것도 중요한 과정 중 하나이잖아요 ===
+meaning: Wrapping things up well like this is also one of the important processes, isn't it?
+tone: Polite, sincere, reflective year-end speech; -잖아요 appeals to shared understanding.
+--- word ---
+term: 또
+type: adverb
+breakdown: 
+meaning: also, again
+notes: Here it means 'also' or 'as well', adding another point.
+--- word ---
+term: 이렇게
+type: adverb
+breakdown: 
+meaning: like this
+notes: Refers to the year-end moment they are sharing.
+--- word ---
+term: 잘
+type: adverb
+breakdown: 
+meaning: well
+notes: Modifies how the wrapping up is done.
+--- word ---
+term: 매듭을 짓는
+type: verb phrase (modifier form)
+breakdown: 매듭을 짓다 + -는
+meaning: tying up / concluding
+notes: 매듭 means knot. 매듭을 짓다 is an idiom meaning to wrap up or bring to a conclusion. 짓다 is irregular (ㅅ drops), but 짓는 is regular before consonants.
+--- word ---
+term: 것도
+type: noun + particle
+breakdown: 것 + 도
+meaning: the act of… also
+notes: 것 turns the verb phrase into a noun. 도 means 'also'.
+--- word ---
+term: 중요한
+type: adjective (modifier form)
+breakdown: 중요하다 + -ㄴ
+meaning: important
+notes: Sino-Korean word (重要).
+--- word ---
+term: 과정
+type: noun
+breakdown: 
+meaning: process
+notes: Sino-Korean word (過程). Compare 결과 (result).
+--- word ---
+term: 중 하나이잖아요
+type: noun phrase + ending
+breakdown: 중 + 하나 + 이다 + -잖아요
+meaning: is one of them, you know
+notes: 중 means 'among'. -잖아요 is the contraction of -지 않아요 and reminds the listener of something they already know. Polite, but can sound pushy if misused.
+--- grammar ---
+pattern: -잖아요
+meaning: Reminds the listener of something known ('you know, right?')
+example: 비싸잖아요. (It's expensive, you know.)
+level: Intermediate
+--- grammar ---
+pattern: N 중 하나
+meaning: One of N
+example: 제일 좋은 방법 중 하나예요. (It's one of the best ways.)
+level: Beginner
+
+=== [11:43] 오히려 매듭 짓는 게 참 어려워 ===
+meaning: If anything, wrapping things up is really hard.
+tone: Casual-polite reflective, year-end speech; plain 반말 style ending.
+--- word ---
+term: 오히려
+type: adverb
+breakdown: 
+meaning: if anything, on the contrary
+notes: Used to say the reality is the opposite of or more than expected. Neutral register. Learners often confuse it with 차라리 (would rather, expressing preference).
+--- word ---
+term: 매듭
+type: noun
+breakdown: 
+meaning: knot; conclusion
+notes: Literally a knot. 매듭을 짓다 is an idiom meaning to tie up loose ends or wrap something up.
+--- word ---
+term: 짓는
+type: verb + modifier ending
+breakdown: 짓다 + -는
+meaning: making/tying
+notes: 짓다 means to make or build (a house, a name, a smile, a knot). -는 is the present modifier that turns the verb into an adjective-like phrase for 것.
+--- word ---
+term: 게
+type: contraction
+breakdown: 것 + 이 → 게
+meaning: the thing that
+notes: Spoken contraction of 것이 (thing + subject particle). Very common in casual speech.
+--- word ---
+term: 참
+type: adverb
+breakdown: 
+meaning: really, truly
+notes: Casual intensifier, often with a sense of personal feeling or emphasis.
+--- word ---
+term: 어려워
+type: adjective
+breakdown: 어렵다 → 어려워
+meaning: is difficult
+notes: ㅂ-irregular adjective: ㅂ becomes 우 before a vowel ending. Casual 반말 form; adding 요 makes it polite (어려워요).
+--- grammar ---
+pattern: V-는 게 + adjective
+meaning: Turns a verb into a noun phrase as the subject: 'doing X is ...'
+example: 운동하는 게 어려워. (Exercising is hard.)
+level: Beginner
+
+=== [11:46] 어렵지만 정신 바짝 차려서 잘 매듭 짓고 ===
+meaning: It's hard, but I'll get myself together and wrap it up well, and…
+tone: Determined, resolution-style; continues with a connective -고, so the thought is unfinished.
+--- word ---
+term: 어렵지만
+type: adjective + connective
+breakdown: 어렵다 + -지만
+meaning: although it's difficult
+notes: -지만 means 'but/although' and is attached directly to the stem. Neutral register.
+--- word ---
+term: 정신
+type: noun
+breakdown: 
+meaning: mind, spirits, consciousness
+notes: 정신을 차리다 means to pull oneself together or come to one's senses.
+--- word ---
+term: 바짝
+type: adverb
+breakdown: 
+meaning: tightly, firmly, sharply
+notes: Mimetic adverb for tightening or closeness. 정신 바짝 차리다 means to snap to attention and focus fully.
+--- word ---
+term: 차려서
+type: verb + connective
+breakdown: 차리다 + -어서
+meaning: pulling together, and so
+notes: -어서 links actions in sequence or gives a reason. Here it means 'by getting focused, (then I'll wrap up)'.
+--- word ---
+term: 잘
+type: adverb
+breakdown: 
+meaning: well
+notes: Very common adverb meaning 'well, properly'. Don't confuse with 자주 (often).
+--- word ---
+term: 매듭
+type: noun
+breakdown: 
+meaning: knot; conclusion
+notes: Part of the idiom 매듭을 짓다 (to tie things up). The object particle 을 is dropped in speech.
+--- word ---
+term: 짓고
+type: verb + connective
+breakdown: 짓다 + -고
+meaning: make/tie, and…
+notes: -고 links actions and shows the sentence continues. Here it lists a series of things she plans to do.
+--- grammar ---
+pattern: V-지만
+meaning: But, although
+example: 비싸지만 맛있어요. (It's expensive, but delicious.)
+level: Beginner
+--- grammar ---
+pattern: V-고
+meaning: Connects actions in a list or sequence ('and')
+example: 밥 먹고 가요. (Eat and go.)
+level: Beginner
+
+=== [11:52] 잘 마무리하고 ===
+meaning: I'll finish it up nicely, and…
+tone: Fragment continuing a list of resolutions with -고.
+--- word ---
+term: 잘
+type: adverb
+breakdown: 
+meaning: well
+notes: Adverb modifying the verb that follows. Common in casual and formal speech alike.
+--- word ---
+term: 마무리하고
+type: verb + connective
+breakdown: 마무리하다 + -고
+meaning: finish up, and…
+notes: 마무리 is a noun meaning 'finishing, wrap-up', and 하다 makes it a verb. Often used for ending a project, year, or performance. Synonym of 끝내다 (to end), but 마무리하다 sounds more polished.
+
+=== [11:55] 마마무 콘서트도 잘 이렇게 하고 ===
+meaning: I'll do the Mamamoo concerts well too, and…
+tone: Casual, listing upcoming tasks; continues with -고.
+--- word ---
+term: 마마무
+type: proper noun
+breakdown: 
+meaning: Mamamoo
+notes: Hwasa's girl group.
+--- word ---
+term: 콘서트도
+type: noun + particle
+breakdown: 콘서트 + 도
+meaning: the concert too
+notes: 도 means 'also/too' and replaces the object particle 을/를. Here the concerts are added to her to-do list.
+--- word ---
+term: 잘
+type: adverb
+breakdown: 
+meaning: well
+notes: Modifies 하고 (doing). Here it expresses a hope to do things successfully.
+--- word ---
+term: 이렇게
+type: adverb
+breakdown: 이렇다 → 이렇게
+meaning: like this, in this way
+notes: Often a filler in speech, softening the sentence. Contrasts with 그렇게 (that way) and 저렇게 (that way over there).
+--- word ---
+term: 하고
+type: verb + connective
+breakdown: 하다 + -고
+meaning: do, and…
+notes: Here 하다 means 'to hold/do' the concert. The -고 ending signals the list continues.
+
+=== [12:00] 그러고 또 앞으로를 위해 구구바이 하고 ===
+meaning: And then, for the future, say bye-bye, and…
+tone: Cute, playful tone with the baby-talk 'goodbye'; continues with -고.
+--- word ---
+term: 그러고
+type: adverb
+breakdown: 그러다 + -고
+meaning: and then, after that
+notes: Short for 그리고 (and) in a sense of sequence; literally 'doing so, and'. Common in speech to move to the next step.
+--- word ---
+term: 또
+type: adverb
+breakdown: 
+meaning: also, again
+notes: Used as a casual filler to add another item or action.
+--- word ---
+term: 앞으로를
+type: noun + particle
+breakdown: 앞으로 + 를
+meaning: the future (as object)
+notes: 앞으로 normally means 'from now on' or 'forward'. Adding 를 makes it a noun meaning 'the future ahead'. Unusual but natural in speech.
+--- word ---
+term: 위해
+type: verb + connective
+breakdown: 위하다 + -어
+meaning: for the sake of
+notes: N을/를 위해(서) means 'for N'. Appears in both casual and formal speech.
+--- word ---
+term: 구구바이
+type: noun (playful)
+breakdown: 
+meaning: bye-bye
+notes: Cutesy way to say goodbye, an English-derived baby-talk phrase. Hwasa uses it jokingly for 'saying goodbye to the year'.
+--- word ---
+term: 하고
+type: verb + connective
+breakdown: 하다 + -고
+meaning: do (say), and…
+notes: 하다 attaches to nouns to form verbs; 구구바이 하다 means 'to say goodbye'. -고 shows the sentence continues.
+--- grammar ---
+pattern: N을/를 위해(서)
+meaning: For the sake of N
+example: 가족을 위해 일해요. (I work for my family.)
+level: Beginner
+
+=== [12:08] 아쉬운 감정 설령 또 좋은 감정들도 너무 많지만 ===
+meaning: There are so many feelings of regret, and even good feelings too, but…
+tone: Reflective, emotional; trails off with -지만 into the next line.
+--- word ---
+term: 아쉬운
+type: adjective + modifier
+breakdown: 아쉽다 → 아쉬운
+meaning: regretful, wistful
+notes: ㅂ-irregular adjective. 아쉽다 expresses a feeling of 'it's a pity / I wish there were more', common when an experience ends.
+--- word ---
+term: 감정
+type: noun
+breakdown: 
+meaning: feeling, emotion
+notes: Written/neutral word for emotion. Different from 기분 (mood/how you feel at the moment).
+--- word ---
+term: 설령
+type: adverb
+breakdown: 
+meaning: even if, even though (hypothetically)
+notes: Normally paired with -더라도 or -ㄹ지라도 ('even if'). Here it's used loosely as 'even'. More formal or written sounding.
+--- word ---
+term: 또
+type: adverb
+breakdown: 
+meaning: also, again
+notes: Casual filler adding emphasis or an extra item.
+--- word ---
+term: 좋은
+type: adjective + modifier
+breakdown: 좋다 → 좋은
+meaning: good
+notes: Modifies 감정들. -은 is the modifier ending after a consonant-final stem.
+--- word ---
+term: 감정들도
+type: noun + plural + particle
+breakdown: 감정 + 들 + 도
+meaning: feelings too
+notes: 들 is the plural marker, often optional in Korean. 도 means 'also'.
+--- word ---
+term: 너무
+type: adverb
+breakdown: 
+meaning: so, too, very
+notes: Originally negative ('too much') but in modern speech it's used for strong positives too.
+--- word ---
+term: 많지만
+type: adjective + connective
+breakdown: 많다 + -지만
+meaning: there are many, but…
+notes: -지만 shows contrast; the next line gives the 'but' clause.
+--- grammar ---
+pattern: V/A-지만
+meaning: Although... but...
+example: 피곤하지만 행복해요. (I'm tired but happy.)
+level: Beginner
+
+=== [12:14] 그런 것들에 또 머물면 안 돼요 ===
+meaning: But we mustn't linger on those things.
+tone: Polite 요 style, advising fans; completes the thought from the previous line.
+--- word ---
+term: 그런
+type: determiner
+breakdown: 그렇다 → 그런
+meaning: such, that kind of
+notes: Modifier that means 'that sort of'. Pairs with 것들 to mean 'things like that'.
+--- word ---
+term: 것들에
+type: noun + particle
+breakdown: 것 + 들 + 에
+meaning: on those things
+notes: 에 marks the place/thing one lingers on with 머물다. 것 means 'thing' and 들 pluralizes it.
+--- word ---
+term: 또
+type: adverb
+breakdown: 
+meaning: again, also
+notes: Filler here; adds emphasis rather than a literal 'again'.
+--- word ---
+term: 머물면
+type: verb + conditional
+breakdown: 머물다 + -면
+meaning: if (we) stay/linger
+notes: 머물다 means to stay or dwell, used for places and for emotions ('dwelling on'). -면 is 'if'. The ㄹ-final stem drops ㄹ before ㅁ-initial endings only in some cases; here 머물 + 면 stays 머물면.
+--- word ---
+term: 안 돼요
+type: verb phrase
+breakdown: 안 되다 + -어요
+meaning: it won't do; must not
+notes: -면 안 되다 means 'must not'. 안 되다 literally means 'not become/work'. Polite 요 form; casual is 안 돼.
+--- grammar ---
+pattern: V-(으)면 안 되다
+meaning: You must not V
+example: 여기서 먹으면 안 돼요. (You must not eat here.)
+level: Beginner
+
+=== [12:18] 좋든 힘들든 머물지 말고 ===
+meaning: Whether it's good or hard, don't linger…
+tone: Gentle advice, polite-casual; continues into the next thought.
+--- word ---
+term: 좋든
+type: adjective + ending
+breakdown: 좋다 + -든
+meaning: whether good
+notes: -든(지) means 'whether... or...' or 'no matter'. Used in pairs for alternatives.
+--- word ---
+term: 힘들든
+type: adjective + ending
+breakdown: 힘들다 + -든
+meaning: or hard
+notes: 힘들다 means 'to be tough/hard'. Dropping ㄹ doesn't occur before ㄷ, so 힘들든 is regular.
+--- word ---
+term: 머물지
+type: verb + ending
+breakdown: 머물다 + -지
+meaning: linger (not)
+notes: Stem + -지 is used with 말다 to form a negative command.
+--- word ---
+term: 말고
+type: verb + connective
+breakdown: 말다 + -고
+meaning: don't, and…
+notes: -지 말고 means 'don't do X, and (instead)...'. Usually followed by what to do instead, so the thought continues. Informal-polite when cut off here.
+--- grammar ---
+pattern: A-든 A-든
+meaning: Whether A or B, no matter which
+example: 비가 오든 눈이 오든 가요. (Rain or snow, I'm going.)
+level: Intermediate
+--- grammar ---
+pattern: V-지 말고
+meaning: Don't do V, and (do something else)
+example: 울지 말고 말해 봐. (Don't cry, try telling me.)
+level: Beginner
+
+=== [12:23] 머무르더라도 너무 길게 머무르지 않고 ===
+meaning: Even if you linger, don't linger too long, and…
+tone: Polite-sincere year-end advice; fragment that continues into the next line.
+--- word ---
+term: 머무르더라도
+type: verb + concessive ending
+breakdown: 머무르다 + -더라도
+meaning: even if (you) stay/linger
+notes: -더라도 means 'even if/even though'. It is a bit more formal and written than -아도/-어도. 머무르다 (to stay, dwell) is often shortened to 머물다. Here it refers to lingering on past feelings.
+--- word ---
+term: 너무
+type: adverb
+breakdown: 
+meaning: too, overly
+notes: Often means 'very' in casual speech, but with a negative ending like -지 않고 it means 'too much'. Common learner trap: 너무 can be positive in speech (너무 좋아 = so good).
+--- word ---
+term: 길게
+type: adverb
+breakdown: 길다 + -게
+meaning: for long, lengthily
+notes: -게 turns an adjective into an adverb. 길다 means 'to be long'.
+--- word ---
+term: 머무르지 않고
+type: verb + negative connective
+breakdown: 머무르다 + -지 않다 + -고
+meaning: without lingering, and…
+notes: -지 않다 is the standard long-form negation (neutral/formal). -고 links clauses, 'and'. The sentence continues in the next line.
+--- grammar ---
+pattern: V-더라도
+meaning: even if / even though
+example: 비가 오더라도 갈 거예요. (Even if it rains, I'll go.)
+level: Intermediate
+--- grammar ---
+pattern: V-지 않고
+meaning: not doing X, and (then)…
+example: 먹지 않고 잤어요. (I slept without eating.)
+level: Beginner
+
+=== [12:27] 잘 보내주시고 ===
+meaning: …and let it pass well, …
+tone: Polite 존댓말 to fans; continues the list of advice from the previous line.
+--- word ---
+term: 잘
+type: adverb
+breakdown: 
+meaning: well
+notes: Very common adverb. Here it means to handle or get through something properly.
+--- word ---
+term: 보내주시고
+type: verb + honorific + connective
+breakdown: 보내다 + 주다 + -시- + -고
+meaning: (please) send off / let it go, and…
+notes: 보내다 means 'to send' and also 'to spend (time)' or 'to let go of'. 주다 adds 'do for (someone)'. -시- is the honorific infix, and -고 links onto the next clause. Ending a clause with -시고 politely implies a request. Here it is gentle advice to let feelings or the year pass well.
+--- grammar ---
+pattern: V-아/어 주시다
+meaning: honorific 'do for (someone)'; polite request or advice
+example: 도와주세요. (Please help me.)
+level: Intermediate
+
+=== [12:29] 이제 현재의 앞으로의 나의 그런 모습들을 위해 ===
+meaning: Now, for the present and my future selves like that…
+tone: Sincere, slightly fragmentary speech; continues into the next line.
+--- word ---
+term: 이제
+type: adverb
+breakdown: 
+meaning: now, from now on
+notes: 이제 marks a turning point ('now, from here on'). 지금 is simply 'right now' with no sense of change.
+--- word ---
+term: 현재의
+type: noun + possessive particle
+breakdown: 현재 + 의
+meaning: of the present
+notes: 현재 is Sino-Korean for 'the present' and is slightly formal. 의 links nouns as a possessive or modifier.
+--- word ---
+term: 앞으로의
+type: noun + possessive particle
+breakdown: 앞으로 + 의
+meaning: of the future / from now on
+notes: 앞으로 means 'forward' or 'in the future'. Adding 의 makes it modify a noun, which is a bit written in style.
+--- word ---
+term: 나의
+type: pronoun + possessive particle
+breakdown: 나 + 의
+meaning: my
+notes: 나의 is more formal or written. Speech usually uses 내 (my). 저의/제 is the humble form.
+--- word ---
+term: 그런
+type: determiner
+breakdown: 그렇다 + -ㄴ
+meaning: that kind of, such
+notes: Often a filler-like softener in speech, similar to 'like' or 'that sort of'.
+--- word ---
+term: 모습들을
+type: noun + plural + object particle
+breakdown: 모습 + 들 + 을
+meaning: appearances, images (of myself)
+notes: 모습 means 'figure, appearance, image'. 들 is the plural marker, which is often optional in Korean.
+--- word ---
+term: 위해
+type: verb (connective form)
+breakdown: 위하다 + -아/어
+meaning: for the sake of
+notes: Used as N을/를 위해 'for N'. The full form is 위하여, which is formal; 위해 is the common spoken and written form.
+--- grammar ---
+pattern: N을/를 위해
+meaning: for the sake of N
+example: 가족을 위해 일해요. (I work for my family.)
+level: Beginner
+
+=== [12:36] 열심히 나아가 봅시다 ===
+meaning: Let's work hard and keep moving forward.
+tone: Polite, warm, encouraging; a sincere year-end pep talk.
+--- word ---
+term: 열심히
+type: adverb
+breakdown: 열심 + 히
+meaning: diligently, hard
+notes: Very common in encouragement, e.g. 열심히 하세요 (do your best). It describes effort, not necessarily results.
+--- word ---
+term: 나아가
+type: verb (connective form)
+breakdown: 나아가다 + -아
+meaning: advance, move forward
+notes: 나아가다 means to advance, often figuratively, as in progress in life. It is more inspirational than 가다 (to go).
+--- word ---
+term: 봅시다
+type: auxiliary verb + propositive ending
+breakdown: 보다 + -ㅂ시다
+meaning: let's (try)
+notes: -아/어 보다 means 'try doing'. -ㅂ시다 is a formal 'let's' form. Used to someone of equal or lower status it can sound like a command, but here the tone is a warm, speech-like call to action.
+--- grammar ---
+pattern: V-ㅂ/읍시다
+meaning: let's (formal suggestion)
+example: 같이 갑시다. (Let's go together.)
+level: Intermediate
+--- grammar ---
+pattern: V-아/어 보다
+meaning: try doing
+example: 먹어 봐요. (Try eating it.)
+level: Beginner
+
+=== [12:39] 맞아 쩔스 마인드 그렇지 쩔스 마인드 ===
+meaning: Right, the 'it is what it is' mindset. Yes, that mindset.
+tone: Casual 반말, playful, self-agreeing; references a meme from earlier.
+--- word ---
+term: 맞아
+type: verb
+breakdown: 맞다 + -아
+meaning: that's right
+notes: Casual 반말 for 'right/correct'. Polite form: 맞아요. Used to agree with oneself or others.
+--- word ---
+term: 쩔스
+type: slang noun
+breakdown: 어쩔 수 없지 (clipped)
+meaning: it is what it is
+notes: Slang shortened from 어쩔 수 없지 ('it can't be helped'). Also related to the meme 어쩔티비 ('whatever'), but here it is a shrug-it-off attitude.
+--- word ---
+term: 마인드
+type: noun
+breakdown: 
+meaning: mindset
+notes: English loanword (mind). Koreans say X 마인드 for an 'X mentality', e.g. 긍정 마인드 (positive mindset).
+--- word ---
+term: 그렇지
+type: adjective + ending
+breakdown: 그렇다 + -지
+meaning: right, exactly
+notes: -지 seeks agreement or confirms something. 그렇지 is like 'right?' or 'exactly'.
+
+=== [12:43] 어쩔 수 없지 뭐 ===
+meaning: It can't be helped, I guess.
+tone: Casual, resigned, shrugging.
+--- word ---
+term: 어쩔 수 없지
+type: idiom + ending
+breakdown: 어쩌다 + -ㄹ 수 없다 + -지
+meaning: it can't be helped
+notes: -ㄹ 수 없다 means 'cannot'. 어쩔 수 없다 = 'there's nothing to be done'. -지 adds a mild 'you know' or 'of course' feel. Polite: 어쩔 수 없죠.
+--- word ---
+term: 뭐
+type: particle-like filler
+breakdown: 
+meaning: well, I guess
+notes: 뭐 at the end of a sentence softens it, a casual shrug like 'whatever' or 'oh well'. Also means 'what' in other contexts.
+--- grammar ---
+pattern: V-ㄹ 수 없다
+meaning: cannot / there is no way to
+example: 갈 수 없어요. (I can't go.)
+level: Beginner
+
+=== [12:45] 아 또 꼴 ===
+meaning: Ugh, the growl again…
+tone: Casual, embarrassed; her stomach growls again, the running joke. '꼴' is likely clipped 꼬르륵 (stomach growl).
+--- word ---
+term: 아
+type: interjection
+breakdown: 
+meaning: ah, ugh
+notes: Here it expresses mild frustration or embarrassment.
+--- word ---
+term: 또
+type: adverb
+breakdown: 
+meaning: again
+notes: Often carries annoyance when something repeats. Compare 다시 (again, neutral, intentional redo).
+--- word ---
+term: 꼴
+type: noun (clipped onomatopoeia)
+breakdown: 꼬르륵 (clipped)
+meaning: stomach growl
+notes: Likely a clipped form of 꼬르륵, the sound of a growling stomach. Note that 꼴 on its own also means 'shape/sight' (often derogatory), so context matters. The transcript may also be garbled here.
+
+=== [12:47] 진짜 왜 이래 오늘 ===
+meaning: Seriously, what's wrong with me today?
+tone: Casual 반말, exasperated and joking; talking to her stomach or herself.
+--- word ---
+term: 진짜
+type: adverb
+breakdown: 
+meaning: really, seriously
+notes: Very common casual intensifier. Also used as an exclamation like 'for real?'. More formal: 정말.
+--- word ---
+term: 왜
+type: adverb
+breakdown: 
+meaning: why
+notes: Question word.
+--- word ---
+term: 이래
+type: verb + ending
+breakdown: 이러다 + -아/어
+meaning: is like this, acts like this
+notes: 이래 is the contraction of 이렇게 해 / 이러해. 왜 이래 is a casual phrase meaning 'what's wrong with you/this?', often said to a person or thing misbehaving. Polite: 왜 이래요?
+--- word ---
+term: 오늘
+type: noun
+breakdown: 
+meaning: today
+notes: Placed at the end as an afterthought, which is common in casual speech.
+
+=== [12:50] 창피하다 창피해 ===
+meaning: I'm embarrassed, so embarrassed.
+tone: Casual 반말, self-talk, embarrassed about the stomach growl. Repetition adds emphasis.
+--- word ---
+term: 창피하다
+type: adjective (plain form)
+breakdown: 창피하다 (창피하- + -다)
+meaning: it's embarrassing / I'm embarrassed
+notes: Plain/dictionary-style casual form, often used as an exclamation or self-talk. Means embarrassed or ashamed over something awkward (not guilt). Similar: 쪽팔려 (very casual slang, 'so humiliating'), 민망하다 (awkward and embarrassed).
+--- word ---
+term: 창피해
+type: adjective (informal polite-casual)
+breakdown: 창피하- + -어/-여 → 창피해
+meaning: I'm embarrassed
+notes: Casual 반말 ending (-해). Add -요 to make it polite: 창피해요. Repeating the adjective in two forms is a natural way to emphasize feelings in speech.
+--- grammar ---
+pattern: Adjective plain form -다 as exclamation
+meaning: Expresses a feeling or realization to oneself, like thinking aloud
+example: 맛있다! (It's delicious!)
+level: Beginner
+
+=== [12:53] 아니 이제 그만하라고 ===
+meaning: No, I'm telling you to stop already…
+tone: Casual 반말, scolding her own stomach playfully; the -라고 ending shows she's repeating herself.
+--- word ---
+term: 아니
+type: interjection
+breakdown: 
+meaning: no / come on
+notes: Literally 'no', but in casual speech it often starts a sentence as a reaction or protest, not a true denial. Learners often think it must answer a yes/no question; it doesn't.
+--- word ---
+term: 이제
+type: adverb
+breakdown: 
+meaning: now / already
+notes: Here it means 'by now / enough already'. 이제 vs 지금: 이제 stresses a change or turning point ('from now on', 'at this point'), while 지금 simply means 'right now'.
+--- word ---
+term: 그만하라고
+type: verb + quotative ending
+breakdown: 그만하다 (to stop) → 그만하- + -라고
+meaning: (I said) stop
+notes: -(으)라고 is the indirect-quote form of a command ('I'm saying: do it'). In casual speech it's used to repeat or insist on a command with irritation. 그만 means 'enough/stop', and 그만하다 means 'to quit doing something'. Full sentence might be 그만하라고 했잖아 (I told you to stop).
+--- grammar ---
+pattern: V-(으)라고 (standalone)
+meaning: Emphatically repeating a command: 'I'm telling you to...'
+example: 빨리 가라고! (I said go quickly!)
+level: Intermediate
+
+=== [12:56] 매듭 잘 지어야 된다고 ===
+meaning: …(I'm saying) you have to wrap things up properly.
+tone: Casual, jokey scolding aimed at her stomach; likely continues the previous line's thought.
+--- word ---
+term: 매듭
+type: noun
+breakdown: 
+meaning: knot
+notes: Literally a knot. 매듭을 짓다 is an idiom meaning 'to tie up / wrap up' a matter, finishing it properly. Common in discussing endings of events or years.
+--- word ---
+term: 잘
+type: adverb
+breakdown: 
+meaning: well / properly
+notes: Very common adverb before verbs. Don't confuse with 잘하다 (to be good at) which is a single verb.
+--- word ---
+term: 지어야
+type: verb + conditional ending
+breakdown: 짓다 (to make/tie) → 지- (ㅅ-irregular) + -어야
+meaning: must tie / only if (I) tie
+notes: 짓다 is a ㅅ-irregular verb: the ㅅ drops before a vowel (지어, 지으니). It means to build, make, or name, and here it pairs with 매듭 in the idiom 매듭을 짓다. -어야 means 'only if / must'.
+--- word ---
+term: 된다고
+type: verb + quotative ending
+breakdown: 되다 → 되- + -ㄴ다고
+meaning: (I'm saying) it has to be
+notes: -어야 되다 means 'have to / must'. 된다고 is the plain-form quote ending, used to repeat an assertion insistently. 해야 한다 is the more formal equivalent; 해야 돼 is the colloquial form.
+--- grammar ---
+pattern: V-아/어야 되다
+meaning: Have to / must do
+example: 가야 돼요. (I have to go.)
+level: Beginner
+--- grammar ---
+pattern: -ㄴ/는다고
+meaning: Quoting or insistently restating a statement
+example: 안 간다고! (I said I'm not going!)
+level: Intermediate
+
+=== [12:58] 하여튼 꼴음소리 또 들렸어? ===
+meaning: Anyway, did you hear the growling sound again?
+tone: Casual 반말, asking viewers about her stomach growl; embarrassed and playful. 꼴음소리 is probably an ASR slip for 꼬르륵 소리.
+--- word ---
+term: 하여튼
+type: adverb
+breakdown: 
+meaning: anyway / at any rate
+notes: Used to change topic or express mild exasperation ('honestly, that thing...'). Similar: 어쨌든 (anyway), 아무튼 (anyway). Casual and very common in speech.
+--- word ---
+term: 꼴음소리
+type: noun
+breakdown: likely 꼬르륵 + 소리
+meaning: growling sound (stomach)
+notes: Probably a garbled transcription of 꼬르륵 소리, the rumbling-stomach sound. 꼬르륵 is an onomatopoeia for a stomach growl; 소리 means sound. Not a standard word as written.
+--- word ---
+term: 또
+type: adverb
+breakdown: 
+meaning: again
+notes: Means 'again/also'. 또 often carries a nuance of annoyance when something unwanted repeats.
+--- word ---
+term: 들렸어
+type: verb (past, casual)
+breakdown: 들리다 (to be heard) → 들리- + -었어
+meaning: was heard / could be heard
+notes: 들리다 is the passive form of 듣다 (to listen). 소리가 들리다 means 'a sound is audible'. Don't confuse with 들었어 (I heard on purpose). Rising intonation makes it a casual question.
+--- grammar ---
+pattern: V-았/었어? (casual question)
+meaning: Asking about a past event in 반말
+example: 밥 먹었어? (Did you eat?)
+level: Beginner
+
+=== [13:03] 그래요 사실 옆에 고양이가 있어 ===
+meaning: Okay, actually, there's a cat next to me.
+tone: Casual, joking; she switches to blaming the cat for the noises. 그래요 is a light polite-ish filler.
+--- word ---
+term: 그래요
+type: verb (polite)
+breakdown: 그렇다 → 그래 + -요
+meaning: okay / that's right / all right
+notes: Here it's used as a filler or concession ('okay, fine'), like 'well then'. Polite -요 style. Casual form: 그래.
+--- word ---
+term: 사실
+type: noun / adverb
+breakdown: 
+meaning: actually / the truth is
+notes: Literally 'fact'. Used at the start of a sentence to reveal something ('the truth is...'). Also 사실은 with the topic particle.
+--- word ---
+term: 옆에
+type: noun + particle
+breakdown: 옆 + 에
+meaning: next to (me) / beside
+notes: 옆 means 'side/next to'. 에 marks location. 옆에 있다 is 'to be beside'. The 'me' is implied since Korean often drops subjects.
+--- word ---
+term: 고양이가
+type: noun + subject particle
+breakdown: 고양이 + 가
+meaning: the cat (subject)
+notes: 고양이 means cat. 가 marks the subject; after a consonant-ending noun, use 이.
+--- word ---
+term: 있어
+type: verb (casual)
+breakdown: 있다 → 있- + -어
+meaning: there is / is
+notes: Casual 반말 form of 있다 (to exist/have). Polite form: 있어요. Used for both location and possession.
+--- grammar ---
+pattern: N에 N이/가 있다
+meaning: There is N at a place
+example: 집에 고양이가 있어요. (There's a cat at home.)
+level: Beginner
+
+=== [13:06] 지금 고양이가 계속 에웅 에웅 되네 ===
+meaning: Right now the cat keeps going 'eung eung'.
+tone: Casual, playful; blaming the cat for her stomach sounds. 되네 expresses mild surprise/noticing.
+--- word ---
+term: 지금
+type: adverb / noun
+breakdown: 
+meaning: now / right now
+notes: Refers to the current moment. 지금 vs 이제: 지금 is just 'now', while 이제 implies a shift ('now, from here on').
+--- word ---
+term: 고양이가
+type: noun + subject particle
+breakdown: 고양이 + 가
+meaning: the cat (subject)
+notes: 고양이 is cat; 가 marks the subject. The cat is the one making noises according to her joke.
+--- word ---
+term: 계속
+type: adverb
+breakdown: 
+meaning: continuously / keeps on
+notes: Placed before a verb to say an action keeps happening. 계속 하다 means to continue doing.
+--- word ---
+term: 에웅
+type: onomatopoeia
+breakdown: 
+meaning: meow-like sound
+notes: Cat noise she improvises. The standard Korean cat sound is 야옹. Repeating onomatopoeia is common in Korean for continuing sounds.
+--- word ---
+term: 되네
+type: verb + exclamatory ending
+breakdown: 되다 → 되- + -네
+meaning: it's becoming / it's going (like that)
+notes: 되다 means 'to become/work out'. Here it's loosely used as 'it keeps turning out as (sound)'. -네 is a casual ending for noticing something just now ('oh, it's...').
+--- grammar ---
+pattern: V-네
+meaning: Casual ending expressing realization or mild surprise
+example: 비가 오네. (Oh, it's raining.)
+level: Beginner
+
+=== [13:10] 고양이가 옆에 있어서 그런거니까 ===
+meaning: Because it's just that the cat is next to me…
+tone: Casual 반말, giving a (joking) excuse; ends in -니까 so the thought continues into the next line.
+--- word ---
+term: 고양이가
+type: noun + subject particle
+breakdown: 고양이 + 가
+meaning: the cat (subject)
+notes: 가 marks the subject after a vowel-ending noun.
+--- word ---
+term: 옆에
+type: noun + particle
+breakdown: 옆 + 에
+meaning: next to (me)
+notes: 옆 means 'side' and 에 marks location.
+--- word ---
+term: 있어서
+type: verb + reason ending
+breakdown: 있다 → 있- + -어서
+meaning: because (it) is
+notes: -어서 gives a reason or cause. It cannot be used with commands or suggestions. Similar: -니까 (since), which is more flexible.
+--- word ---
+term: 그런거니까
+type: pronoun/verb phrase + connective
+breakdown: 그런 것 + 이다 → 그런 거 + -니까 (그런 것이니까)
+meaning: since it's that (the reason)
+notes: 그런 거 is the spoken contraction of 그런 것 (that kind of thing). 거 is the contraction of 것. Properly spaced: 그런 거니까. The -(이)니까 ending gives a reason, often leading into a request or decision. Written 그런것이니까 in formal text.
+--- grammar ---
+pattern: V-아/어서 vs -(으)니까
+meaning: Both give reasons; -니까 can lead to commands/decisions, -아서 cannot
+example: 추우니까 입어. (It's cold, so wear it.)
+level: Intermediate
+--- grammar ---
+pattern: -(으)ㄴ/는 거야
+meaning: Explaining a reason or situation ('it's that...')
+example: 피곤해서 그런 거야. (It's just because I'm tired.)
+level: Intermediate
+
+=== [13:14] 공개는 안할거야 ===
+meaning: I won't make it public.
+tone: Casual, playful declaration; she's joking that she won't release the (stomach growl) recording.
+--- word ---
+term: 공개는
+type: noun + topic particle
+breakdown: 공개 + 는
+meaning: as for making public / releasing
+notes: 공개 means 'public disclosure/release'. 는 marks contrast ('as for releasing it, no'). 공개하다 means 'to make public'.
+--- word ---
+term: 안
+type: adverb
+breakdown: 
+meaning: not
+notes: Short negative placed before the verb. Here 안 할 거야 splits 공개하다 as 공개(는) 안 하다, since 하다 verbs take 안 between the noun and 하다.
+--- word ---
+term: 할거야
+type: verb + future/intention ending
+breakdown: 하다 → 하- + -ㄹ 거야
+meaning: will (do) / am going to
+notes: -ㄹ 거야 expresses intention or prediction in casual speech. Written properly with a space: 할 거야. Polite form: 할 거예요.
+--- grammar ---
+pattern: V-ㄹ/을 거야
+meaning: Intention or future in casual speech
+example: 내일 갈 거야. (I'm going tomorrow.)
+level: Beginner
+--- grammar ---
+pattern: N은/는 안 하다
+meaning: Contrastive negation of a 하다 verb
+example: 운동은 안 해요. (As for exercise, I don't do it.)
+level: Beginner
+
+=== [13:24] 하여튼 오늘 하루 ===
+meaning: Anyway, today…
+tone: Casual, transitional; fragment that continues into the next line.
+--- word ---
+term: 하여튼
+type: adverb
+breakdown: 
+meaning: anyway, in any case
+notes: Casual discourse marker used to wrap up or change topic. Similar: 어쨌든 (anyway), 아무튼 (anyway). All are common in speech.
+--- word ---
+term: 오늘
+type: noun
+breakdown: 
+meaning: today
+notes: Neutral register. Can act as a noun or adverb without a particle.
+--- word ---
+term: 하루
+type: noun
+breakdown: 
+meaning: one day, the whole day
+notes: Means a full day as a unit, versus 날 (a day, date). Here it is the topic that the next line describes.
+
+=== [13:26] 기나긴 하루가 ===
+meaning: a very long day…
+tone: Reflective, fragment; subject of the verb in the next lines.
+--- word ---
+term: 기나긴
+type: adjective (modifier)
+breakdown: 기나길다 + -ㄴ
+meaning: very long, long drawn-out
+notes: Literary-sounding intensified form of 길다 (to be long). It emphasizes a long, drawn-out stretch of time. Not very common in casual chat, so it adds a poetic feel.
+--- word ---
+term: 하루가
+type: noun + particle
+breakdown: 하루 + 가
+meaning: the day (subject)
+notes: 가 is the subject particle, used after a vowel-ending noun. It marks the day as the thing that ends.
+
+=== [13:28] 또 이렇게 끝이 나고 ===
+meaning: ends like this again, and…
+tone: Casual, wistful; continues into the next line with a connective.
+--- word ---
+term: 또
+type: adverb
+breakdown: 
+meaning: again
+notes: Casual and common. Formal alternative: 다시 (again, in a more neutral sense).
+--- word ---
+term: 이렇게
+type: adverb
+breakdown: 이렇다 + -게
+meaning: like this, in this way
+notes: Refers to the current situation. Related: 그렇게 (like that), 저렇게 (like that over there).
+--- word ---
+term: 끝이
+type: noun + particle
+breakdown: 끝 + 이
+meaning: an end (subject)
+notes: 끝 means end. 이 is the subject particle after a consonant-ending noun.
+--- word ---
+term: 나고
+type: verb + connective
+breakdown: 나다 + -고
+meaning: comes out, happens, and…
+notes: 끝이 나다 means to come to an end. It is more natural than just 끝나다 (to end) when emphasizing the ending itself. -고 links to the next clause.
+--- grammar ---
+pattern: V-고
+meaning: and (then); connects clauses in sequence
+example: 밥 먹고 갔어요. (I ate and then went.)
+level: Beginner
+
+=== [13:30] 추억이 됩니다 ===
+meaning: it becomes a memory.
+tone: Polite formal-style ending (-ㅂ니다), warm and sincere; completes the thought from the previous lines.
+--- word ---
+term: 추억이
+type: noun + particle
+breakdown: 추억 + 이
+meaning: a memory (becomes)
+notes: 추억 means a fond memory, usually a pleasant one. Different from 기억 (memory, the general ability to remember or a recollection). 이 here marks the complement of 되다.
+--- word ---
+term: 됩니다
+type: verb (formal polite)
+breakdown: 되다 + -ㅂ니다
+meaning: becomes
+notes: -ㅂ니다 is the formal polite ending, used in announcements and speeches. Hwasa switches to this when addressing fans more politely. 되다 means to become.
+--- grammar ---
+pattern: N이/가 되다
+meaning: to become N
+example: 의사가 됐어요. (I became a doctor.)
+level: Beginner
+
+=== [13:33] 잘가라 즐거웠다 ===
+meaning: Farewell, it was fun.
+tone: Casual, mock-archaic and playful, like a dramatic send-off.
+--- word ---
+term: 잘가라
+type: phrase (verb + ending)
+breakdown: 잘 가다 + -라
+meaning: go well, farewell
+notes: -라 here is an old-fashioned or dramatic imperative, like a king or elder speaking. Normal casual form: 잘 가. Hwasa uses it jokingly, in keeping with her mock-decree style.
+--- word ---
+term: 즐거웠다
+type: adjective (past, plain)
+breakdown: 즐겁다 + -었- + -다
+meaning: it was fun, enjoyable
+notes: Plain-form past (-다) used as a declarative, often in writing or a dramatic, stoic tone. 즐겁다 is an irregular ㅂ verb: ㅂ becomes 우 before a vowel (즐거워 -> 즐거웠다). Everyday casual: 즐거웠어.
+--- grammar ---
+pattern: -았/었다 (plain past)
+meaning: plain declarative past, used in narration or a stoic style
+example: 재미있었다. (It was fun.)
+level: Intermediate
+
+=== [13:37] 우리 멍청이 무무들 ===
+meaning: My Twits, my MooMoos
+tone: Affectionate, teasing address to fans.
+--- word ---
+term: 우리
+type: pronoun
+breakdown: 
+meaning: our, my
+notes: Literally we or our. Koreans say 우리 for things they feel close to (우리 엄마, my mom). Here it conveys closeness to fans.
+--- word ---
+term: 멍청이
+type: noun
+breakdown: 
+meaning: twit, fool
+notes: Normally an insult meaning idiot. Hwasa uses it as an affectionate nickname for her solo fans. Do not use it casually with others, as it can be rude.
+--- word ---
+term: 무무들
+type: noun + plural
+breakdown: 무무 + -들
+meaning: MooMoos (Mamamoo fans)
+notes: 무무 is the Mamamoo fandom name. -들 is the plural marker, which is often optional in Korean but adds a sense of addressing a group.
+
+=== [13:42] 응원해줘서 너무 고맙고 ===
+meaning: Thank you so much for cheering me on, and…
+tone: Casual 반말, sincere; continues with a connective into the next line.
+--- word ---
+term: 응원해줘서
+type: verb + connective
+breakdown: 응원하다 + -아/어 주다 + -어서
+meaning: because you cheered for me
+notes: 응원하다 means to cheer for or support. -아/어 주다 means to do something for someone. -어서 gives the reason, often used with thanks. 해주다 contracts to 해줘 in casual speech.
+--- word ---
+term: 너무
+type: adverb
+breakdown: 
+meaning: so, very
+notes: Originally meant too much, but in modern speech it is a common intensifier, even in positive contexts.
+--- word ---
+term: 고맙고
+type: adjective + connective
+breakdown: 고맙다 + -고
+meaning: thankful, and…
+notes: 고맙다 (thank you) is a casual-neutral alternative to 감사하다. It is a ㅂ irregular verb. Adding -고 links to the next clause.
+--- grammar ---
+pattern: V-아/어 줘서 고맙다
+meaning: thank you for doing something for me
+example: 도와줘서 고마워. (Thanks for helping me.)
+level: Beginner
+
+=== [13:47] 모모들이랑 멍청이들이랑 모두 즐거운 시간이 됐길 바래 ===
+meaning: I hope it became an enjoyable time for all of you, the MooMoos and the Twits.
+tone: Casual 반말, warm and sincere closing wish.
+--- word ---
+term: 모모들이랑
+type: noun + particle
+breakdown: 모모 + -들 + 이랑
+meaning: with the Momos (fans)
+notes: 이랑 means and or with, a casual particle used after a consonant-ending noun. After a vowel it is 랑. Per the context, 모모들 is probably a variant for the MooMoo fans.
+--- word ---
+term: 멍청이들이랑
+type: noun + particle
+breakdown: 멍청이 + -들 + 이랑
+meaning: and the Twits
+notes: Here 이랑 links the two groups as and. Her affectionate nickname for solo fans.
+--- word ---
+term: 모두
+type: adverb/noun
+breakdown: 
+meaning: everyone, all
+notes: Can mean everyone or all together. Similar: 다 (all, more casual).
+--- word ---
+term: 즐거운
+type: adjective (modifier)
+breakdown: 즐겁다 + -ㄴ
+meaning: enjoyable
+notes: ㅂ irregular: 즐겁 + ㄴ becomes 즐거운. It modifies the noun 시간.
+--- word ---
+term: 시간이
+type: noun + particle
+breakdown: 시간 + 이
+meaning: time (subject/complement)
+notes: 시간 means time or hour. Here it is the complement of 됐길.
+--- word ---
+term: 됐길
+type: verb + ending
+breakdown: 되다 + -었- + -기를 (contracted -길)
+meaning: that it became
+notes: -길 is the contraction of -기를, a nominalizer plus object particle, used with 바라다 (to hope). 됐 is the contraction of 되었.
+--- word ---
+term: 바래
+type: verb (casual)
+breakdown: 바라다 + -아/어
+meaning: I hope
+notes: The correct standard spelling is 바라 (from 바라다), but 바래 is very common in speech and writing. Polite form: 바라요 or 바랄게요.
+--- grammar ---
+pattern: -기(를) 바라다
+meaning: to hope that…
+example: 행복하길 바라요. (I hope you are happy.)
+level: Intermediate
+
+=== [14:04] 추억이 또 하나 추가가 됐다 ===
+meaning: Another memory has been added.
+tone: Casual, reflective; plain 반말 self-talk wrapping up the day.
+--- word ---
+term: 추억이
+type: noun + subject particle
+breakdown: 추억 + 이
+meaning: a memory
+notes: 추억 means a fond memory (looking back on the past). Different from 기억 (memory as the ability or a recollection, neutral). 이 marks the subject after a consonant-ending noun.
+--- word ---
+term: 또
+type: adverb
+breakdown: 
+meaning: again, another
+notes: Means 'again' or 'additionally'. Common in casual speech. Here it gives the sense 'yet another'.
+--- word ---
+term: 하나
+type: noun (native Korean number)
+breakdown: 
+meaning: one
+notes: Native Korean number for counting things. 하나 추가 = one addition. Learners often mix it up with 일 (Sino-Korean one).
+--- word ---
+term: 추가가
+type: noun + subject particle
+breakdown: 추가 + 가
+meaning: addition
+notes: 추가 is a Sino-Korean noun meaning 'addition'. 추가(가) 되다 means 'to be added'. The 가 is the subject particle after a vowel.
+--- word ---
+term: 됐다
+type: verb, past, plain casual
+breakdown: 되다 + -었- (되었 → 됐) + -다
+meaning: became / has been
+notes: 됐다 is the contraction of 되었다. Plain-form ending -다 is used in speaking to oneself or in writing. 되다 here makes a passive: 추가가 되다 = to get added.
+--- grammar ---
+pattern: Noun + 이/가 되다
+meaning: Makes a noun-based expression passive or into a state of 'being/becoming'.
+example: 추가가 됐다 = It was added.
+level: Beginner
+
+=== [14:13] 내년은 또 어떤 일들이 기다리고 있을지 ===
+meaning: I wonder what kinds of things next year has waiting for us…
+tone: Casual, wondering; a trailing fragment that continues into the next line (진짜 기대된다).
+--- word ---
+term: 내년은
+type: noun + topic particle
+breakdown: 내년 + 은
+meaning: as for next year
+notes: 내년 means 'next year'. 은 marks the topic, setting up a contrast with this year.
+--- word ---
+term: 또
+type: adverb
+breakdown: 
+meaning: again, what else
+notes: Here it carries the sense of 'once more / yet again' as she looks ahead to another year of surprises.
+--- word ---
+term: 어떤
+type: determiner
+breakdown: 
+meaning: what kind of, some
+notes: Used before a noun to ask 'what kind of'. Can also mean 'some' in a non-question.
+--- word ---
+term: 일들이
+type: noun + plural + subject particle
+breakdown: 일 + 들 + 이
+meaning: things, events
+notes: 일 means work, task or thing/event. 들 is the plural marker, which Korean often omits but adds for a feeling of 'many different things'.
+--- word ---
+term: 기다리고 있을지
+type: verb + progressive + uncertainty ending
+breakdown: 기다리다 + -고 있다 + -(으)ㄹ지
+meaning: whether (they) are waiting
+notes: -고 있다 expresses ongoing action. -(으)ㄹ지 expresses 'I wonder whether/what...' and is often left trailing. 기다리다 means 'to wait'. Here next year's events 'wait' for her.
+--- grammar ---
+pattern: -(으)ㄹ지
+meaning: Embedded uncertainty: 'whether' or 'I wonder if/what'.
+example: 뭐 먹을지 모르겠어. = I don't know what to eat.
+level: Intermediate
+--- grammar ---
+pattern: -고 있다
+meaning: Ongoing action (is doing).
+example: 기다리고 있어요. = I'm waiting.
+level: Beginner
+
+=== [14:18] 진짜 ===
+meaning: Really
+tone: Casual intensifier; leads into the next line.
+--- word ---
+term: 진짜
+type: adverb
+breakdown: 
+meaning: really, truly
+notes: Casual word for 'really' or 'very'. Also works as a noun ('the real thing') or as an exclamation ('Really?'). More casual than 정말, which suits both polite and casual speech.
+
+=== [14:22] 기대된다 ===
+meaning: I'm looking forward to it.
+tone: Casual, excited; completes the thought from the previous two lines.
+--- word ---
+term: 기대된다
+type: verb, plain casual
+breakdown: 기대되다 + -ㄴ다
+meaning: (it) is anticipated; I look forward to it
+notes: 기대되다 is the passive/spontaneous form of 기대하다 (to expect). It literally means 'expectation arises', so it describes your own feeling of excitement. In polite speech, 기대돼요. Learners often say 기대해요, which sounds more like 'I expect (something from someone)'.
+--- grammar ---
+pattern: -ㄴ다/는다 (plain present)
+meaning: Plain, unmarked present ending used in writing or self-talk.
+example: 기대된다 = I'm looking forward to it.
+level: Intermediate
+
+=== [14:32] 미래 걱정은 나중에 하고 ===
+meaning: I'll worry about the future later, and…
+tone: Casual, joking; a fragment continuing into the next line.
+--- word ---
+term: 미래
+type: noun
+breakdown: 
+meaning: future
+notes: Sino-Korean word for 'future'. Similar to 앞날, a more native and emotional word for 'days ahead'.
+--- word ---
+term: 걱정은
+type: noun + topic particle
+breakdown: 걱정 + 은
+meaning: as for worrying
+notes: 걱정 means worry. 은 marks contrast: the future worry is set against the more urgent worry about dinner. 미래 걱정 is a noun compound: future-worry.
+--- word ---
+term: 나중에
+type: adverb
+breakdown: 나중 + 에
+meaning: later
+notes: Means 'later' or 'afterward', often with a sense of postponing. Compare 이따가, which means 'in a little while' and is used for the same day.
+--- word ---
+term: 하고
+type: verb connective
+breakdown: 하다 + -고
+meaning: do, and (then)
+notes: -고 links actions in sequence: 'do X and then Y'. Here it sets up the next line, where the other action follows.
+--- grammar ---
+pattern: -고 (sequential connector)
+meaning: Connects actions in order: 'and then'.
+example: 밥 먹고 가자. = Let's eat and go.
+level: Beginner
+
+=== [14:35] 오늘 뭐 먹을지 걱정부터 해야겠다 ===
+meaning: I should worry first about what to eat today.
+tone: Humorous, casual; jokes that dinner matters more than the future.
+--- word ---
+term: 오늘
+type: noun / adverb
+breakdown: 
+meaning: today
+notes: Works as both noun and adverb without needing a particle.
+--- word ---
+term: 뭐
+type: pronoun
+breakdown: 무엇 → 뭐
+meaning: what
+notes: 뭐 is the casual contraction of 무엇 (what). Very common in speech.
+--- word ---
+term: 먹을지
+type: verb + uncertainty ending
+breakdown: 먹다 + -(으)ㄹ지
+meaning: whether/what to eat
+notes: -(으)ㄹ지 attaches to the verb stem; with a question word like 뭐 it means 'what to eat'.
+--- word ---
+term: 걱정부터
+type: noun + particle
+breakdown: 걱정 + 부터
+meaning: worry first / starting with worry
+notes: 부터 means 'from' or 'starting with' and often implies order: 'first'. The comedy is that she puts worry about food before anything.
+--- word ---
+term: 해야겠다
+type: verb, obligation + resolve
+breakdown: 하다 + -아/어야 하다 + -겠- + -다
+meaning: I'd better do / I have to do
+notes: -아/어야겠다 is the contracted form of -아/어야 하겠다, and means 'I must/should (I've decided)'. It sounds like a personal decision or resolve. In casual talk it often appears when talking to oneself.
+--- grammar ---
+pattern: -아/어야겠다
+meaning: Expresses a personal resolve or sense of necessity: 'I'd better...'.
+example: 이제 자야겠다. = I should go to sleep now.
+level: Intermediate
+--- grammar ---
+pattern: Noun + 부터
+meaning: Starting from / first with.
+example: 밥부터 먹자. = Let's eat first.
+level: Beginner
+
+=== [14:38] 배는 또 왜 이렇게 꼬르륵 거리는지 ===
+meaning: And why is my stomach growling so much again…
+tone: Casual, exasperated and comic; trailing off, tied to the running stomach-growl joke.
+--- word ---
+term: 배는
+type: noun + topic particle
+breakdown: 배 + 는
+meaning: as for my stomach
+notes: 배 means stomach/belly, but it also means 'pear' and 'ship'. Context tells them apart. 는 marks the topic: 'my stomach, on the other hand'.
+--- word ---
+term: 또
+type: adverb
+breakdown: 
+meaning: again
+notes: Shows annoyance that the growling keeps happening.
+--- word ---
+term: 왜
+type: adverb
+breakdown: 
+meaning: why
+notes: Basic 'why' question word. Here it is a rhetorical complaint, not a real question.
+--- word ---
+term: 이렇게
+type: adverb
+breakdown: 이러다 + -게
+meaning: like this, so
+notes: Means 'in this way', and before an adjective or verb it means 'so (much)'. Compare 그렇게 (like that) and 저렇게 (like that over there).
+--- word ---
+term: 꼬르륵
+type: onomatopoeia
+breakdown: 
+meaning: stomach growl sound
+notes: Sound of a stomach rumbling. Korean uses many onomatopoeia, often with 거리다 or 하다 to make verbs.
+--- word ---
+term: 거리는지
+type: verb + uncertainty ending
+breakdown: 거리다 + -는지
+meaning: whether/why (it) keeps making (the sound)
+notes: -거리다 attaches to sound or movement words to mean 'keep doing that'. -는지 expresses 'I wonder why/whether', and often ends a sentence as a trailing exclamation. The line is usually written 꼬르륵거리는지, but spoken pauses can split it.
+--- grammar ---
+pattern: Onomatopoeia + 거리다
+meaning: Makes a verb meaning 'keep making that sound or motion'.
+example: 반짝거리다 = to twinkle
+level: Intermediate
+--- grammar ---
+pattern: -는지
+meaning: Embedded 'whether/why', often trailing as a mild complaint.
+example: 왜 이렇게 피곤한지… = Why am I so tired…
+level: Intermediate
+
+=== [14:40] 걱정을 먼저 해야 될 것 같아 ===
+meaning: I think I should worry about that first.
+tone: Casual, humorous; she settles on dinner as the priority.
+--- word ---
+term: 걱정을
+type: noun + object particle
+breakdown: 걱정 + 을
+meaning: worry (object)
+notes: 걱정(을) 하다 means 'to worry'. Here it is the object of 해야 되다. Here 걱정 refers back to the dinner worry.
+--- word ---
+term: 먼저
+type: adverb
+breakdown: 
+meaning: first, beforehand
+notes: Means 'first' or 'ahead of others/other things'. Similar to 우선 (first of all, a bit more formal).
+--- word ---
+term: 해야 될
+type: verb phrase, obligation + modifier
+breakdown: 하다 + -아/어야 되다 + -(으)ㄹ
+meaning: that (I) should do
+notes: -아/어야 되다 means 'must/have to', and is the colloquial equivalent of -아/어야 하다. The -ㄹ is the future/uncertain modifier before 것 같다.
+--- word ---
+term: 것 같아
+type: bound noun + adjective, casual
+breakdown: 것 같다 + -아
+meaning: I think / it seems
+notes: -(으)ㄹ 것 같다 softens a statement into 'I think/it seems that...'. Very common in casual and polite speech to sound less direct. 같아 is casual; 같아요 is polite.
+--- grammar ---
+pattern: -(으)ㄹ 것 같다
+meaning: Expresses a guess or softened opinion: 'I think / it seems'.
+example: 비가 올 것 같아. = It looks like it'll rain.
+level: Intermediate
+--- grammar ---
+pattern: -아/어야 되다
+meaning: Must / have to (colloquial).
+example: 가야 돼요. = I have to go.
+level: Beginner
+
+=== [14:53] 고마워 토요일인데 ===
+meaning: Thank you, even though it's Saturday…
+tone: Casual 반말, warm. Trailing -ㄴ데 fragment; the thought continues (thanks for being here on a Saturday).
+--- word ---
+term: 고마워
+type: adjective (verb) in casual ending
+breakdown: 고맙다 + -어
+meaning: thanks / I'm grateful
+notes: Casual 반말 (informal speech) for friends or fans. Polite is 고마워요; formal is 감사합니다. ㅂ-irregular verb: 고맙다 becomes 고마워.
+--- word ---
+term: 토요일인데
+type: noun + copula + connective ending
+breakdown: 토요일 + 이다 + -ㄴ데
+meaning: even though it's Saturday / it being Saturday
+notes: -ㄴ데 sets up background or contrast and often trails off. Here it implies 'you're spending your Saturday with me.' 토요일 means Saturday.
+--- grammar ---
+pattern: -(이)ㄴ데 (trailing)
+meaning: Gives background or contrast and leaves the rest implied
+example: 주말인데 일해요. (It's the weekend, yet I'm working.)
+level: Intermediate
+
+=== [14:55] 지금 몇 시야? 8시 11분이지? ===
+meaning: What time is it now? It's 8:11, right?
+tone: Casual 반말, self-checking question to chat.
+--- word ---
+term: 지금
+type: adverb/noun
+breakdown: 
+meaning: now
+notes: Means the present moment. 이제 means 'now' as a change of state ('from now on'), while 지금 is simply 'right now.'
+--- word ---
+term: 몇
+type: determiner
+breakdown: 
+meaning: what/how many
+notes: Used before counters: 몇 시 (what time), 몇 명 (how many people).
+--- word ---
+term: 시야
+type: noun + copula ending
+breakdown: 시 + 이야
+meaning: is it o'clock?
+notes: 시 means 'o'clock' (hour). 이야 is the casual copula, 'is'. Casual question with rising tone.
+--- word ---
+term: 8시
+type: noun
+breakdown: 8 + 시
+meaning: 8 o'clock
+notes: Hours use native Korean numbers (여덟 시), but minutes use Sino-Korean numbers. 8시 is read 여덟 시.
+--- word ---
+term: 11분
+type: noun
+breakdown: 11 + 분
+meaning: 11 minutes
+notes: Minutes use Sino-Korean numbers: 십일 분.
+--- word ---
+term: 이지?
+type: copula + tag ending
+breakdown: 이다 + -지
+meaning: it is, right?
+notes: -지 with rising tone seeks confirmation, like 'right?'. After a vowel-ending noun, 이 drops: 분이지 here follows a consonant so it stays.
+--- grammar ---
+pattern: -지? (confirmation)
+meaning: Asks for agreement, 'right?/isn't it?'
+example: 맛있지? (It's tasty, right?)
+level: Beginner
+
+=== [14:59] 즐거운 토요일 보내시고요. ===
+meaning: Have a fun Saturday, and…
+tone: Polite 존댓말, warm; -고요 trails into the next wish.
+--- word ---
+term: 즐거운
+type: adjective (modifier)
+breakdown: 즐겁다 + -ㄴ
+meaning: enjoyable/happy
+notes: ㅂ-irregular: 즐겁다 becomes 즐거운 before nouns. Often used in greetings like 즐거운 하루 (have a fun day).
+--- word ---
+term: 토요일
+type: noun
+breakdown: 
+meaning: Saturday
+notes: The days end in 요일 (day of the week). 토 means 'earth/soil' as in the five elements.
+--- word ---
+term: 보내시고요
+type: verb + honorific + connective + particle
+breakdown: 보내다 + -시- + -고 + -요
+meaning: spend (it) and…
+notes: 보내다 means 'to spend (time)' or 'to send'. -시- is the honorific infix; -고요 is a polite 'and…' that implies more to come. Used as a soft wish: 'please spend it well, and…'
+--- grammar ---
+pattern: -(으)시고요
+meaning: Polite, honorific 'and…' continuing a request or wish
+example: 푹 쉬시고요. (Rest well, and…)
+level: Intermediate
+
+=== [15:03] 맛있는 거 많이 먹고 ===
+meaning: Eat lots of tasty food and…
+tone: Casual, caring advice; unfinished -고 listing wishes.
+--- word ---
+term: 맛있는
+type: adjective (modifier)
+breakdown: 맛있다 + -는
+meaning: delicious
+notes: Unlike most adjectives, 맛있다 takes -는 as a modifier because it is formally 맛 (taste) + 있다 (exist). Learners often wrongly say 맛있은.
+--- word ---
+term: 거
+type: noun (contraction)
+breakdown: 것 → 거
+meaning: thing
+notes: Colloquial contraction of 것. 맛있는 거 means 'something tasty/tasty food.'
+--- word ---
+term: 많이
+type: adverb
+breakdown: 많다 + -이
+meaning: a lot
+notes: Used with verbs like 먹다 (to eat). Don't say 많은 먹다.
+--- word ---
+term: 먹고
+type: verb + connective
+breakdown: 먹다 + -고
+meaning: eat and…
+notes: -고 links actions in sequence or list. Casual 반말 here, because it is cut off before the ending.
+
+=== [15:06] 혼자 보내고 있는 ===
+meaning: (those of you) spending time alone…
+tone: Casual fragment; a modifier clause waiting for its noun (the fans).
+--- word ---
+term: 혼자
+type: adverb/noun
+breakdown: 
+meaning: alone
+notes: Common in 혼자 먹다 (eat alone), 혼밥 (eating alone, slang) and 혼술 (drinking alone, slang).
+--- word ---
+term: 보내고 있는
+type: verb phrase (modifier)
+breakdown: 보내다 + -고 있다 + -는
+meaning: who are spending (time)
+notes: -고 있다 is the present progressive. -는 turns it into a modifier on a noun that comes next, such as 사람 (person). Her dropped noun refers to fans spending Saturday alone.
+--- grammar ---
+pattern: -고 있는 + noun
+meaning: A noun that is currently doing something
+example: 공부하고 있는 학생 (a student who is studying)
+level: Intermediate
+
+=== [15:08] 또 멍청이들이 있다면 ===
+meaning: and if there are also Twits…
+tone: Casual, teasing and affectionate; a conditional clause that continues.
+--- word ---
+term: 또
+type: adverb
+breakdown: 
+meaning: also/again
+notes: Means 'again' or 'additionally.' Here 'also/on top of that.'
+--- word ---
+term: 멍청이들이
+type: noun + plural + subject particle
+breakdown: 멍청이 + -들 + -이
+meaning: Twits (as subject)
+notes: 멍청이 means 'fool/dummy', normally an insult, but Hwasa uses it affectionately for her solo fans. -들 pluralizes; -이 marks the subject.
+--- word ---
+term: 있다면
+type: verb + conditional
+breakdown: 있다 + -(ㄴ/는)다면
+meaning: if there are
+notes: -다면 is 'if (it is true that)', a hypothetical conditional. Slightly more hypothetical than -으면.
+--- grammar ---
+pattern: -다면
+meaning: If (it is the case that); hypothetical condition
+example: 시간이 있다면 가자. (If you have time, let's go.)
+level: Intermediate
+
+=== [15:14] 그냥 조용한 ===
+meaning: just a quiet…
+tone: Casual hesitant fragment; modifier waiting for a noun.
+--- word ---
+term: 그냥
+type: adverb
+breakdown: 
+meaning: just/simply
+notes: Very common filler meaning 'just, for no particular reason.' Also used to soften statements.
+--- word ---
+term: 조용한
+type: adjective (modifier)
+breakdown: 조용하다 + -ㄴ
+meaning: quiet/peaceful
+notes: 하다-adjective: drop 다 and add -ㄴ to modify a noun. Opposite is 시끄러운 (noisy).
+
+=== [15:16] 마음의 평안함이 기뜨는 ===
+meaning: (a day) filled with peace of mind…
+tone: Slightly poetic, sincere; 기뜨는 is likely a typo for 깃드는 (dwelling in).
+--- word ---
+term: 마음의
+type: noun + possessive particle
+breakdown: 마음 + 의
+meaning: of the heart/mind
+notes: 마음 means heart/mind/feelings. 의 marks possession and is often pronounced 에 in speech.
+--- word ---
+term: 평안함이
+type: noun + subject particle
+breakdown: 평안 + -함 + -이
+meaning: peacefulness (as subject)
+notes: 평안 means peace/well-being; 하다 adjectives can become nouns with -함. Somewhat literary and formal, more than 평화 or 편안함 (comfort).
+--- word ---
+term: 기뜨는
+type: verb (modifier)
+breakdown: 깃들다 + -는 (transcribed as 기뜨는)
+meaning: dwelling in / residing
+notes: Probably 깃드는 (from 깃들다, 'to dwell, nest in'), a literary verb used for feelings or spirit residing somewhere. Pairs naturally with 마음에 평안이 깃들다 (peace dwells in the heart).
+--- grammar ---
+pattern: noun + 이/가 깃들다
+meaning: A feeling or quality dwells in something (literary)
+example: 평화가 깃든 곳 (a place where peace dwells)
+level: Intermediate
+
+=== [15:18] 그런 힐링되는 주말이 되길 바라고 ===
+meaning: I hope you have a healing weekend like that, and…
+tone: Polite-casual, warm wish; trails off with -고 and continues.
+--- word ---
+term: 그런
+type: determiner
+breakdown: 그렇다 + -ㄴ
+meaning: that kind of, such
+notes: Modifies the noun after it. Casual and neutral in register. Related: 이런 (this kind of), 저런 (that kind over there).
+--- word ---
+term: 힐링되는
+type: verb modifier
+breakdown: 힐링 + 되다 + -는
+meaning: that is healing, restorative
+notes: 힐링 is the English loanword 'healing'. 되다 means 'to become', so 힐링되다 means 'to feel healed'. -는 makes it a present-tense modifier. Common colloquial Korean.
+--- word ---
+term: 주말이
+type: noun + particle
+breakdown: 주말 + 이
+meaning: weekend (subject)
+notes: 이 marks the subject. Here it goes with 되다, so 'N이 되다' means 'to become N'. A common learner mistake is using 을/를 with 되다. It takes 이/가.
+--- word ---
+term: 되길
+type: verb + ending
+breakdown: 되다 + -기 + 를 (contracted to 길)
+meaning: to become (that) / that it becomes
+notes: -기를 is contracted to -길. It is used with 바라다 (to hope). Full form: 되기를 바라고. Common in wishes.
+--- word ---
+term: 바라고
+type: verb + connective
+breakdown: 바라다 + -고
+meaning: hope, and…
+notes: -고 links clauses ('and'). Here the sentence continues in the next line. Polite speech would be 바랍니다 or 바라요.
+--- grammar ---
+pattern: V-기(를) 바라다
+meaning: to hope that something happens
+example: 행복하길 바라요. (I hope you are happy.)
+level: Intermediate
+
+=== [15:23] 또 연말이라고 ===
+meaning: And also, since it's year-end…
+tone: Casual, fragment that continues into the next thought.
+--- word ---
+term: 또
+type: adverb
+breakdown: 
+meaning: also, again
+notes: Casual connector to add another point. It can mean 'again' or 'additionally' depending on context. Here it is 'also'.
+--- word ---
+term: 연말이라고
+type: noun + copula + quotative ending
+breakdown: 연말 + 이다 + -라고
+meaning: saying it's year-end / since it's year-end
+notes: 연말 means 'end of the year'. -라고 is the quotative ending (quoting or citing). Here it implies a reason: 'because it's year-end, (people do X)'. Common in casual speech to cite a situation as a reason. The rest of the clause is in the next line.
+--- grammar ---
+pattern: N(이)라고 (reason)
+meaning: citing a situation as the reason for doing something, 'just because it's N'
+example: 주말이라고 늦잠 잤어요. (I slept in because it's the weekend.)
+level: Intermediate
+
+=== [15:26] 술 많이 먹는 또 여기 이제 할미들 많을 텐데 ===
+meaning: There are probably lots of grannies here who drink a lot of alcohol…
+tone: Teasing, casual; continues into the next line. 할미들 is her joking name for older fans.
+--- word ---
+term: 술
+type: noun
+breakdown: 
+meaning: alcohol, booze
+notes: Generic word for alcoholic drinks.
+--- word ---
+term: 많이
+type: adverb
+breakdown: 많다 + -이
+meaning: a lot
+notes: Adverb form of 많다 (to be many or much).
+--- word ---
+term: 먹는
+type: verb modifier
+breakdown: 먹다 + -는
+meaning: who drink (lit. eat)
+notes: 먹다 literally means 'to eat' but is commonly used with 술 in casual speech. 마시다 (to drink) is the standard verb. 먹다 is a colloquial usage.
+--- word ---
+term: 또
+type: adverb
+breakdown: 
+meaning: also, again
+notes: Filler-like here, as she is thinking aloud.
+--- word ---
+term: 여기
+type: noun
+breakdown: 
+meaning: here
+notes: Refers to the viewers in the live chat.
+--- word ---
+term: 이제
+type: adverb
+breakdown: 
+meaning: now, by now
+notes: Often used as a filler in casual speech. 이제 emphasizes the current state or point in time, while 지금 means literally 'right now'.
+--- word ---
+term: 할미들
+type: noun + plural
+breakdown: 할미 + 들
+meaning: grannies
+notes: 할미 is a casual or affectionate short form of 할머니 (grandmother). 들 makes it plural. Hwasa teasingly calls her older fans this.
+--- word ---
+term: 많을 텐데
+type: adjective + ending
+breakdown: 많다 + -을 텐데
+meaning: there are probably many, and/but…
+notes: -을 텐데 combines a guess (-을 터이다, 'is probably') with -ㄴ데 (background or contrast). It sets up the next point. Casual.
+--- grammar ---
+pattern: V/A-을 텐데
+meaning: 'probably … so/but…', a guess that sets up background for what follows
+example: 피곤할 텐데 쉬세요. (You're probably tired, so rest.)
+level: Intermediate
+
+=== [15:31] 건강 잘 유의하면서 ===
+meaning: …while taking good care of your health,
+tone: Casual advice, fragment that continues.
+--- word ---
+term: 건강
+type: noun
+breakdown: 
+meaning: health
+notes: Used here as the object of 유의하다 without a particle, which is common in speech.
+--- word ---
+term: 잘
+type: adverb
+breakdown: 
+meaning: well
+notes: Modifies the verb that follows.
+--- word ---
+term: 유의하면서
+type: verb + ending
+breakdown: 유의하다 + -면서
+meaning: while paying attention to / taking care of
+notes: 유의하다 means 'to be mindful of, take heed'. It is somewhat formal or written vocabulary. -면서 means 'while doing', for two simultaneous actions by the same subject. Casual alternative: 신경 쓰면서 (while paying attention).
+--- grammar ---
+pattern: V-면서
+meaning: while doing (two simultaneous actions)
+example: 음악을 들으면서 걸어요. (I walk while listening to music.)
+level: Beginner
+
+=== [15:33] 예전에 너희들이 아니잖아 ===
+meaning: You're not who you used to be, you know.
+tone: Casual 반말, teasing and caring; she is reminding fans they're older now.
+--- word ---
+term: 예전에
+type: adverb
+breakdown: 예전 + 에
+meaning: in the past, before
+notes: 예전 means 'former times'. Similar to 옛날에 (long ago, a bit more nostalgic). 예전 is more neutral.
+--- word ---
+term: 너희들이
+type: pronoun + particle
+breakdown: 너희 + 들 + 이
+meaning: you all (subject)
+notes: 너희 is the plural 'you' in casual speech, used for people younger than or close to you. 들 is redundant but common. Not polite to use toward elders or strangers.
+--- word ---
+term: 아니잖아
+type: copula + ending
+breakdown: 아니다 + -잖아
+meaning: (you) aren't, you know
+notes: -잖아 is a contraction of -지 않아, used to remind the listener of something they already know. Casual only. The full sentence is a bit elliptical: 'you aren't (the same) as the you of the past'.
+--- grammar ---
+pattern: V/A-잖아(요)
+meaning: reminds the listener of shared knowledge, 'you know / as you know'
+example: 비가 오잖아. (It's raining, you know.)
+level: Intermediate
+
+=== [15:38] 몸 생각하면서 적당히 마시길 바랄게 ===
+meaning: I hope you drink in moderation, thinking about your body.
+tone: Casual but caring; the pivot to polite wishes with -ㄹ게 sounds like a friendly promise or wish.
+--- word ---
+term: 몸
+type: noun
+breakdown: 
+meaning: body
+notes: Used without a particle as the object of 생각하다. Common in speech.
+--- word ---
+term: 생각하면서
+type: verb + ending
+breakdown: 생각하다 + -면서
+meaning: while thinking about
+notes: 생각하다 means 'to think'. -면서 expresses simultaneous action. Here it means 'keeping your body in mind'.
+--- word ---
+term: 적당히
+type: adverb
+breakdown: 적당하다 + -히
+meaning: moderately, in moderation
+notes: Commonly used in advice about drinking or eating. Can sometimes sound like 'just don't overdo it'.
+--- word ---
+term: 마시길
+type: verb + ending
+breakdown: 마시다 + -기를 (contracted to 길)
+meaning: (that you) drink
+notes: -기를 is contracted to -길. 마시다 is the standard verb for drinking.
+--- word ---
+term: 바랄게
+type: verb + ending
+breakdown: 바라다 + -ㄹ게
+meaning: I'll hope / I hope
+notes: -ㄹ게 expresses the speaker's will or promise in casual speech. Here it softens the wish: 'I'll be hoping that…'. Polite: 바랄게요.
+--- grammar ---
+pattern: V-ㄹ게(요)
+meaning: expresses the speaker's intention or promise
+example: 내가 할게. (I'll do it.)
+level: Beginner
+
+=== [15:43] 아니다 조금이라도 젊을 때 그냥 먹어 ===
+meaning: Actually, never mind. While you're young, even just a bit, just drink.
+tone: Casual 반말, playful reversal of her own advice.
+--- word ---
+term: 아니다
+type: verb
+breakdown: 아니다
+meaning: no, never mind
+notes: Used here as a self-correction, like 'no wait' or 'actually, never mind'. A casual interjection.
+--- word ---
+term: 조금이라도
+type: adverb + particle
+breakdown: 조금 + 이라도
+meaning: even a little
+notes: 이라도 means 'even if it's just'. Here it means 'even if it's only a little (while you're still young)'.
+--- word ---
+term: 젊을
+type: adjective modifier
+breakdown: 젊다 + -을
+meaning: (when you) are young
+notes: 젊다 means 'to be young'. -을 is the future/prospective modifier used before 때.
+--- word ---
+term: 때
+type: noun
+breakdown: 
+meaning: when, time
+notes: A bound noun meaning 'time when'. 'V/A-을 때' means 'when…'.
+--- word ---
+term: 그냥
+type: adverb
+breakdown: 
+meaning: just, simply
+notes: Very common in casual speech to mean 'just (do it), without overthinking'.
+--- word ---
+term: 먹어
+type: verb + ending
+breakdown: 먹다 + -어
+meaning: eat/drink (it)
+notes: Casual command (informal 해체). 먹다 is used here for drinking alcohol. In context, it means 'just go ahead and drink'.
+--- grammar ---
+pattern: V/A-을 때
+meaning: when / at the time that
+example: 어릴 때 많이 놀았어요. (I played a lot when I was little.)
+level: Beginner
+
+=== [15:46] 먹고 되어봐야 이제 알아서 조절을 잘하잖아 ===
+meaning: (Garbled) Once you've drunk enough and grown up, you learn to control it yourself, you know.
+tone: Casual 반말; the transcript is garbled, so the meaning is approximate. She's reasoning that people learn their limits.
+--- word ---
+term: 먹고
+type: verb + connective
+breakdown: 먹다 + -고
+meaning: eat/drink, and then
+notes: -고 links actions in sequence. 먹다 here likely means 'drink (alcohol)' in context.
+--- word ---
+term: 되어봐야
+type: verb + ending
+breakdown: 되다 + -어 보다 + -아야
+meaning: only once you've become…
+notes: Likely garbled transcript. -어 봐야 means 'only after trying/doing', usually followed by a realization. The intended meaning may be something like 'only after you've been through it'.
+--- word ---
+term: 이제
+type: adverb
+breakdown: 
+meaning: now, by then
+notes: Here a filler-like marker of 'at that point'.
+--- word ---
+term: 알아서
+type: verb + ending
+breakdown: 알다 + -아서
+meaning: on your own, by your own judgment
+notes: 알아서 is an idiomatic adverb meaning 'figuring it out yourself' or 'handling it on your own'. Common in phrases like 알아서 할게 (I'll handle it myself).
+--- word ---
+term: 조절을
+type: noun + particle
+breakdown: 조절 + 을
+meaning: control, regulation (object)
+notes: 조절 means 'adjustment, regulation'. 조절하다 means 'to control or regulate'.
+--- word ---
+term: 잘하잖아
+type: verb + ending
+breakdown: 잘하다 + -잖아
+meaning: (you) do well, you know
+notes: 잘하다 means 'to do well'. -잖아 reminds the listener of shared knowledge. Casual only.
+--- grammar ---
+pattern: V-아/어 봐야
+meaning: only after trying or experiencing, (then you'll know)
+example: 먹어 봐야 알아요. (You'll only know once you try it.)
+level: Intermediate
+--- grammar ---
+pattern: V/A-잖아(요)
+meaning: reminds the listener of shared knowledge, 'you know'
+example: 어제 말했잖아. (I told you yesterday, you know.)
+level: Intermediate
+
+=== [15:52] 내가 뭐라고 너희들한테 조절하라 말아야 ===
+meaning: Who am I to tell you all to control yourselves, or not to…
+tone: Casual 반말, self-questioning; trails off mid-thought and is completed in the next line.
+--- word ---
+term: 내가
+type: pronoun + subject particle
+breakdown: 나 + 가 (changes to 내가)
+meaning: I (as subject)
+notes: Casual first-person pronoun. 나 becomes 내 before 가. 제가 is the polite form. Learners often confuse 내가 (I, subject) with 나는 (I, topic).
+--- word ---
+term: 뭐라고
+type: pronoun + quotative particle
+breakdown: 뭐 + 라고
+meaning: as if I were something / who am I to
+notes: 내가 뭐라고 is an idiom meaning 'who am I to...?' Casual. 뭐 means 'what'; 라고 quotes or labels something. Similar: 내가 뭔데 (casual, a bit sharper, 'who do I think I am').
+--- word ---
+term: 너희들한테
+type: pronoun + plural + particle
+breakdown: 너희 + 들 + 한테
+meaning: to you all
+notes: 너희 is the casual plural 'you', already plural, so 들 is redundant but common in speech. 한테 means 'to' for people (casual); the written or formal form is 에게. Used here affectionately toward fans.
+--- word ---
+term: 조절하라
+type: verb (indirect command)
+breakdown: 조절하다 + 라
+meaning: to control / to moderate (as a command)
+notes: 조절하다 means to adjust or regulate. The -라 ending is an indirect command, as in 조절하라고 (telling someone to control). The 고 is dropped here for speech flow.
+--- word ---
+term: 말아야
+type: verb + connective ending
+breakdown: 말다 + 아야
+meaning: (should) not / must not…
+notes: Here 말다 is the 'not do' verb used in negative commands (-지 마), so the sense is roughly 'to tell you to control or not control…'. The line is cut off; 아야 means 'only if / must'. The sentence is unfinished.
+--- grammar ---
+pattern: 내가 뭐라고 ~
+meaning: Who am I to ~? Expresses self-doubt about having the right to do something.
+example: 내가 뭐라고 너한테 충고해?
+level: Intermediate
+
+=== [15:55] 이런 건 좀 아닌 것 같아 ===
+meaning: I don't think this is right.
+tone: Casual 반말, softened and self-correcting; she is stepping back from lecturing her fans.
+--- word ---
+term: 이런
+type: determiner
+breakdown: 이렇다 → 이런
+meaning: this kind of
+notes: Modifies the noun that follows. Related: 그런 (that kind of), 저런 (that kind of, over there).
+--- word ---
+term: 건
+type: noun + topic particle (contraction)
+breakdown: 것 + 은 → 건
+meaning: thing (as topic)
+notes: Contraction of 것은. 것 means 'thing' and is extremely commonly shortened in speech as 거, 건, 걸.
+--- word ---
+term: 좀
+type: adverb
+breakdown: 조금 → 좀
+meaning: a bit
+notes: Casual shortening of 조금. Here it softens the statement, making it less blunt.
+--- word ---
+term: 아닌
+type: verb modifier
+breakdown: 아니다 + ㄴ
+meaning: not (the case)
+notes: 아니다 means 'to not be'. It modifies 것 here. Speakers use it for gentle disagreement.
+--- word ---
+term: 것 같아
+type: expression
+breakdown: 것 같다 + 아 (casual)
+meaning: I think / it seems
+notes: 것 같다 is a hedging pattern used constantly to sound less direct. 같아 is the casual form; 같아요 is polite.
+--- grammar ---
+pattern: -ㄴ/는 것 같다
+meaning: It seems / I think that…; a softener for opinions.
+example: 비가 오는 것 같아.
+level: Beginner
+
+=== [15:57] 열심히 지금을 즐기길 바랄게 ===
+meaning: I hope you enjoy the present moment with all your might.
+tone: Casual 반말 but sincere and warm; a wish for the fans.
+--- word ---
+term: 열심히
+type: adverb
+breakdown: 열심 + 히
+meaning: diligently / earnestly
+notes: Often means 'hard' or 'wholeheartedly'. Here it playfully modifies 'enjoy', which is an unusual pairing for comic effect.
+--- word ---
+term: 지금을
+type: noun + object particle
+breakdown: 지금 + 을
+meaning: the present / now
+notes: 지금 is 'now'. Used as a noun here: 'the present moment'. Compare 이제, which means 'from now on / by now' and implies a change of state.
+--- word ---
+term: 즐기길
+type: verb + nominalizer (contraction)
+breakdown: 즐기다 + 기 + 를 → 즐기길
+meaning: to enjoy (that you enjoy)
+notes: Contraction of 즐기기를. Paired with 바라다 to express a wish. Common in speech and writing.
+--- word ---
+term: 바랄게
+type: verb ending
+breakdown: 바라다 + ㄹ게
+meaning: I will hope / I wish
+notes: -ㄹ게 expresses a promise or a decision by the speaker toward the listener, casual. Note the standard spelling is 바라다, not 바래다 (which means to see someone off).
+--- grammar ---
+pattern: -기(를) 바라다
+meaning: I hope that… (a wish for someone or something)
+example: 행복하길 바라요.
+level: Intermediate
+--- grammar ---
+pattern: -ㄹ게
+meaning: Casual promise or intention directed at the listener.
+example: 내일 전화할게.
+level: Beginner
+
+=== [16:04] 진지한 얼굴로 이런 말 할 때 웃기다고? ===
+meaning: You say it's funny when I say this kind of thing with a serious face?
+tone: Casual, teasing; she is reacting to fan comments from chat.
+--- word ---
+term: 진지한
+type: adjective modifier
+breakdown: 진지하다 + ㄴ
+meaning: serious
+notes: 진지하다 means serious or earnest in manner. Not for 'serious' as in grave illness, which is 심각하다.
+--- word ---
+term: 얼굴로
+type: noun + particle
+breakdown: 얼굴 + 로
+meaning: with a face
+notes: 로 marks means or manner, 'with/by'. 진지한 얼굴로 means 'with a serious face'.
+--- word ---
+term: 이런
+type: determiner
+breakdown: 이렇다 → 이런
+meaning: this kind of
+notes: Used to refer to what she is saying right now.
+--- word ---
+term: 말
+type: noun
+breakdown: 
+meaning: words / things said
+notes: Means 'speech' or 'words'. It also means 'horse', so context decides. 말 하다 is 'to speak'.
+--- word ---
+term: 할
+type: verb modifier
+breakdown: 하다 + ㄹ
+meaning: when (I) do / say
+notes: The future or prospective modifier ㄹ, used with 때 to mean 'when'.
+--- word ---
+term: 때
+type: noun
+breakdown: 
+meaning: time / when
+notes: Used after a modifier: V-ㄹ 때 means 'when V-ing'.
+--- word ---
+term: 웃기다고?
+type: verb + quotative ending
+breakdown: 웃기다 + 다고
+meaning: (you say) it's funny?
+notes: 웃기다 means 'to be funny' (also 'to make laugh'). -다고? repeats what someone said, in a questioning tone. It is casual. Not to be confused with 웃다 (to laugh).
+--- grammar ---
+pattern: -ㄹ 때
+meaning: When doing something.
+example: 밥 먹을 때 전화 왔어.
+level: Beginner
+--- grammar ---
+pattern: -다고?
+meaning: Echo question: 'Did you say…?' or 'You say that…?'
+example: 맛있다고?
+level: Intermediate
+
+=== [16:07] 진지하니까. 난 진심으로 당신들의 건강과 평안과 행복을 바라는 한 사람이니까. 정말로. ===
+meaning: Because I'm serious. Because I'm someone who sincerely wishes for your health, peace, and happiness. Truly.
+tone: Mock-solemn but partly sincere; mixes casual 반말 (난) with formal vocabulary (당신들) for comedic effect.
+--- word ---
+term: 진지하니까
+type: adjective + reason ending
+breakdown: 진지하다 + 니까
+meaning: because (I'm) serious
+notes: -니까 gives a reason, often with a 'you should understand' feel. Casual when left without 요.
+--- word ---
+term: 난
+type: pronoun + topic particle (contraction)
+breakdown: 나 + 는 → 난
+meaning: I (as topic)
+notes: Contraction of 나는, very common in speech.
+--- word ---
+term: 진심으로
+type: noun + particle
+breakdown: 진심 + 으로
+meaning: sincerely
+notes: 진심 means 'true heart'. 진심으로 is a common phrase for earnest feelings, e.g., 진심으로 감사합니다 (I sincerely thank you).
+--- word ---
+term: 당신들의
+type: pronoun + plural + possessive
+breakdown: 당신 + 들 + 의
+meaning: your (plural)
+notes: 당신 is a formal or literary 'you' and can sound distant or confrontational in everyday speech. Here it is used for mock-grandeur. She normally says 너희 to fans.
+--- word ---
+term: 건강과
+type: noun + 'and'
+breakdown: 건강 + 과
+meaning: health and
+notes: 과 is the written 'and' linking nouns after a consonant (와 after a vowel). Sounds formal; speech often uses 하고.
+--- word ---
+term: 평안과
+type: noun + 'and'
+breakdown: 평안 + 과
+meaning: peace and
+notes: 평안 means peace or well-being, a formal or religious-flavored word. Casual alternative: 편안함.
+--- word ---
+term: 행복을
+type: noun + object particle
+breakdown: 행복 + 을
+meaning: happiness (object)
+notes: 행복 means happiness. Object of 바라다.
+--- word ---
+term: 바라는
+type: verb modifier
+breakdown: 바라다 + 는
+meaning: who wishes
+notes: Present modifier describing 사람 (person). 바라다 means to hope or wish for.
+--- word ---
+term: 한 사람이니까
+type: noun phrase + reason ending
+breakdown: 한 + 사람 + 이다 + 니까
+meaning: because I'm a person (who…)
+notes: 한 here is 'a / one'. 이니까 is 'because it is'. The repetition of -니까 in successive clauses makes her insistence sound emphatic.
+--- word ---
+term: 정말로
+type: adverb
+breakdown: 정말 + 로
+meaning: truly
+notes: 정말 means 'really'. Adding 로 makes it slightly more emphatic.
+--- grammar ---
+pattern: -(이)니까
+meaning: Because… (reason, often leading to a suggestion or justification).
+example: 바쁘니까 나중에 얘기하자.
+level: Beginner
+--- grammar ---
+pattern: A과/와 B과/와 C
+meaning: Listing nouns with 'and', in a formal or written style.
+example: 사랑과 우정과 용기
+level: Beginner
+
+=== [16:20] Promise. 하여튼. ===
+meaning: Promise. Anyway.
+tone: Playful; an English loanword followed by a casual topic-wrap word.
+--- word ---
+term: Promise
+type: English loanword
+breakdown: 
+meaning: promise
+notes: Used in English in Korean speech for a cutesy or emphatic oath. Korean equivalent: 약속 (promise) or 약속할게 (I promise).
+--- word ---
+term: 하여튼
+type: adverb
+breakdown: 
+meaning: anyway / in any case
+notes: Used to move on from a point or end a digression. Similar: 아무튼 (anyway), 어쨌든 (anyway). Often said when brushing something off or showing exasperation. 하여튼 is slightly more colloquial.
+
+=== [16:28] 나 생명대사. 맞아. 나 생명대사로서 명한다. ===
+meaning: I'm the Ambassador of Life. That's right. As the Ambassador of Life, I hereby decree…
+tone: Mock-grandiose, comedic; archaic decree style. The sentence continues in the next line.
+--- word ---
+term: 나
+type: pronoun
+breakdown: 
+meaning: I
+notes: Casual 'I'. Here said like an announcement of identity.
+--- word ---
+term: 생명대사
+type: noun
+breakdown: 생명 + 대사
+meaning: Ambassador of Life (a made-up title)
+notes: Probably 생명 (life) + 大使 (ambassador). Note 대사 can also mean 'lines of a script' or 'speech', so the joke may lean on that ambiguity. Invented comedic title.
+--- word ---
+term: 맞아
+type: adjective ending
+breakdown: 맞다 + 아
+meaning: that's right
+notes: Casual agreement or confirmation; polite form 맞아요. Often used to affirm what she or someone just said.
+--- word ---
+term: 생명대사로서
+type: noun + particle
+breakdown: 생명대사 + 로서
+meaning: as the Ambassador of Life
+notes: 로서 means 'in the capacity of'. Compare 로써, which means 'by means of'. Learners often mix them up.
+--- word ---
+term: 명한다
+type: verb ending
+breakdown: 명하다 + ㄴ다
+meaning: I order / I decree
+notes: 명하다 is a formal, literary verb for commanding, as a king would. -ㄴ다 is the plain declarative form, used in writing or in this mock-royal tone.
+--- grammar ---
+pattern: -(으)로서
+meaning: In the capacity or role of.
+example: 학생으로서 최선을 다했다.
+level: Intermediate
+
+=== [16:38] 즐겁게 살거라. 알았느냐. ===
+meaning: Live joyfully. Understood?
+tone: Mock-archaic royal decree, comedic; sounds like a historical drama.
+--- word ---
+term: 즐겁게
+type: adverb
+breakdown: 즐겁다 + 게
+meaning: joyfully / happily
+notes: 즐겁다 means to be enjoyable or joyful. Adding 게 turns an adjective into an adverb.
+--- word ---
+term: 살거라
+type: verb ending
+breakdown: 살다 + 거라
+meaning: live (archaic command)
+notes: -거라 is an old-fashioned command ending, used by elders to juniors or in period dramas. Modern equivalent: 살아라 or 살아. Used here for comedic effect.
+--- word ---
+term: 알았느냐
+type: verb ending
+breakdown: 알다 + 았 + 느냐
+meaning: did you understand?
+notes: -느냐 is an archaic or literary question ending, common in historical dramas. Modern equivalents: 알았지? (casual) or 알겠어? (casual).
+--- grammar ---
+pattern: -거라
+meaning: Archaic or old-fashioned imperative from an elder or a person of authority.
+example: 밥 먹거라.
+level: Intermediate
+--- grammar ---
+pattern: -느냐
+meaning: Archaic or literary question ending.
+example: 무엇을 하느냐?
+level: Intermediate
+
+=== [16:49] 저 지금 한국어 공부하고 있어요 ===
+meaning: I'm studying Korean right now.
+tone: Polite 요 style. This is a fan's comment that Hwasa reads aloud (per the story bible), not her own voice.
+--- word ---
+term: 저
+type: pronoun
+breakdown: 저 (humble 'I')
+meaning: I
+notes: Humble form of 나 (I), used with elders or in polite settings. A fan would use it when writing to an idol. Do not confuse it with 저 meaning 'that over there' (a demonstrative).
+--- word ---
+term: 지금
+type: adverb
+breakdown: 
+meaning: now, right now
+notes: Means the present moment. With -고 있다 it stresses that something is going on at this moment. Compare 이제 (now, from here on), which marks a change of state.
+--- word ---
+term: 한국어
+type: noun
+breakdown: 한국 (Korea) + 어 (language)
+meaning: the Korean language
+notes: Neutral, standard word. Alternatives are 한국말 (spoken Korean, more casual) and 국어 (the national language, used by Koreans for their own language).
+--- word ---
+term: 공부하고 있어요
+type: verb phrase
+breakdown: 공부하다 (to study) + -고 있다 (ongoing) + -어요 (polite ending)
+meaning: am studying
+notes: Polite informal (해요체). The casual form is 공부하고 있어 and the formal form is 공부하고 있습니다. Learners often forget that -고 있다 describes an ongoing action, so it is not the same as the simple 공부해요 (I study).
+--- grammar ---
+pattern: V-고 있다
+meaning: Describes an action in progress, 'be V-ing'.
+example: 밥 먹고 있어요. (I'm eating.)
+level: Beginner
+
+=== [16:51] 언니가 말하는 걸 ===
+meaning: what you (eonni) say...
+tone: Fragment of a longer sentence that continues in the next lines. Fan's message, polite and affectionate.
+--- word ---
+term: 언니가
+type: noun + subject particle
+breakdown: 언니 (older sister) + 가
+meaning: eonni (you) as the subject
+notes: 언니 is what a female speaker calls an older woman. Fans call idols this to show closeness. Here it works like 'you', since using 당신 would be rude. Korean often replaces 'you' with a title.
+--- word ---
+term: 말하는
+type: verb, modifier form
+breakdown: 말하다 (to speak) + -는 (present modifier)
+meaning: that (you) speak / speaking
+notes: -는 turns a verb into a present-tense modifier before a noun. Here it modifies 걸, so the phrase means 'the thing that you say'.
+--- word ---
+term: 걸
+type: noun + object particle (contraction)
+breakdown: 것 (thing) + 을 → 걸
+meaning: the thing (object)
+notes: Contraction of 것을 (thing + object marker). It is very common in spoken Korean. 거 is the shortened form of 것, and 걸 is 거 + ㄹ. Do not confuse it with the ending -ㄹ걸 (I guess / I regret that I didn't).
+--- grammar ---
+pattern: V-는 것
+meaning: Turns a verb into a noun phrase, 'the act of / what someone V-s'.
+example: 먹는 것을 좋아해요. (I like eating.)
+level: Beginner
+
+=== [16:54] 번역 없이 ===
+meaning: without translation
+tone: Fragment that continues the previous thought. Neutral, written-like.
+--- word ---
+term: 번역
+type: noun
+breakdown: 
+meaning: translation
+notes: Sino-Korean word (from Chinese characters). It is used for written translation. 통역 means interpretation of speech. Fans of Korean idols often rely on subtitles, which are 자막.
+--- word ---
+term: 없이
+type: adverb
+breakdown: 없다 (to not exist) + -이 (adverb ending)
+meaning: without
+notes: Noun + 없이 means 'without noun'. The related -지 않고 or -(으)ㄴ 채로 can express similar ideas with verbs. Example: 설명 없이 (without explanation). Do not use 없이 with a verb directly.
+--- grammar ---
+pattern: N 없이
+meaning: Without N.
+example: 설탕 없이 마셔요. (I drink it without sugar.)
+level: Beginner
+
+=== [16:55] 이해할 수 있을 때까지 꼭 ===
+meaning: until I can understand, definitely...
+tone: Fragment, the sentence continues into the next line (the fan's resolution). Earnest and determined.
+--- word ---
+term: 이해할 수 있을 때까지
+type: verb phrase
+breakdown: 이해하다 (to understand) + -ㄹ 수 있다 (can) + -을 때 (when) + 까지 (until)
+meaning: until I'm able to understand
+notes: Chains three patterns: ability (-ㄹ 수 있다), time (-ㄹ 때, when), and limit (까지, until). Together they mean 'until the time when I can'. Note that Korean does not need the subject or object here, since it is clear from context.
+--- word ---
+term: 꼭
+type: adverb
+breakdown: 
+meaning: surely, without fail
+notes: Emphasizes determination or a request. 꼭 해 줘 means 'please be sure to do it'. Similar words are 반드시 (more formal, 'without fail') and 절대 (absolutely, usually with negatives).
+--- grammar ---
+pattern: V-ㄹ 수 있다
+meaning: Expresses ability or possibility, 'can V'.
+example: 한국어를 읽을 수 있어요. (I can read Korean.)
+level: Beginner
+--- grammar ---
+pattern: V-(으)ㄹ 때까지
+meaning: Until the time when V.
+example: 끝날 때까지 기다려요. (I'll wait until it ends.)
+level: Intermediate
+
+=== [16:57] 아니야 이해 안 해도 돼 ===
+meaning: No, you don't need to understand.
+tone: Casual 반말, playful. Hwasa jumps in with a joking reply to the fan's comment.
+--- word ---
+term: 아니야
+type: interjection / predicate
+breakdown: 아니다 (to not be) + -야 (casual ending)
+meaning: no, it's not (so)
+notes: Casual 반말. Used to deny or correct something. The polite form is 아니에요. Here it works as an interjection meaning 'no, no' and is typical of friendly, teasing speech.
+--- word ---
+term: 이해
+type: noun
+breakdown: 
+meaning: understanding
+notes: Sino-Korean noun that combines with 하다 to make 이해하다 (to understand). Here 하다 is part of the negation phrase, and the particle 를 is dropped, as is common in speech.
+--- word ---
+term: 안 해도 돼
+type: verb phrase
+breakdown: 안 (not) + 하다 + -아도 (even if) + 되다 (to be okay) + -어 (casual)
+meaning: you don't have to do it
+notes: 안 해도 돼 means 'it is okay not to do it', that is, you don't have to. Polite form: 안 해도 돼요. Learners often confuse it with 안 돼 (it's not allowed), which is the opposite.
+--- grammar ---
+pattern: V-아/어도 되다
+meaning: It is okay to V. With 안, 'it is okay not to V', meaning no obligation.
+example: 먹어도 돼요. (You may eat.) / 안 가도 돼요. (You don't have to go.)
+level: Beginner
+
+=== [16:59] 다 ===
+meaning: all of it
+tone: Single-word fragment that finishes the thought in the line before and after. Casual, jokey.
+--- word ---
+term: 다
+type: adverb / noun
+breakdown: 
+meaning: all, everything
+notes: Short for 모두 or 전부. In this context it refers to everything Hwasa says. Do not confuse it with the dictionary form ending -다, or with 다 meaning 'finished', as in 다 먹었어 (I ate it all).
+
+=== [17:01] 요란스러운 말들이니까 ===
+meaning: because it's all noisy nonsense.
+tone: Casual 반말, self-deprecating joke. Gives the reason for the previous line. Ends with -니까, so it feels like trailing reasoning.
+--- word ---
+term: 요란스러운
+type: adjective, modifier form
+breakdown: 요란스럽다 (to be noisy, showy) + -ㄴ (modifier)
+meaning: noisy, loud, fussy
+notes: ㅂ-irregular adjective: 요란스럽다 becomes 요란스러운. It describes things that are loud, flashy or overdone. Here it is a self-deprecating way of calling her own chatter nonsense.
+--- word ---
+term: 말들이니까
+type: noun + copula + reason ending
+breakdown: 말 (words) + 들 (plural) + 이다 (to be) + -니까 (because)
+meaning: because they are words (that are)...
+notes: -니까 gives a reason and is casual-friendly. 들 is the plural marker, and it is often optional in Korean. Compare -(이)라서, which is more neutral. -니까 is often used when explaining or justifying something to the listener.
+--- grammar ---
+pattern: -(이)니까
+meaning: Because / since, giving a reason, often with a personal explanation or a following suggestion.
+example: 비가 오니까 우산 가져가. (Since it's raining, take an umbrella.)
+level: Beginner
+
+=== [17:08] 그렇게 말 또박또박 잘하는 거 10년 만에 처음 봤어 ===
+meaning: It's the first time in 10 years I've seen you speak so clearly.
+tone: Casual 반말. Hwasa reads a fan's comment, teasing herself. Warm, humorous.
+--- word ---
+term: 그렇게
+type: adverb
+breakdown: 그렇다 (to be so) + -게 (adverb ending)
+meaning: like that, so
+notes: Here it means 'so (clearly)', pointing to how she is speaking. Spoken Korean often uses it as an intensifier.
+--- word ---
+term: 말
+type: noun
+breakdown: 
+meaning: speech, words
+notes: Means both 'words' and 'speech' (or 'horse' in other contexts). Here it is the object of 하다 but with the particle 을 dropped, which is common in speech.
+--- word ---
+term: 또박또박
+type: adverb
+breakdown: 
+meaning: clearly, precisely, enunciating each word
+notes: Mimetic word (a word that imitates a manner). It describes speaking or writing clearly and carefully, syllable by syllable. Often used for neat handwriting or crisp speech.
+--- word ---
+term: 잘하는
+type: verb, modifier form
+breakdown: 잘하다 (to do well) + -는 (modifier)
+meaning: doing well, good at
+notes: 잘 (well) + 하다 (to do). Here 말 또박또박 잘하는 means 'speaking clearly well', modifying 거. Note that 잘하다 is written as one word, while 잘 + a verb in other cases is written with a space.
+--- word ---
+term: 거
+type: noun (contraction)
+breakdown: 것 (thing) → 거
+meaning: the thing / the fact (that)
+notes: Spoken shortening of 것. Here it nominalizes the clause, so the phrase means 'the fact that you speak well'. The object particle 를/을 is dropped before 봤어.
+--- word ---
+term: 10년 만에
+type: noun phrase
+breakdown: 10년 (10 years) + 만에 (after the span of)
+meaning: for the first time in 10 years
+notes: N + 만에 means 'after an interval of N', that is, it has been that long since the last time. It is often paired with 처음 (first time) or 다시 (again). It is a very common pattern in everyday speech. Hwasa's group debuted around 2014, so the fan has followed her for about 10 years.
+--- word ---
+term: 처음
+type: adverb / noun
+breakdown: 
+meaning: first time
+notes: Means 'the first' or 'for the first time'. 처음 봤어 is 'I saw it for the first time'. Do not confuse it with 첫 (first, a modifier used before nouns, e.g. 첫 번째).
+--- word ---
+term: 봤어
+type: verb ending
+breakdown: 보다 (to see) + -았- (past) + -어 (casual ending)
+meaning: (I) saw
+notes: 봤어 is the contraction of 보았어. Casual 반말. Polite form: 봤어요.
+--- grammar ---
+pattern: N 만에
+meaning: After a span of N (time passing since the last occurrence).
+example: 3년 만에 만났어요. (We met for the first time in 3 years.)
+level: Intermediate
+--- grammar ---
+pattern: V-는 거 처음 보다
+meaning: The first time seeing someone do V.
+example: 네가 우는 거 처음 봤어. (It's the first time I've seen you cry.)
+level: Intermediate
+
+=== [17:12] 그치? ===
+meaning: Right?
+tone: Casual, seeking agreement from fans.
+--- word ---
+term: 그치?
+type: interjection / tag question
+breakdown: 그렇지 → 그치
+meaning: Right? Isn't it?
+notes: Casual contraction of 그렇지 (it is so, right). Used between close friends to seek agreement. With fans it is warm and informal. Polite version: 그렇죠?
+
+=== [17:16] 또 막상 가려니까 아쉬운데 ===
+meaning: And then when I'm actually about to go, it feels sad, but…
+tone: Casual, reluctant about ending the stream; trails off with -는데.
+--- word ---
+term: 또
+type: adverb
+breakdown: 
+meaning: also, and then, again
+notes: Here it adds another feeling or point (and also), not literally 'again'. Common casual filler.
+--- word ---
+term: 막상
+type: adverb
+breakdown: 
+meaning: when it actually comes to it
+notes: Used when reality differs from expectation, e.g. 막상 해보니까 (when I actually tried it). Very common in speech.
+--- word ---
+term: 가려니까
+type: verb + connective ending
+breakdown: 가다 (to go) + -려니까 (since I'm about to)
+meaning: now that I'm about to go
+notes: -려니까 means 'when/since one is about to do something', and what follows is a realization or feeling. Related: 가려고 하니까 (the full form).
+--- word ---
+term: 아쉬운데
+type: adjective + connective ending
+breakdown: 아쉽다 (to be regrettable, sad to part) + -ㄴ데
+meaning: it's a pity, but…
+notes: 아쉽다 is used for the wistful feeling when something ends or falls short. The ending -는데/-ㄴ데 leaves the thought open, so the sentence continues. Casual speech.
+--- grammar ---
+pattern: V-(으)려니까
+meaning: since/when one is about to do V (a realization follows)
+example: 자려니까 잠이 안 와요. (When I try to sleep, I can't.)
+level: Intermediate
+--- grammar ---
+pattern: -ㄴ데 (trailing)
+meaning: sets up context or leaves the thought open
+example: 좋은데… (It's nice, but…)
+level: Beginner
+
+=== [17:18] 고고바 해야지 ===
+meaning: I should say bye-bye.
+tone: Casual, cutesy, self-prompting.
+--- word ---
+term: 고고바
+type: noun (cutesy)
+breakdown: 
+meaning: goodbye, bye-bye
+notes: A playful, baby-talk style goodbye (likely from 구구바이, 'goodbye'). Not standard Korean; used for cuteness. The standard word is 안녕 or 잘 가.
+--- word ---
+term: 해야지
+type: verb + ending
+breakdown: 하다 + -아/어야지
+meaning: I should do it, I'd better
+notes: -아/어야지 means 'must/should', often as a self-reminder in casual speech. It can also be a firm resolution: 'I'll definitely do it.' Polite: 해야죠.
+--- grammar ---
+pattern: V-아/어야지
+meaning: should; must (a casual self-reminder or resolution)
+example: 이제 자야지. (I should sleep now.)
+level: Beginner
+
+=== [17:21] 나의 이 배를 얼른 잠재워볼게 ===
+meaning: I'll quickly try to put this stomach of mine to sleep.
+tone: Casual, joking about her growling stomach.
+--- word ---
+term: 나의
+type: pronoun + possessive particle
+breakdown: 나 + 의
+meaning: my
+notes: Usually shortened to 내 in speech. 나의 sounds a bit more emphatic or poetic, which suits her playful tone here.
+--- word ---
+term: 이
+type: determiner
+breakdown: 
+meaning: this
+notes: Points at her own stomach, as if it were a separate being. Adds comedy.
+--- word ---
+term: 배를
+type: noun + object particle
+breakdown: 배 + 를
+meaning: stomach (object)
+notes: 배 means stomach/belly, and is also pear and boat (context decides). Here the stomach is the thing being put to sleep.
+--- word ---
+term: 얼른
+type: adverb
+breakdown: 
+meaning: quickly, right away
+notes: Implies urgency or eagerness: 얼른 와 (come quick). Similar: 빨리 (fast), more about speed.
+--- word ---
+term: 잠재워볼게
+type: verb + ending
+breakdown: 잠재우다 (to put to sleep) + -아/어 보다 (try) + -ㄹ게 (I'll)
+meaning: I'll try to put it to sleep
+notes: 잠재우다 is the causative of 자다 (to sleep). -아/어 볼게 means 'I'll give it a try', softening a promise. -ㄹ게 is a casual promise ending; polite form is -ㄹ게요.
+--- grammar ---
+pattern: V-아/어 볼게
+meaning: I'll try doing V (casual promise)
+example: 먹어 볼게. (I'll try eating it.)
+level: Beginner
+
+=== [17:25] 안녕 좋은 꿈 꿔 ===
+meaning: Bye, sweet dreams.
+tone: Casual, affectionate, speaking to the fans.
+--- word ---
+term: 안녕
+type: interjection
+breakdown: 
+meaning: bye (or hi)
+notes: Casual word for both hello and goodbye, only for friends or younger people. Polite: 안녕하세요 (hello) or 안녕히 계세요 (goodbye to someone staying).
+--- word ---
+term: 좋은
+type: adjective (modifier)
+breakdown: 좋다 + -은
+meaning: good
+notes: Modifies 꿈 (dream). Adjective stem + -은 makes a describing form before a noun.
+--- word ---
+term: 꿈
+type: noun
+breakdown: 
+meaning: dream
+notes: Also means an aspiration or dream for the future. Here it means a dream during sleep.
+--- word ---
+term: 꿔
+type: verb (casual command)
+breakdown: 꾸다 (to dream) + -어 → 꿔
+meaning: have (dream)
+notes: The verb 꾸다 pairs with 꿈: 꿈을 꾸다 means 'to dream'. Informal imperative with no -요. Polite: 좋은 꿈 꾸세요. Here the object particle is dropped, which is normal in casual speech.
+--- grammar ---
+pattern: V-아/어 (casual imperative)
+meaning: a casual command or request to a close person
+example: 잘 자. (Sleep well.)
+level: Beginner
+
+=== [17:29] 안 돼. 이따가는 맨정신이 아닐 거야. ===
+meaning: No. I won't be sober later.
+tone: Casual, joking; she is likely refusing her stomach's request to sleep or implying she'll drink after the stream.
+--- word ---
+term: 안 돼
+type: expression
+breakdown: 안 (not) + 되다 (to be okay) + -어
+meaning: no, that won't do
+notes: Means 'not allowed' or 'it won't work'. Casual. Polite: 안 돼요. Here she objects, perhaps to saying goodnight.
+--- word ---
+term: 이따가는
+type: adverb + topic particle
+breakdown: 이따가 (later) + 는
+meaning: as for later
+notes: 이따가 means 'in a little while' (later today). 는 adds contrast: later will be different from now. Often shortened to 이따.
+--- word ---
+term: 맨정신이
+type: noun + subject particle
+breakdown: 맨정신 (맨 + 정신) + 이
+meaning: sober state, clear mind
+notes: 맨 means 'bare' or 'plain' and 정신 means mind. Together it means sober, not drunk. Common in talk about drinking, e.g. 맨정신에 못 해 (I can't say it sober).
+--- word ---
+term: 아닐 거야
+type: copula negative + ending
+breakdown: 아니다 (to not be) + -ㄹ 거야
+meaning: will not be
+notes: -ㄹ 거야 expresses a prediction or intention, casual. 아니다 is the negative copula, 'is not', used with the subject particle 이/가. Polite: 아닐 거예요.
+--- grammar ---
+pattern: -ㄹ 거야
+meaning: will / probably (casual future or guess)
+example: 내일 비 올 거야. (It will probably rain tomorrow.)
+level: Beginner
+--- grammar ---
+pattern: N이/가 아니다
+meaning: is not N
+example: 학생이 아니에요. (I'm not a student.)
+level: Beginner
+
+=== [17:35] 아, 아, 또 꼴로... ===
+meaning: Ah, ah, the growl again…
+tone: Casual, embarrassed; likely a garbled 꼬르륵 (stomach growl), trailing off.
+--- word ---
+term: 아, 아
+type: interjection
+breakdown: 
+meaning: ah, ah
+notes: Reaction sound for embarrassment or dismay. Repeating it adds comic emphasis.
+--- word ---
+term: 또
+type: adverb
+breakdown: 
+meaning: again
+notes: Shows annoyance at a repeated event, here the stomach noise. Common in complaints.
+--- word ---
+term: 꼴로
+type: noun + particle (likely garbled)
+breakdown: probably 꼬르륵 (stomach growl sound), cut off
+meaning: growl (likely)
+notes: The transcript is probably clipped from 꼬르륵, the onomatopoeia for a stomach growling. As literally written, 꼴 means shape/appearance (often derogatory) and 로 is a particle, but that doesn't fit the context.
+
+=== [17:37] 낭만적이게 마무리하려고 했는데 또 꼴로 때... ===
+meaning: I was trying to end it romantically, but again the growl, when…
+tone: Casual, rueful and funny; cut off mid-sentence, continues the thought.
+--- word ---
+term: 낭만적이게
+type: adverb form
+breakdown: 낭만적 (romantic) + -이다 + -게
+meaning: romantically
+notes: 낭만 means romance, in the sense of poetic or dreamy atmosphere. -게 turns an adjective into an adverb. 낭만적으로 is the more usual form.
+--- word ---
+term: 마무리하려고
+type: verb + ending
+breakdown: 마무리하다 (to wrap up) + -(으)려고
+meaning: trying to wrap up
+notes: 마무리 means finishing touch or wrap-up. -려고 expresses intention: 'in order to / intending to'.
+--- word ---
+term: 했는데
+type: verb + connective ending
+breakdown: 하다 + -았/었 + -는데
+meaning: I did, but…
+notes: -는데 sets up a contrast with what comes next. 하려고 했는데 means 'I was going to, but…', often followed by something that spoiled the plan.
+--- word ---
+term: 또
+type: adverb
+breakdown: 
+meaning: again
+notes: Expresses frustration about the repeated growl.
+--- word ---
+term: 꼴로
+type: noun + particle (likely garbled)
+breakdown: probably 꼬르륵 (growl sound)
+meaning: growl (likely)
+notes: Probably a clipped 꼬르륵, the stomach growl onomatopoeia.
+--- word ---
+term: 때...
+type: noun (cut off)
+breakdown: 
+meaning: time / when (unfinished)
+notes: The line breaks off. 때 means 'time' or 'when', so she probably started a phrase like 'at the moment when…'.
+--- grammar ---
+pattern: V-(으)려고 했는데
+meaning: I was going to V, but… (plan that didn't work out)
+example: 가려고 했는데 비가 왔어요. (I was going to go, but it rained.)
+level: Intermediate
+
+=== [17:40] 잠깐만 간에 있어봐, 알았지? ===
+meaning: Stay there for a second, okay? ("간에" is likely a mishearing, perhaps "거기에" or "가만히")
+tone: Casual 반말, coaxing. The word 간에 looks like a transcription glitch.
+--- word ---
+term: 잠깐만
+type: adverb + particle
+breakdown: 잠깐 + 만
+meaning: just a moment
+notes: 잠깐 means a short while; 만 adds 'just/only'. Casual and common as a request to wait. Polite form: 잠깐만요.
+--- word ---
+term: 간에
+type: noun + particle (likely misheard)
+breakdown: 간 + 에
+meaning: unclear; probably 거기에 'there' or 가만히 'still'
+notes: As written, 간 is 'liver' or 'saltiness', which makes no sense here. It is probably a speech-to-text error. 거기에 means 'there' (거기 + 에). 가만히 means 'quietly/still'.
+--- word ---
+term: 있어봐
+type: verb
+breakdown: 있다 + 어 보다 (-어 봐)
+meaning: stay / wait and see
+notes: -어 봐 is the casual command form of 'try doing'. 있어 봐 means 'stay put' and is used with close friends or fans. Polite form: 있어 보세요.
+--- word ---
+term: 알았지
+type: verb ending
+breakdown: 알다 + 았 + 지
+meaning: got it? okay?
+notes: -지 with rising intonation seeks agreement. 알았지? is a casual tag question meaning 'understood?'. The polite form is 알았죠?
+--- grammar ---
+pattern: -어 봐
+meaning: casual command: do it and see / please do it
+example: 먹어 봐. (Try eating it.)
+level: Beginner
+--- grammar ---
+pattern: -지?
+meaning: tag question seeking confirmation
+example: 맛있지? (It's tasty, right?)
+level: Beginner
+
+=== [17:44] 이렇게, 잠깐, 이렇게 막자. ===
+meaning: Like this, hold on, let's block it like this.
+tone: Casual 반말, self-directed, practical. She is likely fixing something on camera or talking to herself.
+--- word ---
+term: 이렇게
+type: adverb
+breakdown: 이렇다 + 게
+meaning: like this, this way
+notes: Casual and very common. Often used with a gesture. Related: 그렇게 (like that), 저렇게 (like that over there).
+--- word ---
+term: 잠깐
+type: adverb
+breakdown: 
+meaning: hold on, for a moment
+notes: Used alone as an interjection, it means 'wait a sec'. Casual. Polite form: 잠깐만요.
+--- word ---
+term: 막자
+type: verb
+breakdown: 막다 + 자
+meaning: let's block / stop it
+notes: 막다 means to block, stop or cover. -자 is the casual 'let's' form. It could mean covering something or blocking sound, and the exact object is unclear.
+--- grammar ---
+pattern: -자
+meaning: casual 'let's do ~' (propositive)
+example: 가자. (Let's go.)
+level: Beginner
+
+=== [17:55] 올 한 해 나 응원해주고 ===
+meaning: This whole year, you supported me and…
+tone: Warm and sincere, a fragment that continues into a thank-you. It is mixed casual speech.
+--- word ---
+term: 올
+type: determiner
+breakdown: 
+meaning: this (year)
+notes: 올 is a short form meaning 'this year's' and is used before 해 or 년. Related: 올해 (this year). Compare 작년 (last year) and 내년 (next year).
+--- word ---
+term: 한 해
+type: noun phrase
+breakdown: 한 (one) + 해 (year)
+meaning: a year, one full year
+notes: 한 해 means 'one year' with a sense of the whole year. 올 한 해 means 'this entire year'. It is common in year-end greetings.
+--- word ---
+term: 나
+type: pronoun
+breakdown: 
+meaning: me (object, particle dropped)
+notes: Casual 'I/me'. The object particle 를 is omitted, which is normal in speech. The humble form is 저. Idols use 나 with fans in a friendly, casual register.
+--- word ---
+term: 응원해주고
+type: verb + connective
+breakdown: 응원하다 + 어 주다 + 고
+meaning: cheering me on, and…
+notes: 응원하다 means to cheer on or support. -어 주다 means 'do for someone'. -고 links the clause to what follows. Here it trails off, continuing the thought.
+--- grammar ---
+pattern: -어 주다
+meaning: do something for someone's benefit
+example: 도와줘서 고마워. (Thanks for helping me.)
+level: Beginner
+--- grammar ---
+pattern: -고 (connective)
+meaning: and; links actions or clauses
+example: 먹고 가자. (Let's eat and go.)
+level: Beginner
+
+=== [18:00] 어떻게 보면 뒷바라지인 것 같기도 하고 ===
+meaning: …and in a way, it seems like it was also looking after me behind the scenes, and…
+tone: Reflective and warm, a mid-sentence fragment that continues. The speaker is hedging softly.
+--- word ---
+term: 어떻게 보면
+type: phrase
+breakdown: 어떻게 + 보다 + (으)면
+meaning: if you look at it one way, in a sense
+notes: A common hedge meaning 'in a way'. Literally 'if you look at it somehow'. Related: 생각해 보면 (if you think about it).
+--- word ---
+term: 뒷바라지인
+type: noun + copula
+breakdown: 뒷바라지 + 이다 + ㄴ
+meaning: being behind-the-scenes support
+notes: 뒷바라지 means supporting someone behind the scenes, like a parent funding a child's career or a caretaker. It carries warmth and a sense of sacrifice. Here she says the fans' support felt like that.
+--- word ---
+term: 것 같기도 하고
+type: expression
+breakdown: 것 같다 + 기도 하다 + 고
+meaning: it also seems like…, and…
+notes: 것 같다 means 'it seems'. -기도 하다 adds 'also'. It is a soft, hedged way to state an impression. Korean speakers often hedge sincere feelings this way. -고 shows the sentence continues.
+--- grammar ---
+pattern: -ㄴ 것 같다
+meaning: it seems that; expresses a guess or soft opinion
+example: 비가 오는 것 같아요. (It seems to be raining.)
+level: Beginner
+--- grammar ---
+pattern: -기도 하다
+meaning: also does, does too (adds a nuance of 'also')
+example: 좋기도 해요. (It's also good.)
+level: Intermediate
+
+=== [18:04] 해줘서 고마워. 안녕. ===
+meaning: Thank you for doing that. Bye.
+tone: Warm casual 반말, a sincere sign-off. It finishes the thought from the previous lines.
+--- word ---
+term: 해줘서
+type: verb + connective
+breakdown: 하다 + 어 주다 + 어서
+meaning: because you did (it) for me
+notes: -어서 gives the reason, so '해줘서 고마워' means 'thanks for doing it'. Contraction: 해 주어서 becomes 해줘서. Polite form: 해 주셔서 감사합니다.
+--- word ---
+term: 고마워
+type: adjective/verb
+breakdown: 고맙다 + 어
+meaning: thank you
+notes: Casual 반말 for friends, fans or people younger. Polite: 고마워요. Formal: 감사합니다. Learners should avoid 고마워 to elders.
+--- word ---
+term: 안녕
+type: interjection
+breakdown: 
+meaning: bye (also hi)
+notes: Casual word used for both hello and goodbye. When leaving, the person staying hears 안녕 or 안녕히 계세요 in polite speech. Idols use 안녕 casually to fans at the end of lives.
+--- grammar ---
+pattern: -어서 고마워
+meaning: thank you for doing ~
+example: 와줘서 고마워. (Thanks for coming.)
+level: Beginner
+
