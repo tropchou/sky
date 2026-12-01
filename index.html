@@ -283,6 +283,11 @@
     }
     .row-links a.primary .aud { display: inline-flex; color: #7a5c00; }
     .row-links a.primary:hover .aud { color: inherit; }
+    /* QA'd transcripts: light green instead of yellow */
+    .row-links a.primary.qa { background: #dff3dc; border-color: #7fb77a; }
+    .row-links a.primary.qa .aud { color: #2e6b29; }
+    .row-links a.primary.qa:hover { background: #1a1a1a; border-color: #1a1a1a; color: #fff; }
+    .row-links a.primary.qa:hover .aud { color: inherit; }
     .row-links a:hover {
       background: #1a1a1a;
       border-color: #1a1a1a;
@@ -705,6 +710,7 @@
           }
           const slug  = raw.slug  ? String(raw.slug).trim()  : '';
           const title = raw.title ? String(raw.title).trim() : '';
+          const qa    = raw.qa === true;
           const stem  = `hwasa-${key}-${date}` + (slug ? `-${slug}` : '');
           if (seen.has(stem)) {
             problems.push(`${label}: ${date}${slug ? ' (' + slug + ')' : ''} is listed twice. The second copy was skipped.`);
@@ -712,7 +718,7 @@
           }
           seen.add(stem);
           state.entries.push({
-            era: eraObj, date, slug, title,
+            era: eraObj, date, slug, title, qa,
             year: '20' + date.slice(0, 2),
             stem,
             files: null,     // filled in once we know which files exist
@@ -964,7 +970,7 @@
         return a;
       };
 
-      if (f.transcript) add('Transcript', f.transcript, 'primary');
+      if (f.transcript) add('Transcript', f.transcript, entry.qa ? 'primary qa' : 'primary');
       if (f.summary)    add('AI Summary', f.summary);
       f.vocab.forEach((p, i) => add(seriesLabel(p, 'vocab', i), p));
       if (f.grammar) add('Vocabulary', f.grammar);
