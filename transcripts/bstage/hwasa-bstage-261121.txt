@@ -4,6 +4,7 @@ Video:   261121 Hwasa b.stage Live #1
          261121 Hwasa b.stage Live #1
 Channel: @mamamoovlivesarchive
 Uploaded:2026-11-21
+Model: claude-sonnet-5.5
 ============================================================
 
 
